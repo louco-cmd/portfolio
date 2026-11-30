@@ -2,14 +2,32 @@
 const year = new Date().getFullYear();
 ---
 <footer>
+  <nav class="footer-nav">
+    <a href="/playground">Playground</a>
+  </nav>
   <p>&copy; {year} Designed and Developed by Louis Cochet</p>
 </footer>
 
 <style>
   footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
     text-align: center;
-    padding: 20px;
+    padding: 28px 20px;
     background-color: var(--navy);
     color: var(--muted);
   }
+  .footer-nav {
+    display: flex;
+    gap: 20px;
+  }
+  .footer-nav a {
+    color: var(--text-muted);
+    font-size: 0.86rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+  .footer-nav a:hover { color: var(--text); }
 </style>

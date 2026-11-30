@@ -1,0 +1,196 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Lightbox from '../components/Lightbox.astro';
+
+// Placeholder tiles until real visuals are dropped in.
+// When ready, replace each tile with: <img class="pg-img" data-lb src="/playground/xxx.jpg" alt="..." />
+// Varied ratios give the Pinterest / masonry rhythm.
+const placeholders = [
+  { ratio: '3 / 4', tag: 'UI' },
+  { ratio: '1 / 1', tag: 'Icon' },
+  { ratio: '4 / 5', tag: 'Illustration' },
+  { ratio: '4 / 3', tag: 'Mascot' },
+  { ratio: '2 / 3', tag: 'Exploration' },
+  { ratio: '1 / 1', tag: 'Color' },
+  { ratio: '3 / 4', tag: 'Motion' },
+  { ratio: '4 / 3', tag: 'Shot' },
+  { ratio: '3 / 5', tag: 'UI' },
+  { ratio: '1 / 1', tag: 'Logo' },
+  { ratio: '4 / 5', tag: 'Type' },
+  { ratio: '4 / 3', tag: 'Branding' },
+];
+---
+
+<BaseLayout
+  title="Playground · Louis Cochet"
+  description="A visual playground — UI explorations, illustrations, icons and design shots by Louis Cochet, in no particular order."
+>
+  <Header />
+
+  <section class="section-head">
+    <div class="container head-inner" data-reveal>
+      <p class="eyebrow">Playground</p>
+      <h1 class="head-title">Things I make, in no particular order.</h1>
+      <p class="head-lead">
+        Explorations, illustrations, icons, mascots and visual shots — the bits that
+        never make it into a case study but say a lot about how I design. Visuals
+        coming soon.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-grid">
+    <div class="container">
+      <div class="pg-masonry">
+        {placeholders.map((p, i) => (
+          <figure class="pg-item" data-reveal style={`--ratio:${p.ratio};`}>
+            <div class="pg-ph">
+              <span class="pg-ph-tag">{p.tag}</span>
+              <span class="pg-ph-soon">Coming soon</span>
+            </div>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+  <Lightbox />
+</BaseLayout>
+
+<style>
+  .section-head {
+    padding-block: clamp(90px, 12vw, 150px) clamp(28px, 5vw, 48px);
+  }
+  .head-inner { max-width: 720px; }
+  .head-title {
+    font-family: var(--font-light);
+    font-weight: 500;
+    font-size: clamp(2.1rem, 5.5vw, 3.4rem);
+    letter-spacing: -0.01em;
+    line-height: 1.05;
+    margin-top: 10px;
+  }
+  .head-lead {
+    color: var(--text-muted);
+    max-width: 54ch;
+    line-height: 1.6;
+    font-weight: 300;
+    margin-top: var(--s-3);
+  }
+
+  .section-grid { padding-bottom: clamp(70px, 11vw, 130px); }
+
+  /* Masonry via CSS columns: true Pinterest flow */
+  .pg-masonry {
+    column-count: 3;
+    column-gap: 18px;
+  }
+  .pg-item {
+    margin: 0 0 18px;
+    break-inside: avoid;
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+
+  /* Real images will slot straight in */
+  .pg-item :global(.pg-img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+    cursor: zoom-in;
+    transition: transform 0.4s cubic-bezier(0.2, 0.6, 0.2, 1);
+  }
+  .pg-item:hover :global(.pg-img) { transform: scale(1.03); }
+
+  /* Placeholder tile */
+  .pg-ph {
+    position: relative;
+    aspect-ratio: var(--ratio, 3 / 4);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background:
+      linear-gradient(135deg, var(--surface) 0%, var(--surface-2) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    overflow: hidden;
+  }
+  /* soft moving shimmer so it feels alive, not dead */
+  .pg-ph::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      100deg,
+      transparent 20%,
+      rgba(255, 255, 255, 0.05) 48%,
+      transparent 72%
+    );
+    transform: translateX(-100%);
+    animation: pg-shimmer 2.8s ease-in-out infinite;
+  }
+  .pg-ph-tag {
+    font-family: var(--font-medium);
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    z-index: 1;
+  }
+  .pg-ph-soon {
+    font-size: 0.64rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    z-index: 1;
+  }
+
+  @keyframes pg-shimmer {
+    0% { transform: translateX(-100%); }
+    60%, 100% { transform: translateX(100%); }
+  }
+
+  /* 2 columns on mobile */
+  @media (max-width: 680px) {
+    .pg-masonry { column-count: 2; column-gap: 12px; }
+    .pg-item { margin-bottom: 12px; }
+  }
+
+  /* ============ SCROLL REVEAL ============ */
+  [data-reveal] {
+    opacity: 0; transform: translateY(26px);
+    transition: opacity 0.7s cubic-bezier(0.2, 0.6, 0.2, 1), transform 0.7s cubic-bezier(0.2, 0.6, 0.2, 1);
+    will-change: opacity, transform;
+  }
+  [data-reveal].is-visible { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    [data-reveal] { opacity: 1; transform: none; transition: none; }
+    .pg-ph::after { animation: none; }
+  }
+</style>
+
+<script>
+  const reveals = document.querySelectorAll('[data-reveal]');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) {
+    reveals.forEach((el) => el.classList.add('is-visible'));
+  } else {
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add('is-visible');
+            io.unobserve(e.target);
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: '0px 0px -6% 0px' }
+    );
+    reveals.forEach((el) => io.observe(el));
+  }
+</script>
