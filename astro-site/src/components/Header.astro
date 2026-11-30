@@ -189,10 +189,16 @@ const rest = projects.slice(2);
   .li-link:hover { opacity: 1; }
 
   @media (max-width: 620px) {
+    /* anchor to the viewport (not the button) so it can't run off the left edge */
     .dd-menu {
-      width: calc(100vw - 24px);
-      max-height: calc(100vh - 90px);
+      position: fixed;
+      top: 66px;
+      left: 12px;
+      right: 12px;
+      width: auto;
+      max-height: calc(100dvh - 82px);
       overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
     }
     .dd-featured, .dd-grid { grid-template-columns: 1fr; }
     .dd-toggle span { display: none; }
