@@ -4,7 +4,8 @@ cardTitle: DESIGN → CODE → TEST
 cardSubtitle: ProtoFile — Trip.com internal tool
 layout: large
 vignette: "/protofile/trip-logo.svg"
-order: 1
+cardLogoPlate: true
+order: -1
 
 title: ProtoFile
 subtitle: >

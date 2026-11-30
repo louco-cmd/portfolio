@@ -71,6 +71,10 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
               </div>
             ) : p.data.vignette && p.data.cardMascot ? (
               <img class="pcard-mascot" src={p.data.vignette} alt="" loading="lazy" aria-hidden="true" />
+            ) : p.data.vignette && p.data.cardLogoPlate ? (
+              <div class="pcard-plate" aria-hidden="true">
+                <img src={p.data.vignette} alt="" loading="lazy" />
+              </div>
             ) : p.data.vignette ? (
               <div class="pcard-logo" aria-hidden="true">
                 <img src={p.data.vignette} alt="" loading="lazy" />
@@ -281,6 +285,24 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
     z-index: 2;
     filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.5));
   }
+
+  /* legible brand logo on a light plate (for colored wordmarks) */
+  .pcard-plate {
+    position: absolute;
+    top: clamp(16px, 5%, 28px);
+    right: clamp(16px, 5%, 28px);
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+  .pcard-plate img { width: clamp(84px, 14vw, 120px); height: auto; display: block; }
+  .pcard:hover .pcard-plate { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45); }
 
   .pcard-body { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 8px; }
   .pcard-body h3 { font-family: var(--font-light); font-weight: 300; font-size: clamp(1.4rem, 3vw, 2.2rem); color: var(--text); letter-spacing: -0.01em; }

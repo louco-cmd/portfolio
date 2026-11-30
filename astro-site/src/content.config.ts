@@ -65,6 +65,7 @@ const projects = defineCollection({
     cover: z.string().optional(), // background image (large cards)
     vignette: z.string().optional(), // floating image (small cards)
     cardMascot: z.boolean().default(false), // render the vignette full-color, resting on the card border
+    cardLogoPlate: z.boolean().default(false), // render the vignette as a legible brand logo on a light plate
     order: z.number().default(99),
     draft: z.boolean().default(false),
 
