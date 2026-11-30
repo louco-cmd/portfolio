@@ -3,8 +3,8 @@ cardKicker: Mission
 cardTitle: SAFE BREAK-IN
 cardSubtitle: Digital process design
 layout: secondary
-vignette: "/image/BNP logos.png"
-cardLogoCenter: true
+vignette: "/image/bnp-p.png"
+cardLogoPlate: true
 order: 6
 
 title: Safe Break-in Process

@@ -3,8 +3,8 @@ cardKicker: Mission
 cardTitle: MANAGE
 cardSubtitle: Documents
 layout: small
-vignette: "/image/BNP logos.png"
-cardLogoCenter: true
+vignette: "/image/bnp-p.png"
+cardLogoPlate: true
 order: 2
 
 title: Document Management

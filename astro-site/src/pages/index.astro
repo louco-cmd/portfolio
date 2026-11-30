@@ -338,20 +338,21 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   /* legible brand logo on a light plate (for colored wordmarks) */
   .pcard-plate {
     position: absolute;
-    top: clamp(16px, 5%, 28px);
-    right: clamp(16px, 5%, 28px);
+    top: clamp(16px, 5%, 24px);
+    right: clamp(16px, 5%, 24px);
     z-index: 2;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 10px 16px;
+    padding: 7px 10px;
     background: #fff;
-    border-radius: 12px;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
     transition: transform 0.4s ease, box-shadow 0.4s ease;
   }
-  .pcard-plate img { width: clamp(84px, 14vw, 120px); height: auto; display: block; }
-  .pcard:hover .pcard-plate { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45); }
+  /* height-based so every brand reads at the same scale regardless of aspect ratio */
+  .pcard-plate img { height: clamp(22px, 2.4vw, 28px); width: auto; display: block; }
+  .pcard:hover .pcard-plate { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.42); }
 
   /* square brand logo, on the right of the card */
   .pcard-logo-center {

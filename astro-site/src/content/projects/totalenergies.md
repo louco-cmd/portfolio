@@ -3,8 +3,8 @@ cardKicker: Mission
 cardTitle: WEBSITE REVAMP
 cardSubtitle: Totalenergies Singapore
 layout: secondary
-vignette: "/image/total-c.png"
-cardLogoCenter: true
+vignette: "/image/total-p.png"
+cardLogoPlate: true
 order: 5
 
 title: TotalEnergies Singapore
