@@ -1,0 +1,295 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const LINKEDIN = 'https://www.linkedin.com/in/louis-cochet-9362b8135/';
+---
+
+<BaseLayout
+  title="About · Louis Cochet"
+  description="Louis Cochet — French product designer based in Shanghai. UX designer, founder, and AI-assisted builder who ships products from research to code."
+>
+  <Header />
+
+  <!-- ================= INTRO ================= -->
+  <section class="section-intro">
+    <div class="container intro-inner" data-reveal>
+      <div class="intro-text">
+        <p class="eyebrow">About</p>
+        <h1 class="intro-title">Designer who ships, from research to code.</h1>
+        <p class="intro-lead">
+          I'm Louis Cochet, a French product designer based in Shanghai. I design and
+          ship digital products end to end, from user research to working code, with AI
+          as my co-pilot.
+        </p>
+        <p class="intro-lead">
+          Over the past years I've worked across France, Singapore and China, for teams
+          like BNP Paribas, TotalEnergies and Trip.com, and founded Jiayou, a
+          Chinese-learning app that won the CCI France Chine Entrepreneur award. I care
+          about calm, usable interfaces, and about actually getting them into users'
+          hands.
+        </p>
+      </div>
+      <div class="intro-photo">
+        <img src="/image/Cover Louis cochet.jpeg" alt="Louis Cochet" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section class="section-exp" aria-label="Work experience">
+    <div class="container exp-inner" data-reveal>
+      <header class="exp-head">
+        <p class="eyebrow">Experience</p>
+        <h2>Where I have worked</h2>
+      </header>
+
+      <ol class="exp-list">
+        <li class="exp-item">
+          <div class="exp-role">UX Designer</div>
+          <div class="exp-org">Trip.com</div>
+          <div class="exp-meta"><span>Sep 2025 — Present</span><span>Shanghai, China</span></div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">Product Designer</div>
+          <div class="exp-org">Devoteam · BNP Paribas</div>
+          <div class="exp-meta"><span>Jan 2023 — Aug 2025</span><span>Paris, France</span></div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">Product Owner</div>
+          <div class="exp-org">Devoteam · Rexel</div>
+          <div class="exp-meta"><span>Sep 2021 — Dec 2022</span><span>Paris, France</span></div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">UX Product Owner</div>
+          <div class="exp-org">TotalEnergies · V.I.E.</div>
+          <div class="exp-meta"><span>Sep 2019 — Aug 2021</span><span>Singapore</span></div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">Digital Project Manager</div>
+          <div class="exp-org">Arval · BNP Paribas Group</div>
+          <div class="exp-meta"><span>Sep 2017 — Aug 2019</span><span>Rueil-Malmaison, France</span></div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">Community Manager</div>
+          <div class="exp-org">Elzéar Executive Search</div>
+          <div class="exp-meta"><span>Apr 2017 — Jul 2017</span><span>Paris, France</span></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= INTERNATIONAL JOURNEY ================= -->
+  <section class="section-journey" aria-label="Where I have studied and worked">
+    <div class="container journey-inner" data-reveal>
+      <header class="journey-head">
+        <p class="eyebrow">Around the world</p>
+        <h2>An international path</h2>
+      </header>
+
+      <div class="journey-map">
+        <img src="/image/world-journey.svg" alt="World map highlighting France, India, Singapore and China" loading="lazy" decoding="async" />
+
+        <button class="jm-pin" style="left:47.9%;top:19.8%" aria-label="France: Devoteam, BNP Paribas, Rexel">
+          <span class="jm-dot" aria-hidden="true"></span>
+          <span class="jm-card"><strong>France · Paris</strong><span>Devoteam · BNP Paribas · Rexel</span></span>
+        </button>
+        <button class="jm-pin" style="left:69.6%;top:36.5%" aria-label="India: Vellore Institute of Technology">
+          <span class="jm-dot" aria-hidden="true"></span>
+          <span class="jm-card"><strong>India · Vellore</strong><span>Vellore Institute of Technology</span></span>
+        </button>
+        <button class="jm-pin" style="left:76.0%;top:49.1%" aria-label="Singapore: TotalEnergies">
+          <span class="jm-dot" aria-hidden="true"></span>
+          <span class="jm-card jm-card--up"><strong>Singapore</strong><span>TotalEnergies</span></span>
+        </button>
+        <button class="jm-pin" style="left:80.5%;top:31.5%" aria-label="China: Trip.com">
+          <span class="jm-dot" aria-hidden="true"></span>
+          <span class="jm-card"><strong>China · Shanghai</strong><span>Trip.com</span></span>
+        </button>
+      </div>
+
+      <ul class="journey-legend">
+        <li>
+          <span class="jl-dot" aria-hidden="true"></span>
+          <div><strong>France · Paris</strong><span>Devoteam · BNP Paribas · Rexel</span></div>
+        </li>
+        <li>
+          <span class="jl-dot" aria-hidden="true"></span>
+          <div><strong>India · Vellore</strong><span>Vellore Institute of Technology</span></div>
+        </li>
+        <li>
+          <span class="jl-dot" aria-hidden="true"></span>
+          <div><strong>Singapore</strong><span>TotalEnergies</span></div>
+        </li>
+        <li>
+          <span class="jl-dot" aria-hidden="true"></span>
+          <div><strong>China · Shanghai</strong><span>Trip.com</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section-contact">
+    <div class="container contact-inner" data-reveal>
+      <p class="eyebrow">Contact</p>
+      <h2 class="contact-title">Let's work together.</h2>
+      <p class="contact-lead">
+        The fastest way to reach me is on LinkedIn, where you'll also find my full CV
+        and latest updates.
+      </p>
+      <a href={LINKEDIN} target="_blank" rel="noopener" class="btn">
+        Reach me on LinkedIn
+        <svg width="18" height="9" viewBox="0 0 20 10" fill="none" aria-hidden="true">
+          <path d="M14 1l4 4-4 4M1 5h17" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  /* ============ INTRO ============ */
+  .section-intro { padding-block: clamp(56px, 9vw, 110px) clamp(40px, 7vw, 80px); }
+  .intro-inner { display: grid; grid-template-columns: 1.5fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
+  .intro-title {
+    font-family: var(--font-light); font-weight: 300;
+    font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.1; letter-spacing: -0.01em;
+    margin: 12px 0 var(--s-4); max-width: 18ch; color: var(--text);
+  }
+  .intro-lead { color: var(--text-muted); max-width: 54ch; line-height: 1.65; font-weight: 300; }
+  .intro-lead + .intro-lead { margin-top: var(--s-3); }
+  .intro-photo img {
+    width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
+    border-radius: var(--radius); border: 1px solid var(--line-strong);
+  }
+
+  /* ============ EXPERIENCE ============ */
+  .section-exp { padding-block: clamp(64px, 10vw, 130px); border-top: 1px solid var(--line); }
+  .exp-head { margin-bottom: var(--s-5); }
+  .exp-head h2 {
+    font-family: var(--font-light); font-weight: 500;
+    font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: -0.01em; margin-top: 10px;
+  }
+  .exp-list { list-style: none; max-width: 820px; }
+  .exp-item {
+    display: grid; grid-template-columns: 1fr auto; column-gap: var(--s-4); row-gap: 4px;
+    align-items: baseline; padding: var(--s-3) 0; border-bottom: 1px solid var(--line);
+  }
+  .exp-item:first-child { padding-top: 0; }
+  .exp-role { grid-column: 1; grid-row: 1; color: var(--text); font-weight: 500; font-size: clamp(1.1rem, 2vw, 1.35rem); }
+  .exp-org { grid-column: 1; grid-row: 2; color: var(--text-muted); font-size: 0.95rem; }
+  .exp-meta {
+    grid-column: 2; grid-row: 1 / span 2;
+    display: flex; flex-direction: column; align-items: flex-end; justify-content: center;
+    gap: 3px; text-align: right; color: var(--text-dim); font-size: 0.82rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ============ INTERNATIONAL JOURNEY ============ */
+  .section-journey { padding-block: clamp(64px, 10vw, 130px); border-top: 1px solid var(--line); }
+  .journey-head { text-align: center; margin-bottom: var(--s-5); }
+  .journey-head h2 {
+    font-family: var(--font-light); font-weight: 500;
+    font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: -0.01em; margin-top: 10px;
+  }
+  .journey-map { position: relative; max-width: 920px; margin: 0 auto; }
+  .journey-map img {
+    display: block; width: 100%; height: auto;
+    -webkit-mask-image: radial-gradient(130% 120% at 50% 45%, #000 60%, transparent 100%);
+    mask-image: radial-gradient(130% 120% at 50% 45%, #000 60%, transparent 100%);
+  }
+  .jm-pin {
+    position: absolute; transform: translate(-50%, -50%);
+    width: 18px; height: 18px; padding: 0; border: 0; background: none; cursor: pointer;
+  }
+  .jm-dot {
+    display: block; width: 12px; height: 12px; border-radius: 50%; background: #fff;
+    box-shadow: 0 0 0 5px rgba(152, 0, 235, 0.28), 0 0 12px rgba(152, 0, 235, 0.55);
+    transition: box-shadow 0.3s ease;
+  }
+  .jm-pin:hover .jm-dot, .jm-pin:focus-visible .jm-dot {
+    box-shadow: 0 0 0 7px rgba(152, 0, 235, 0.42), 0 0 20px rgba(152, 0, 235, 0.85);
+  }
+  .jm-card {
+    position: absolute; bottom: 160%; left: 50%; transform: translate(-50%, 6px);
+    width: max-content; max-width: 230px; text-align: left;
+    background: var(--surface-2); border: 1px solid var(--line-strong); border-radius: 12px;
+    padding: 10px 14px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    opacity: 0; pointer-events: none; transition: opacity 0.25s ease, transform 0.25s ease;
+    z-index: 5;
+  }
+  .jm-card--up { bottom: auto; top: 160%; transform: translate(-50%, -6px); }
+  .jm-card strong { display: block; color: var(--text); font-weight: 500; font-size: 0.92rem; }
+  .jm-card span { color: var(--text-muted); font-size: 0.82rem; }
+  .jm-pin:hover .jm-card, .jm-pin:focus-within .jm-card {
+    opacity: 1; transform: translate(-50%, 0);
+  }
+  .journey-legend {
+    display: none;
+    list-style: none; max-width: 760px; margin: var(--s-5) auto 0;
+    grid-template-columns: repeat(2, 1fr); gap: var(--s-3) var(--s-4);
+  }
+  .journey-legend li { display: flex; align-items: flex-start; gap: 14px; }
+  .jl-dot {
+    flex: none; width: 11px; height: 11px; margin-top: 6px; border-radius: 50%;
+    background: #ffffff; box-shadow: 0 0 0 4px rgba(152, 0, 235, 0.25);
+  }
+  .journey-legend strong { display: block; color: var(--text); font-weight: 500; font-size: 1rem; }
+  .journey-legend span:not(.jl-dot) { color: var(--text-muted); font-size: 0.9rem; }
+
+  /* ============ CONTACT ============ */
+  .section-contact { padding-block: clamp(64px, 10vw, 130px); border-top: 1px solid var(--line); text-align: center; }
+  .contact-inner { display: flex; flex-direction: column; align-items: center; gap: var(--s-3); }
+  .contact-title { font-family: var(--font-light); font-weight: 500; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: -0.01em; }
+  .contact-lead { color: var(--text-muted); max-width: 48ch; line-height: 1.6; font-weight: 300; }
+  .section-contact .btn { margin-top: var(--s-2); }
+
+  /* ============ SCROLL REVEAL ============ */
+  [data-reveal] {
+    opacity: 0; transform: translateY(26px);
+    transition: opacity 0.75s cubic-bezier(0.2, 0.6, 0.2, 1), transform 0.75s cubic-bezier(0.2, 0.6, 0.2, 1);
+    will-change: opacity, transform;
+  }
+  [data-reveal].is-visible { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    [data-reveal] { opacity: 1; transform: none; transition: none; }
+  }
+
+  @media (max-width: 760px) {
+    .intro-inner { grid-template-columns: 1fr; gap: var(--s-4); }
+    .intro-photo { order: -1; max-width: 220px; }
+    .journey-legend { display: grid; grid-template-columns: 1fr; max-width: 340px; }
+    .jm-pin { pointer-events: none; }
+    .jm-card { display: none; }
+    .exp-item { grid-template-columns: 1fr; }
+    .exp-meta {
+      grid-column: 1; grid-row: 3; align-items: flex-start; text-align: left;
+      flex-direction: row; gap: 12px; margin-top: 4px;
+    }
+  }
+</style>
+
+<script>
+  const reveals = document.querySelectorAll('[data-reveal]');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) {
+    reveals.forEach((el) => el.classList.add('is-visible'));
+  } else {
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add('is-visible');
+            io.unobserve(e.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -8% 0px' }
+    );
+    reveals.forEach((el) => io.observe(el));
+  }
+</script>
