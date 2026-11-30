@@ -10,7 +10,7 @@ title: GARI, AI Assistant
 subtitle: >
   GARI, an LLM-powered assistant designed to support the bank counselor.
 client: BNP Paribas
-role: UX Design
+role: "UX support, research (interviews) & some design"
 year: "2024"
 scope: AI assistant interface
 tools:
@@ -24,8 +24,9 @@ context: >
   actions and surfacing quick insights on client data, so advisors can focus on
   high-value interactions with their clients.
 demand: >
-  I was brought in to propose a vision and gather user needs for the assistant's
-  essential features, around two primary objectives.
+  I joined in a UX support role, focused mainly on research: I ran the user interviews
+  and produced a few mockups to help shape the assistant's essential features, around
+  two primary objectives.
 objectives:
   - Automate routine actions so advisors spend more time on high-value client work.
   - Keep the assistant simple and trustworthy for non-technical users.
@@ -90,4 +91,17 @@ sections:
       to use in a fast-paced environment.
     items:
       - image: "/GARI images/Journal de bord desktop.svg"
+
+  - type: text
+    title: Outcome & learnings
+    body: >
+      A first version was released in a controlled environment, but in real use the
+      assistant ran into AI-quality issues (inconsistent or untrustworthy answers),
+      which kept adoption low.
+
+
+      What I take from it: an LLM feature lives or dies on output quality, not on its
+      interface. For AI products, design has to plan for the model's failure modes up
+      front: setting clear expectations, making the assistant's limits visible, and
+      giving users an easy way to check or correct what it returns.
 ---

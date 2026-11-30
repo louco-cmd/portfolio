@@ -10,7 +10,7 @@ title: GEDEO, Manager Dashboard
 subtitle: >
   A manager dashboard view for a process-management tool.
 client: BNP Paribas
-role: UX Design
+role: "UX Lead, research & design"
 year: "2024"
 scope: Dashboard conception
 tools:
@@ -24,8 +24,8 @@ context: >
   was to design a manager view for the leadership team, integrated into the existing
   tool.
 demand: >
-  I was brought in to propose a vision and gather user needs for the essential
-  features, around two primary objectives.
+  As the UX lead, I ran the user interviews and designed the manager view, gathering
+  the needs that shaped its essential features, around two primary objectives.
 objectives:
   - Enable team leaders to manage their teams efficiently and distribute tasks evenly.
   - Avoid relying on statistical displays.
@@ -73,4 +73,17 @@ sections:
     title: Sketching
     items:
       - image: "/Pilotage manager images/pilotage manager image desktop.svg"
+
+  - type: text
+    title: Outcome & learnings
+    body: >
+      The build was postponed and still hadn't started when I left the company, so
+      there are no production results to report. The brief itself was a design
+      challenge: one objective was explicitly to avoid a wall of statistics, so I
+      focused on surfacing what a team lead actually acts on, workload balance and
+      fair task distribution, rather than charts for their own sake.
+
+
+      The concept stands as a validated direction for whenever the tool is picked
+      back up.
 ---

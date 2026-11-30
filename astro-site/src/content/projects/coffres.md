@@ -10,7 +10,7 @@ title: Safe Break-in Process
 subtitle: >
   Designing a unified, compliant digital process for safe liberation through break-in.
 client: BNP Paribas
-role: UX Design
+role: "UX Lead, research & design"
 year: "2023"
 scope: Digital process design
 tools:
@@ -22,9 +22,9 @@ context: >
   procedure is complex and risky due to various legal obligations, and BNP Paribas
   relied on a manual process that could lead to inefficiencies and compliance risks.
 demand: >
-  As a UX team, we were tasked with designing a solution to unify the safe break-in
-  process and minimize the risk of procedural non-compliance through thoughtful
-  design.
+  As the UX lead, I ran the research (interviews) and designed the solution to unify
+  the safe break-in process and reduce the risk of procedural non-compliance through
+  thoughtful design.
 
 sections:
   - type: steps
@@ -84,4 +84,16 @@ sections:
       with and react to.
     items:
       - image: "/Coffres images/prototype desktop.png"
+
+  - type: text
+    title: Outcome & learnings
+    body: >
+      The project was ultimately abandoned before development. Designing for a rare,
+      high-stakes and heavily regulated procedure taught me to treat legal and
+      compliance constraints as first-class design inputs rather than afterthoughts,
+      and to map a risky manual process end to end before drawing a single screen.
+
+
+      Not every project ships, but the research alone gave the teams a clearer, shared
+      picture of how the procedure actually works.
 ---
