@@ -1,5 +1,5 @@
 ---
-cardKicker: Personnal project
+cardKicker: Personal project
 cardTitle: REVAMP
 cardSubtitle: Impot.gouv
 layout: small

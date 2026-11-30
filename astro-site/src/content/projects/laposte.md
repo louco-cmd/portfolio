@@ -1,5 +1,5 @@
 ---
-cardKicker: Personnal project
+cardKicker: Personal project
 cardTitle: APP REVAMP
 cardSubtitle: La banque Postale
 layout: large
