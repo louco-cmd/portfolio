@@ -319,7 +319,9 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
     -webkit-mask-image: linear-gradient(90deg, transparent, #000 40%);
     mask-image: linear-gradient(90deg, transparent, #000 40%);
   }
-  .pcard-logo img { width: 100%; height: auto; }
+  /* render all card watermark logos as a solid-white silhouette (no color, no plate)
+     so they read as one family; transparent cutouts (e.g. BNP stars) are preserved. */
+  .pcard-logo img { width: 100%; height: auto; filter: brightness(0) invert(1); }
   .pcard:hover .pcard-logo { opacity: 0.32; transform: translateY(-50%) scale(1.04); }
 
   /* full-color mascot lying inside the card, resting on the bottom edge */
