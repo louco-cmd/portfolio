@@ -55,11 +55,11 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
     <div class="container clients-inner" data-reveal>
       <p class="clients-label">Worked with</p>
       <ul class="clients-row">
-        <li><img src="/protofile/trip-logo.svg" alt="Trip.com" loading="lazy" /></li>
-        <li><img src="/image/Total logo.png" alt="TotalEnergies" loading="lazy" /></li>
-        <li><img src="/image/BNP logos.png" alt="BNP Paribas" loading="lazy" /></li>
-        <li><img src="/image/rexel.svg" alt="Rexel" loading="lazy" /></li>
-        <li><img src="/image/devoteam.svg" alt="Devoteam" loading="lazy" /></li>
+        <li><img class="cl-wide" src="/image/clients/trip.png" alt="Trip.com" loading="lazy" /></li>
+        <li><img class="cl-wide" src="/image/clients/total.png" alt="TotalEnergies" loading="lazy" /></li>
+        <li><img class="cl-mark" src="/image/clients/bnp.png" alt="BNP Paribas" loading="lazy" /></li>
+        <li><img class="cl-mark" src="/image/clients/rexel.png" alt="Rexel" loading="lazy" /></li>
+        <li><img class="cl-wide" src="/image/clients/devoteam.png" alt="Devoteam" loading="lazy" /></li>
       </ul>
     </div>
   </section>
@@ -248,17 +248,16 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   }
   .clients-row {
     list-style: none; display: flex; flex-wrap: wrap; align-items: center;
-    justify-content: center; gap: clamp(12px, 2.5vw, 20px);
+    justify-content: center; gap: clamp(26px, 5vw, 56px);
   }
-  .clients-row li {
-    display: flex; align-items: center; justify-content: center;
-    height: 50px; padding: 0 clamp(16px, 2.5vw, 24px);
-    background: #fff; border-radius: 12px;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  .clients-row li { display: flex; align-items: center; }
+  .clients-row img {
+    width: auto; display: block; opacity: 0.72;
+    transition: opacity 0.3s ease, transform 0.3s ease;
   }
-  .clients-row li:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); }
-  .clients-row img { height: clamp(20px, 2.6vw, 24px); width: auto; display: block; }
+  .clients-row .cl-wide { height: clamp(20px, 2.8vw, 28px); }
+  .clients-row .cl-mark { height: clamp(26px, 3.4vw, 34px); }
+  .clients-row li:hover img { opacity: 1; transform: translateY(-2px); }
 
   .section-work { padding-block: clamp(80px, 12vw, 160px); }
   .work-head {
