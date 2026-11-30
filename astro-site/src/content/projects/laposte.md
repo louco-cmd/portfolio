@@ -46,7 +46,7 @@ sections:
   - type: postits
     title: Branding & ergonomic review
     intro: >
-      A thorough review of the app's branding and ergonomics to find pain points —
+      A thorough review of the app's branding and ergonomics to find pain points,
       simplifying the interface and making key features easy to reach.
     image: "/La post image/Branding La poste.svg"
     postits:
@@ -69,7 +69,7 @@ sections:
     title: The prototype
     intro: >
       The final prototype integrates all refinements into a cohesive, polished
-      interface — showing the redesigned app's potential to improve the customer
+      interface, showing the redesigned app's potential to improve the customer
       experience.
     src: "https://embed.figma.com/proto/qkHer0DHHf3FEsmWTseLtD/Refonte-La-poste?node-id=39-1803&p=f&scaling=scale-down&content-scaling=fixed&page-id=4%3A9020&starting-point-node-id=39%3A1793&embed-host=share"
     height: 700

@@ -6,7 +6,7 @@ layout: secondary
 vignette: "/image/BNP logos.png"
 order: 7
 
-title: GARI — AI Assistant
+title: GARI, AI Assistant
 subtitle: >
   GARI, an LLM-powered assistant designed to support the bank counselor.
 client: BNP Paribas
@@ -20,8 +20,8 @@ heroImage: "/GARI images/GARI hero image.svg"
 context: >
   GARI is an AI-powered assistant designed to help bank advisors manage their daily
   tasks more effectively. Using advanced AI and natural-language processing, GARI
-  offers real-time support — answering internal queries, automating repetitive
-  actions and surfacing quick insights on client data — so advisors can focus on
+  offers real-time support, answering internal queries, automating repetitive
+  actions and surfacing quick insights on client data, so advisors can focus on
   high-value interactions with their clients.
 demand: >
   I was brought in to propose a vision and gather user needs for the assistant's
@@ -35,7 +35,7 @@ sections:
     title: Design steps
     image: "/French tax project img/Processing-pana.svg"
     steps:
-      - label: Research — benchmark
+      - label: "Research: benchmark"
         text: >
           Analyzed advisor tasks and benchmarked existing assistants such as ChatGPT
           and Gemini to find the key features.
@@ -47,13 +47,13 @@ sections:
         text: >
           Created UI sketches focused on simplicity and ease of use for quick
           adoption.
-      - label: User testing — diary
+      - label: "User testing: diary"
         text: >
           Advisors tested GARI over time through a diary study, feeding back insights
           that refined usability and performance.
 
   - type: postits
-    title: Research — benchmark
+    title: "Research: benchmark"
     intro: >
       The research mapped the advisors' day-to-day challenges and benchmarked leading
       AI platforms to understand which patterns to adopt.
@@ -71,9 +71,9 @@ sections:
   - type: gallery
     title: Feature ideation
     intro: >
-      We focused on features that simplify the advisor's routine — an AI assistant
+      We focused on features that simplify the advisor's routine, an AI assistant
       for internal queries, a task-automation engine for repetitive work and an
-      intelligent alert system — all without overwhelming users with complexity.
+      intelligent alert system, all without overwhelming users with complexity.
     items:
       - image: "/GARI images/Ideation & feature building.png"
 
@@ -83,7 +83,7 @@ sections:
       - image: "/GARI images/GARI image desktop.svg"
 
   - type: gallery
-    title: User testing — user diary
+    title: "User testing: user diary"
     intro: >
       Advisors used GARI over an extended period, logging their experience and
       feedback. This hands-on input helped refine the system to be effective and easy

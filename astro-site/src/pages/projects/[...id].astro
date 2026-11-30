@@ -32,7 +32,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
 };
 ---
 
-<BaseLayout title={`${d.title} — Louis Cochet`} description={d.subtitle}>
+<BaseLayout title={`${d.title} · Louis Cochet`} description={d.subtitle}>
   <Header />
 
   <!-- ============ HERO ============ -->
@@ -45,7 +45,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
         <span>All projects</span>
       </a>
       <p class="eyebrow hero-kicker">
-        {d.cardKicker}{d.year ? ` — ${d.year}` : ''}
+        {d.cardKicker}{d.year ? ` · ${d.year}` : ''}
       </p>
       <h1 class="hero-title">{d.title}</h1>
       {d.subtitle && <p class="hero-sub">{d.subtitle}</p>}

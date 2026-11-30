@@ -31,7 +31,7 @@ sections:
     title: Design steps
     image: "/French tax project img/Processing-pana.svg"
     steps:
-      - label: Research — concept map
+      - label: "Research: concept map"
         text: >
           Analyzed the existing process and mapped the challenges and needs of the
           employees involved in safe break-ins.
@@ -49,7 +49,7 @@ sections:
           feedback before development.
 
   - type: postits
-    title: Research — concept map
+    title: "Research: concept map"
     intro: >
       We mapped how users interact with the current system to spot inefficiencies and
       define the core requirements guiding the rest of the project.
@@ -65,7 +65,7 @@ sections:
   - type: gallery
     title: Ideation
     intro: >
-      We began shaping the interface and experience from the research — simplifying
+      We began shaping the interface and experience from the research, simplifying
       complex workflows, ensuring visual clarity so users can follow each step, and
       embedding the necessary security measures within the design.
     items:

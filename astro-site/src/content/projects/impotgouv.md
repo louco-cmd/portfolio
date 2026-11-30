@@ -18,12 +18,12 @@ tools:
   - Design system
 heroImage: "/French tax project img/French tax hero.svg"
 context: >
-  France is known for its complex tax system — but does any country truly approach
+  France is known for its complex tax system, but does any country truly approach
   tax declaration with a UX perspective? This project stems from a simple question:
   why do we need tax consultants just to understand how to file taxes? Paying taxes
   is a civic duty everyone should be able to fulfil with ease, so why is it such a
-  painful experience? The aim is to make the tax system more user-friendly — perhaps
-  even enjoyable — and maybe cure the widespread "administrative phobia".
+  painful experience? The aim is to make the tax system more user-friendly, perhaps
+  even enjoyable, and maybe cure the widespread "administrative phobia".
 objectives:
   - Leverage UX best practices (e.g. progressive disclosure) for a smoother, more intuitive experience.
   - Integrate cutting-edge technology such as AI-powered LLMs specialized in tax queries.
@@ -49,14 +49,14 @@ sections:
           Built prototypes to test the new concepts and gather feedback.
 
   - type: postits
-    title: Research — ergonomic review
+    title: "Research: ergonomic review"
     intro: >
       The ergonomic review focused on where the website could be more user-friendly:
       layout, ease of navigation and accessibility.
     image: "/French tax project img/Etude ergonomique.png"
     postits:
       - title: Unity
-        text: Harmonize style and actions — the same look and feel should imply the same effect.
+        text: Harmonize style and actions, the same look and feel should imply the same effect.
       - title: Distinction
         text: Be clearer in the information hierarchy.
       - title: Guidance

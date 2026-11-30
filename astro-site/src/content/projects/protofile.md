@@ -1,7 +1,7 @@
 ---
 cardKicker: Product
 cardTitle: DESIGN → CODE → TEST
-cardSubtitle: ProtoFile — Trip.com internal tool
+cardSubtitle: ProtoFile, Trip.com internal tool
 layout: large
 vignette: "/protofile/logo-icon.svg"
 cardLogoCenter: true
@@ -10,13 +10,13 @@ order: -1
 title: ProtoFile
 subtitle: >
   An internal workspace that connects a design system, production pages and
-  live prototypes — so a team can go from a Figma reference to a playable,
+  live prototypes, so a team can go from a Figma reference to a playable,
   code-based prototype, run unmoderated user tests, and read the results in
   one place.
-client: Trip.com Group — internal tool (Trip.com / Ctrip)
-role: "UX Designer, Developer & Product Manager — POC"
+client: Trip.com Group, internal tool (Trip.com / Ctrip)
+role: "UX Designer, Developer & Product Manager, POC"
 year: "2026"
-scope: "Internal platform — design system, prototyping, user testing & analytics"
+scope: "Internal platform, design system, prototyping, user testing & analytics"
 tools:
   - Figma
   - Pencil
@@ -28,18 +28,18 @@ context: >
   components get recopied on every screen. ProtoFile closes the loop between
   design and user proof: start from a Figma or Pencil reference, let an AI agent
   turn it into a playable React page, compose multi-page journeys, have them
-  tested remotely — with screen and voice recording — and read the results in
+  tested remotely, with screen and voice recording, and read the results in
   the same tool. The goal: get from design to user proof without going through
   frozen mockups.
 demand: >
-  Build a living library — components and immutable reference pages — plus
+  Build a living library, components and immutable reference pages, plus
   prototypes in real code (responsive, with real data), flows, an unmoderated
   testing module and analytics. The target loop: design reference → AI brief →
   code prototype → flow → user test → analytics → iteration.
 objectives:
   - Replace recopied components with a living, multi-brand design-system library.
   - Turn design references into real, responsive, code-based prototypes via AI.
-  - Make prototypes testable end-to-end — unmoderated, recorded, and analyzed.
+  - Make prototypes testable end-to-end, unmoderated, recorded, and analyzed.
   - Keep design, prototype, journey, test and analytics in a single workspace.
 
 sections:
@@ -51,11 +51,11 @@ sections:
     postits:
       - title: Slow to vary
         text: >
-          Figma prototypes are tedious to branch and re-test — iterating on a
+          Figma prototypes are tedious to branch and re-test, iterating on a
           flow means rebuilding frames by hand.
       - title: Hard to test
         text: >
-          Static mockups can't be tested finely — no real data, no real
+          Static mockups can't be tested finely, no real data, no real
           responsiveness, no reliable way to watch a user actually use them.
       - title: Recopied components
         text: >
@@ -63,10 +63,10 @@ sections:
           library and the screens drift apart over time.
 
   - type: steps
-    title: The loop — design to user proof
+    title: "The loop: design to user proof"
     intro: >
       ProtoFile chains the whole cycle into one tool, from a design reference all
-      the way to analyzed user tests — and back around for the next iteration.
+      the way to analyzed user tests, and back around for the next iteration.
     steps:
       - label: Design reference
         text: >
@@ -74,8 +74,8 @@ sections:
           surfaced through MCP integrations.
       - label: AI brief
         text: >
-          The app generates a tightly constrained markdown brief — files to
-          produce, component-reuse policy, checks — for a code agent.
+          The app generates a tightly constrained markdown brief, files to
+          produce, component-reuse policy, checks, for a code agent.
       - label: Code prototype
         text: >
           A code agent (Claude Code, Codex…) returns a real React page:
@@ -90,20 +90,20 @@ sections:
           closing questionnaire.
       - label: Analytics
         text: >
-          Read hit/scroll maps, KPIs, path analysis and per-tester reports — then
+          Read hit/scroll maps, KPIs, path analysis and per-tester reports, then
           iterate.
 
   - type: steps
     title: One living library, two brands
     intro: >
-      A multi-brand workspace — switch Trip / Ctrip in the header; each brand
+      A multi-brand workspace, switch Trip / Ctrip in the header; each brand
       keeps its own tokens, atoms, components, pages and prototypes, with no
       cross-import.
     steps:
       - label: Component gallery
         text: >
           Atom / cell / organism levels, mobile or desktop, filters by page of
-          use, showcases and variants — including forks born from a prototype,
+          use, showcases and variants, including forks born from a prototype,
           with their base and a live preview.
       - label: Immutable default pages
         text: >
@@ -113,17 +113,17 @@ sections:
       - label: Design → code pipeline
         text: >
           "New prototype", "New default page" and "Add component" each ask for a
-          design link and a prompt, then produce a ready-to-run AI brief — each
+          design link and a prompt, then produce a ready-to-run AI brief, each
           request tracked by id until the prototype ships.
 
   - type: gallery
     title: The component gallery
     intro: >
-      Atoms, cells and organisms per brand — filtered by platform and page of
+      Atoms, cells and organisms per brand, filtered by platform and page of
       use, with showcases, variants and prototype-born forks.
     items:
       - image: "/protofile/components.svg"
-        caption: Placeholder — component gallery (to be replaced)
+        caption: Placeholder, component gallery (to be replaced)
 
   - type: steps
     title: Prototypes, flows & questionnaires
@@ -142,8 +142,8 @@ sections:
           flows, a nav rail and sharing.
       - label: End-of-flow questionnaire
         text: >
-          A builder with five question types — single choice, multiple choice,
-          Likert scale, ranking, star rating — full-screen run, a thank-you page
+          A builder with five question types, single choice, multiple choice,
+          Likert scale, ranking, star rating, full-screen run, a thank-you page
           and XLS export.
 
   - type: gallery
@@ -153,25 +153,25 @@ sections:
       stitching pages, overlays and exits into a journey.
     items:
       - image: "/protofile/prototype-player.svg"
-        caption: Placeholder — prototype player (to be replaced)
+        caption: Placeholder, prototype player (to be replaced)
       - image: "/protofile/flows.svg"
-        caption: Placeholder — flow builder (to be replaced)
+        caption: Placeholder, flow builder (to be replaced)
 
   - type: steps
     title: Unmoderated testing
     intro: >
       A standalone test link (/test/&lt;flow&gt;) with no ProtoFile chrome and no
-      access to the rest of the site — built so a remote tester can run it alone.
+      access to the rest of the site, built so a remote tester can run it alone.
     steps:
       - label: Guided briefing
         text: >
-          A two-step briefing — a customizable researcher message plus illustrated
-          recording instructions — with the start locked until recording is
+          A two-step briefing, a customizable researcher message plus illustrated
+          recording instructions, with the start locked until recording is
           confirmed.
       - label: Smart exit gate
         text: >
           The way out only appears once every page has been seen and every key
-          interaction tried — never hidden behind a prototype button.
+          interaction tried, never hidden behind a prototype button.
       - label: Browser capture
         text: >
           On desktop the test records screen and mic in-browser (getDisplayMedia +
@@ -182,16 +182,16 @@ sections:
   - type: gallery
     title: The standalone test
     intro: >
-      The /test link a remote tester opens — no ProtoFile chrome, a guided
+      The /test link a remote tester opens, no ProtoFile chrome, a guided
       briefing, and the exit gate that only appears once everything's been tried.
     items:
       - image: "/protofile/unmoderated-test.svg"
-        caption: Placeholder — unmoderated test (to be replaced)
+        caption: Placeholder, unmoderated test (to be replaced)
 
   - type: steps
     title: Analytics
     intro: >
-      Results are read in the same tool — for a single prototype or a whole flow.
+      Results are read in the same tool, for a single prototype or a whole flow.
     steps:
       - label: Prototype analytics
         text: >
@@ -216,9 +216,9 @@ sections:
       Google-Analytics-style Sankey path of clicks.
     items:
       - image: "/protofile/analytics-prototype.svg"
-        caption: Placeholder — prototype analytics (to be replaced)
+        caption: Placeholder, prototype analytics (to be replaced)
       - image: "/protofile/analytics-flow.svg"
-        caption: Placeholder — flow analytics (to be replaced)
+        caption: Placeholder, flow analytics (to be replaced)
 
   - type: steps
     title: Craft & engineering
@@ -240,7 +240,7 @@ sections:
         text: >
           Installable PWA (manifest, service worker, offline cache, auto-update);
           GitLab CI verifies and builds, and GitLab Pages serves a static demo
-          mode (hash routing, relative base) — the Express server runs only
+          mode (hash routing, relative base), the Express server runs only
           locally.
 
   - type: postits
@@ -249,11 +249,11 @@ sections:
       A working POC, already covering two design systems end to end.
     postits:
       - title: 2 brands
-        text: Two design systems — Trip and Ctrip — fully isolated.
+        text: Two design systems, Trip and Ctrip, fully isolated.
       - title: 144 components
-        text: 98 Trip, 46 Ctrip — atoms, cells and organisms.
+        text: 98 Trip, 46 Ctrip, atoms, cells and organisms.
       - title: 16 default pages
-        text: 12 Trip, 4 Ctrip — frozen, versioned production templates.
+        text: 12 Trip, 4 Ctrip, frozen, versioned production templates.
       - title: 15 prototypes
         text: Code-based prototypes in an auto-discovered registry.
       - title: 6 flows
@@ -264,15 +264,15 @@ sections:
   - type: postits
     title: Honest limits
     intro: >
-      What the POC deliberately does — and doesn't — do yet.
+      What the POC deliberately does, and doesn't, do yet.
     postits:
       - title: Demo data
         text: >
           Flow analytics and testers are seeded demo data; real answers and
-          videos stay on the device — there's no collection backend yet.
+          videos stay on the device, there's no collection backend yet.
       - title: Local account
         text: >
-          No real authentication — the "account" and the AI key are stored
+          No real authentication, the "account" and the AI key are stored
           locally.
       - title: Static public demo
         text: >
@@ -280,6 +280,6 @@ sections:
           deletion, metadata) run only locally.
       - title: Agent-driven generation
         text: >
-          Prototype generation relies on a code agent reading the design via MCP —
+          Prototype generation relies on a code agent reading the design via MCP,
           not a standalone in-browser converter.
 ---

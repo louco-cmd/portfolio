@@ -8,7 +8,7 @@ order: 5
 
 title: TotalEnergies Singapore
 subtitle: >
-  Institutional website revamp — the hub for Asia Pacific and the Middle East.
+  Institutional website revamp, the hub for Asia Pacific and the Middle East.
 client: TotalEnergies
 role: Project lead · Design
 year: "2023"
@@ -39,7 +39,7 @@ sections:
       at refining the experience and ensuring accessibility for everyone.
     image: "/French tax project img/Processing-pana.svg"
     steps:
-      - label: Structure — card sorting
+      - label: "Structure: card sorting"
         text: >
           Organized content through user-centered card-sorting sessions to create a
           logical, intuitive site structure.
@@ -68,7 +68,7 @@ sections:
   - type: gallery
     title: TotalEnergies rebranding
     intro: >
-      I played a key role in the digital side of the rebranding — revamping the
+      I played a key role in the digital side of the rebranding, revamping the
       website to the new identity, then helping regional teams transition their
       digital assets while keeping global consistency.
     items:
@@ -83,7 +83,7 @@ sections:
     title: Deployment & results
     intro: >
       After interviewing over 10 business units to represent the company's impact
-      across 80 pages, we saw significant improvements — and positioned Singapore as
+      across 80 pages, we saw significant improvements, and positioned Singapore as
       a model for other APME countries to modernize their web presence.
     postits:
       - title: "+80%"

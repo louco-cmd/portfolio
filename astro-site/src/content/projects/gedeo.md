@@ -6,7 +6,7 @@ layout: secondary
 vignette: "/image/BNP logos.png"
 order: 8
 
-title: GEDEO — Manager Dashboard
+title: GEDEO, Manager Dashboard
 subtitle: >
   A manager dashboard view for a process-management tool.
 client: BNP Paribas
@@ -64,7 +64,7 @@ sections:
     title: Prioritization
     intro: >
       Guided by the Product Owner's strategic vision, we used the MoSCoW matrix to
-      identify must-haves, should-haves, could-haves and won't-haves — balancing
+      identify must-haves, should-haves, could-haves and won't-haves, balancing
       product strategy with user needs for an impactful, user-centric dashboard.
     items:
       - image: "/Pilotage manager images/priorization.png"
