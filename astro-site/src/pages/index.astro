@@ -306,20 +306,20 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   .pcard-plate img { width: clamp(84px, 14vw, 120px); height: auto; display: block; }
   .pcard:hover .pcard-plate { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45); }
 
-  /* square brand logo, centered on the card */
+  /* square brand logo, on the right of the card */
   .pcard-logo-center {
     position: absolute;
-    left: 50%;
-    top: 42%;
-    transform: translate(-50%, -50%);
-    width: clamp(104px, 22%, 168px);
+    right: clamp(16px, 5%, 32px);
+    top: 50%;
+    transform: translateY(-50%);
+    width: clamp(64px, 14%, 104px);
     height: auto;
     z-index: 1;
-    border-radius: 22px;
-    filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.45));
+    border-radius: 16px;
+    filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45));
     transition: transform 0.4s ease;
   }
-  .pcard:hover .pcard-logo-center { transform: translate(-50%, -50%) scale(1.04); }
+  .pcard:hover .pcard-logo-center { transform: translateY(-50%) scale(1.04); }
 
   .pcard-body { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 8px; }
   .pcard-body h3 { font-family: var(--font-light); font-weight: 300; font-size: clamp(1.4rem, 3vw, 2.2rem); color: var(--text); letter-spacing: -0.01em; }
