@@ -131,6 +131,49 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
     </div>
   </section>
 
+  <!-- ================= EXPERIENCE ================= -->
+  <section class="section-exp" aria-label="Work experience">
+    <div class="container exp-inner" data-reveal>
+      <header class="exp-head">
+        <p class="eyebrow">Experience</p>
+        <h2>Where I have worked</h2>
+      </header>
+
+      <ol class="exp-list">
+        <li class="exp-item">
+          <div class="exp-role">UX Designer</div>
+          <div class="exp-org">Trip.com</div>
+          <div class="exp-meta"><span>Sep 2025 — Present</span><span>Shanghai, China</span></div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">Product Designer</div>
+          <div class="exp-org">Devoteam</div>
+          <div class="exp-meta"><span>Jan 2023 — Aug 2025</span><span>Paris, France</span></div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">Product Owner</div>
+          <div class="exp-org">Devoteam</div>
+          <div class="exp-meta"><span>Sep 2021 — Dec 2022</span><span>Paris, France</span></div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">UX Product Owner</div>
+          <div class="exp-org">TotalEnergies · V.I.E.</div>
+          <div class="exp-meta"><span>Sep 2019 — Aug 2021</span><span>Singapore</span></div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">Digital Project Manager</div>
+          <div class="exp-org">Arval · BNP Paribas Group</div>
+          <div class="exp-meta"><span>Sep 2017 — Aug 2019</span><span>Rueil-Malmaison, France</span></div>
+        </li>
+        <li class="exp-item">
+          <div class="exp-role">Community Manager</div>
+          <div class="exp-org">Elzéar Executive Search</div>
+          <div class="exp-meta"><span>Apr 2017 — Jul 2017</span><span>Paris, France</span></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
   <!-- ================= INTERNATIONAL JOURNEY ================= -->
   <section class="section-journey" aria-label="Where I have studied and worked">
     <div class="container journey-inner" data-reveal>
@@ -416,6 +459,28 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
     max-width: 20ch; color: var(--text);
   }
 
+  /* ============ EXPERIENCE ============ */
+  .section-exp { padding-block: clamp(72px, 11vw, 150px); border-top: 1px solid var(--line); }
+  .exp-head { margin-bottom: var(--s-5); }
+  .exp-head h2 {
+    font-family: var(--font-light); font-weight: 500;
+    font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: -0.01em; margin-top: 10px;
+  }
+  .exp-list { list-style: none; max-width: 820px; }
+  .exp-item {
+    display: grid; grid-template-columns: 1fr auto; column-gap: var(--s-4); row-gap: 4px;
+    align-items: baseline; padding: var(--s-3) 0; border-bottom: 1px solid var(--line);
+  }
+  .exp-item:first-child { padding-top: 0; }
+  .exp-role { grid-column: 1; grid-row: 1; color: var(--text); font-weight: 500; font-size: clamp(1.1rem, 2vw, 1.35rem); }
+  .exp-org { grid-column: 1; grid-row: 2; color: var(--text-muted); font-size: 0.95rem; }
+  .exp-meta {
+    grid-column: 2; grid-row: 1 / span 2;
+    display: flex; flex-direction: column; align-items: flex-end; justify-content: center;
+    gap: 3px; text-align: right; color: var(--text-dim); font-size: 0.82rem;
+    font-variant-numeric: tabular-nums;
+  }
+
   /* ============ INTERNATIONAL JOURNEY ============ */
   .section-journey { padding-block: clamp(72px, 11vw, 150px); border-top: 1px solid var(--line); }
   .journey-head { text-align: center; margin-bottom: var(--s-5); }
@@ -472,6 +537,11 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
     .work-head h2 { font-size: clamp(1.9rem, 9vw, 2.6rem); overflow-wrap: break-word; }
     .section-about { padding-block: clamp(48px, 10vw, 80px); }
     .journey-legend { grid-template-columns: 1fr; max-width: 340px; }
+    .exp-item { grid-template-columns: 1fr; }
+    .exp-meta {
+      grid-column: 1; grid-row: 3; align-items: flex-start; text-align: left;
+      flex-direction: row; gap: 12px; margin-top: 4px;
+    }
   }
 </style>
 
