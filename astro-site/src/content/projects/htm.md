@@ -5,7 +5,7 @@ cardSubtitle: New tool creation
 layout: secondary
 vignette: "/image/bnp-p.png"
 cardLogoPlate: true
-order: 9
+order: 6
 
 title: Human Task Manager
 subtitle: >

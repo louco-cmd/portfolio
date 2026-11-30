@@ -4,7 +4,7 @@ cardTitle: WEBSITE REVAMP
 cardSubtitle: Fencing club
 layout: large
 cover: "/image/escrime tuile.jpg"
-order: 1
+order: 4
 
 title: Paris Fencing Club
 subtitle: Rethinking the institutional website of a fast-growing Parisian fencing club, clearer information, calmer interface, fewer support requests.

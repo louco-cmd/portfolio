@@ -5,7 +5,7 @@ cardSubtitle: Digital process design
 layout: secondary
 vignette: "/image/bnp-p.png"
 cardLogoPlate: true
-order: 6
+order: 9
 
 title: Safe Break-in Process
 subtitle: >

@@ -5,7 +5,7 @@ cardSubtitle: Totalenergies Singapore
 layout: secondary
 vignette: "/image/total-p.png"
 cardLogoPlate: true
-order: 5
+order: 1
 
 title: TotalEnergies Singapore
 subtitle: >

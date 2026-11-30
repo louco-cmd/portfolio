@@ -5,7 +5,7 @@ cardSubtitle: La banque Postale
 layout: large
 vignette: "/image/laposte-p.png"
 cardLogoPlate: true
-order: 4
+order: 2
 
 title: La Banque Postale
 subtitle: >

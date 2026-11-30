@@ -11,7 +11,7 @@ title: Jiayou
 subtitle: >
   A pocket-sized app to build Chinese vocabulary, master HSK levels, and
   practice Mandarin through flashcards, quizzes and duels, now a company and
-  winner of the CCI France Chine Entrepreneur award.
+  winner of the Public Prize at the CCI France Chine Challenge Entrepreneur.
 client: Personal product → startup
 role: "Founder, solo product, design & development"
 year: "2026"
@@ -26,8 +26,8 @@ context: >
   While living in China, I needed to learn Chinese and keep track of my own
   progress, but no existing tool really fit the way I wanted to learn. So I
   built my own. It grew into a social platform I play on with my friends, and
-  then into a company that went on to win the Entrepreneur award of the
-  CCI France Chine (the French-Chinese Chamber of Commerce). Jiayou is a free Chinese-learning
+  then into a company that went on to win the Public Prize at the CCI France Chine
+  Challenge Entrepreneur (the French-Chinese Chamber of Commerce). Jiayou is a free Chinese-learning
   app for iOS, Android and the web: capture any word you meet, master it with
   smart quizzes, challenge friends in duels, and learn together through a
   growing community, all in one pocket-sized app.
@@ -174,6 +174,6 @@ sections:
         text: A 5-star rating on the Apple App Store.
       - title: 35k+ words
         text: A collaborative database of 35,000+ words across 3 languages.
-      - title: Award-winning
-        text: Winner of the CCI France Chine Entrepreneur award, and still growing.
+      - title: Public Prize winner
+        text: Won the Public Prize at the CCI France Chine Challenge Entrepreneur.
 ---
