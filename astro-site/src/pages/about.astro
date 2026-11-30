@@ -4,6 +4,40 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
 const LINKEDIN = 'https://www.linkedin.com/in/louis-cochet-9362b8135/';
+
+// Where I've studied & worked. Each spot is a country hotspot on the map.
+// orgs: use `img` for a real logo (on a white chip) or `mono` + `color` for a tinted monogram chip.
+const journey = [
+  {
+    pos: 'left:47.9%;top:19.8%',
+    flag: '🇫🇷',
+    place: 'France · Paris',
+    orgs: [
+      { name: 'BNP Paribas', img: '/image/bnp-p.png' },
+      { name: 'Devoteam', mono: 'D', color: '#f6372b' },
+      { name: 'Rexel', mono: 'R', color: '#005eb8' },
+    ],
+  },
+  {
+    pos: 'left:69.6%;top:36.5%',
+    flag: '🇮🇳',
+    place: 'India · Vellore',
+    orgs: [{ name: 'Vellore Institute of Technology', mono: 'VIT', color: '#f4820b' }],
+  },
+  {
+    pos: 'left:76.0%;top:49.1%',
+    flag: '🇸🇬',
+    place: 'Singapore',
+    up: true,
+    orgs: [{ name: 'TotalEnergies', img: '/image/total-p.png' }],
+  },
+  {
+    pos: 'left:80.5%;top:31.5%',
+    flag: '🇨🇳',
+    place: 'China · Shanghai',
+    orgs: [{ name: 'Trip.com', mono: 'T', color: '#287dfa' }],
+  },
+];
 ---
 
 <BaseLayout
@@ -91,41 +125,46 @@ const LINKEDIN = 'https://www.linkedin.com/in/louis-cochet-9362b8135/';
       <div class="journey-map">
         <img src="/image/world-journey.svg" alt="World map highlighting France, India, Singapore and China" loading="lazy" decoding="async" />
 
-        <button class="jm-pin" style="left:47.9%;top:19.8%" aria-label="France: Devoteam, BNP Paribas, Rexel">
-          <span class="jm-dot" aria-hidden="true"></span>
-          <span class="jm-card"><strong>France · Paris</strong><span>Devoteam · BNP Paribas · Rexel</span></span>
-        </button>
-        <button class="jm-pin" style="left:69.6%;top:36.5%" aria-label="India: Vellore Institute of Technology">
-          <span class="jm-dot" aria-hidden="true"></span>
-          <span class="jm-card"><strong>India · Vellore</strong><span>Vellore Institute of Technology</span></span>
-        </button>
-        <button class="jm-pin" style="left:76.0%;top:49.1%" aria-label="Singapore: TotalEnergies">
-          <span class="jm-dot" aria-hidden="true"></span>
-          <span class="jm-card jm-card--up"><strong>Singapore</strong><span>TotalEnergies</span></span>
-        </button>
-        <button class="jm-pin" style="left:80.5%;top:31.5%" aria-label="China: Trip.com">
-          <span class="jm-dot" aria-hidden="true"></span>
-          <span class="jm-card"><strong>China · Shanghai</strong><span>Trip.com</span></span>
-        </button>
+        {journey.map((j) => (
+          <button class="jm-pin" style={j.pos} aria-label={`${j.place}: ${j.orgs.map((o) => o.name).join(', ')}`}>
+            <span class="jm-hot" aria-hidden="true"></span>
+            <span class:list={['jm-card', j.up && 'jm-card--up']}>
+              <span class="jm-card-head">
+                <span class="jm-flag" aria-hidden="true">{j.flag}</span>
+                <strong>{j.place}</strong>
+              </span>
+              <span class="jm-orgs">
+                {j.orgs.map((o) => (
+                  <span class="jm-org">
+                    {o.img
+                      ? <span class="jm-chip"><img src={o.img} alt="" /></span>
+                      : <span class="jm-chip jm-chip--mono" style={`background:${o.color}`}>{o.mono}</span>}
+                    <span class="jm-org-name">{o.name}</span>
+                  </span>
+                ))}
+              </span>
+            </span>
+          </button>
+        ))}
       </div>
 
       <ul class="journey-legend">
-        <li>
-          <span class="jl-dot" aria-hidden="true"></span>
-          <div><strong>France · Paris</strong><span>Devoteam · BNP Paribas · Rexel</span></div>
-        </li>
-        <li>
-          <span class="jl-dot" aria-hidden="true"></span>
-          <div><strong>India · Vellore</strong><span>Vellore Institute of Technology</span></div>
-        </li>
-        <li>
-          <span class="jl-dot" aria-hidden="true"></span>
-          <div><strong>Singapore</strong><span>TotalEnergies</span></div>
-        </li>
-        <li>
-          <span class="jl-dot" aria-hidden="true"></span>
-          <div><strong>China · Shanghai</strong><span>Trip.com</span></div>
-        </li>
+        {journey.map((j) => (
+          <li>
+            <span class="jl-flag" aria-hidden="true">{j.flag}</span>
+            <div>
+              <strong>{j.place}</strong>
+              <span class="jl-orgs">
+                {j.orgs.map((o) => (
+                  o.img
+                    ? <span class="jm-chip"><img src={o.img} alt="" /></span>
+                    : <span class="jm-chip jm-chip--mono" style={`background:${o.color}`}>{o.mono}</span>
+                ))}
+                <span class="jl-names">{j.orgs.map((o) => o.name).join(' · ')}</span>
+              </span>
+            </div>
+          </li>
+        ))}
       </ul>
     </div>
   </section>
@@ -202,44 +241,79 @@ const LINKEDIN = 'https://www.linkedin.com/in/louis-cochet-9362b8135/';
     -webkit-mask-image: radial-gradient(130% 120% at 50% 45%, #000 60%, transparent 100%);
     mask-image: radial-gradient(130% 120% at 50% 45%, #000 60%, transparent 100%);
   }
+  /* Country hotspot — no permanent marker, a gentle beacon that lights up on hover */
   .jm-pin {
     position: absolute; transform: translate(-50%, -50%);
-    width: 18px; height: 18px; padding: 0; border: 0; background: none; cursor: pointer;
+    width: clamp(42px, 5.2vw, 64px); height: clamp(42px, 5.2vw, 64px);
+    display: flex; align-items: center; justify-content: center;
+    padding: 0; border: 0; background: none; cursor: pointer;
   }
-  .jm-dot {
-    display: block; width: 12px; height: 12px; border-radius: 50%; background: #fff;
-    box-shadow: 0 0 0 5px rgba(152, 0, 235, 0.28), 0 0 12px rgba(152, 0, 235, 0.55);
-    transition: box-shadow 0.3s ease;
+  .jm-hot {
+    position: relative;
+    width: 10px; height: 10px; border-radius: 50%;
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.10), 0 0 12px rgba(255, 255, 255, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
   }
-  .jm-pin:hover .jm-dot, .jm-pin:focus-visible .jm-dot {
-    box-shadow: 0 0 0 7px rgba(152, 0, 235, 0.42), 0 0 20px rgba(152, 0, 235, 0.85);
+  .jm-hot::after {
+    content: ''; position: absolute; inset: -7px; border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    animation: jm-pulse 2.6s ease-out infinite;
   }
+  @keyframes jm-pulse {
+    0% { transform: scale(0.6); opacity: 0.8; }
+    80%, 100% { transform: scale(1.5); opacity: 0; }
+  }
+  .jm-pin:hover .jm-hot, .jm-pin:focus-visible .jm-hot {
+    transform: scale(1.35);
+    box-shadow: 0 0 0 7px rgba(255, 255, 255, 0.16), 0 0 24px rgba(255, 255, 255, 0.6);
+  }
+
   .jm-card {
-    position: absolute; bottom: 160%; left: 50%; transform: translate(-50%, 6px);
-    width: max-content; max-width: 230px; text-align: left;
-    background: var(--surface-2); border: 1px solid var(--line-strong); border-radius: 12px;
-    padding: 10px 14px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    position: absolute; bottom: 150%; left: 50%; transform: translate(-50%, 6px);
+    width: max-content; max-width: 260px; text-align: left;
+    background: var(--surface-2); border: 1px solid var(--line-strong); border-radius: 14px;
+    padding: 12px 14px; box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
     opacity: 0; pointer-events: none; transition: opacity 0.25s ease, transform 0.25s ease;
     z-index: 5;
   }
-  .jm-card--up { bottom: auto; top: 160%; transform: translate(-50%, -6px); }
-  .jm-card strong { display: block; color: var(--text); font-weight: 500; font-size: 0.92rem; }
-  .jm-card span { color: var(--text-muted); font-size: 0.82rem; }
+  .jm-card--up { bottom: auto; top: 150%; transform: translate(-50%, -6px); }
+  .jm-card-head { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .jm-flag { font-size: 1.15rem; line-height: 1; }
+  .jm-card-head strong { color: var(--text); font-weight: 500; font-size: 0.94rem; }
+  .jm-orgs { display: flex; flex-direction: column; gap: 8px; }
+  .jm-org { display: flex; align-items: center; gap: 9px; }
+  .jm-org-name { color: var(--text-muted); font-size: 0.82rem; white-space: nowrap; }
   .jm-pin:hover .jm-card, .jm-pin:focus-within .jm-card {
     opacity: 1; transform: translate(-50%, 0);
   }
+
+  /* Shared logo / monogram chip */
+  .jm-chip {
+    flex: none; width: 24px; height: 24px; border-radius: 7px;
+    background: #fff; display: flex; align-items: center; justify-content: center;
+    overflow: hidden; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+  }
+  .jm-chip img { width: 84%; height: 84%; object-fit: contain; display: block; }
+  .jm-chip--mono {
+    color: #fff; font-family: var(--font-medium);
+    font-size: 0.64rem; font-weight: 600; letter-spacing: 0.01em;
+  }
+
   .journey-legend {
     display: none;
     list-style: none; max-width: 760px; margin: var(--s-5) auto 0;
-    grid-template-columns: repeat(2, 1fr); gap: var(--s-3) var(--s-4);
+    grid-template-columns: repeat(2, 1fr); gap: var(--s-4);
   }
-  .journey-legend li { display: flex; align-items: flex-start; gap: 14px; }
-  .jl-dot {
-    flex: none; width: 11px; height: 11px; margin-top: 6px; border-radius: 50%;
-    background: #ffffff; box-shadow: 0 0 0 4px rgba(152, 0, 235, 0.25);
+  .journey-legend li { display: flex; align-items: flex-start; gap: 12px; }
+  .jl-flag { flex: none; font-size: 1.35rem; line-height: 1; margin-top: 1px; }
+  .journey-legend strong { display: block; color: var(--text); font-weight: 500; font-size: 1rem; margin-bottom: 6px; }
+  .jl-orgs { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .jl-names { color: var(--text-muted); font-size: 0.86rem; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .jm-hot::after { animation: none; }
   }
-  .journey-legend strong { display: block; color: var(--text); font-weight: 500; font-size: 1rem; }
-  .journey-legend span:not(.jl-dot) { color: var(--text-muted); font-size: 0.9rem; }
 
   /* ============ CONTACT ============ */
   .section-contact { padding-block: clamp(64px, 10vw, 130px); border-top: 1px solid var(--line); text-align: center; }
