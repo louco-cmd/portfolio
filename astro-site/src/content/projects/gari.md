@@ -3,7 +3,7 @@ cardKicker: Mission
 cardTitle: AI ASSISTANT
 cardSubtitle: Interface conception
 layout: secondary
-vignette: "/image/BNP logos.png"
+vignette: "/image/bnp-w.png"
 order: 7
 
 title: GARI, AI Assistant

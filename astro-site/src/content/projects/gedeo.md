@@ -3,7 +3,7 @@ cardKicker: Mission
 cardTitle: DASHBOARD CONCEPTION
 cardSubtitle: For bank task management
 layout: secondary
-vignette: "/image/BNP logos.png"
+vignette: "/image/bnp-w.png"
 order: 8
 
 title: GEDEO, Manager Dashboard

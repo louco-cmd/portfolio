@@ -3,7 +3,7 @@ cardKicker: Personal project
 cardTitle: APP REVAMP
 cardSubtitle: La banque Postale
 layout: large
-vignette: "/image/la poste new logo.png"
+vignette: "/image/laposte-w.png"
 order: 4
 
 title: La Banque Postale

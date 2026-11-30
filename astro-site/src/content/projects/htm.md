@@ -3,7 +3,7 @@ cardKicker: Mission
 cardTitle: BANK TASK DISPENSER
 cardSubtitle: New tool creation
 layout: secondary
-vignette: "/image/BNP logos.png"
+vignette: "/image/bnp-w.png"
 order: 9
 
 title: Human Task Manager
