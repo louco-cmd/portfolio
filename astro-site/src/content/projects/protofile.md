@@ -3,8 +3,8 @@ cardKicker: Product
 cardTitle: DESIGN → CODE → TEST
 cardSubtitle: ProtoFile — Trip.com internal tool
 layout: large
-vignette: "/protofile/trip-logo.svg"
-cardLogoPlate: true
+vignette: "/protofile/logo-icon.svg"
+cardLogoCenter: true
 order: -1
 
 title: ProtoFile
