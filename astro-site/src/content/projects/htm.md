@@ -10,7 +10,7 @@ title: Human Task Manager
 subtitle: >
   A task dispenser for bank counselors — the right task, to the right person, at the right time.
 client: BNP Paribas
-role: UX Design
+role: "UX Lead — user research, design & usability testing"
 year: "2023"
 scope: New tool creation
 tools:
@@ -24,9 +24,11 @@ context: >
   business impact. HTM was initiated to address this by developing a tool to
   streamline task management.
 demand: >
-  We were tasked with designing a new tool from scratch that centralizes all advisor
-  tasks and improves the experience — helping to prioritize work and enhance
-  collaboration across branches.
+  As the UX lead on the project, I was tasked with designing a new tool from scratch
+  that centralizes all advisor tasks and improves the experience — helping to
+  prioritize work and enhance collaboration across branches. I ran the user research
+  (interviews and field observations), designed the wireframes and prototypes, and
+  led the usability testing.
 objectives:
   - Cover 80% of the collective requirements across the 7 involved entities.
   - Avoid relying on statistical displays.
@@ -64,8 +66,9 @@ sections:
   - type: postits
     title: Research — focus group & prioritization
     intro: >
-      We gathered insights from counselors through focus groups to understand their
-      main pain points, then designed the solution to address them.
+      I gathered insights from counselors through interviews, field observations and
+      focus groups to understand their main pain points, then designed the solution
+      to address them.
     image: "/HTM images/HTM-research.png"
     postits:
       - title: Understand issues
@@ -102,4 +105,20 @@ sections:
       counselors' needs; feedback helped finalize the features.
     items:
       - image: "/HTM images/HTM test utilisateurs desketop.svg"
+
+  - type: text
+    title: Outcome & learnings
+    body: >
+      The concept was validated through usability testing with counselors and shared
+      with the seven business entities as a common reference for task management. Like
+      many internal-tooling initiatives, it wasn't industrialized — priorities shifted
+      before a build was scheduled, so there are no production metrics to report.
+
+
+      What I take from it: designing a single tool meant to serve seven entities with
+      conflicting task-management habits taught me to arbitrate between stakeholder
+      groups rather than average them — focusing on the ~80% of needs they genuinely
+      share, and making the trade-offs explicit so the team could decide with eyes
+      open. It's also why I now push every concept toward a testable prototype early:
+      it's the fastest way to turn a political debate into a user-evidence one.
 ---
