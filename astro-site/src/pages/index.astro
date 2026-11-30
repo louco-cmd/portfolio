@@ -147,12 +147,12 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
         </li>
         <li class="exp-item">
           <div class="exp-role">Product Designer</div>
-          <div class="exp-org">Devoteam</div>
+          <div class="exp-org">Devoteam · BNP Paribas</div>
           <div class="exp-meta"><span>Jan 2023 — Aug 2025</span><span>Paris, France</span></div>
         </li>
         <li class="exp-item">
           <div class="exp-role">Product Owner</div>
-          <div class="exp-org">Devoteam</div>
+          <div class="exp-org">Devoteam · Rexel</div>
           <div class="exp-meta"><span>Sep 2021 — Dec 2022</span><span>Paris, France</span></div>
         </li>
         <li class="exp-item">
@@ -184,12 +184,29 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
 
       <div class="journey-map">
         <img src="/image/world-journey.svg" alt="World map highlighting France, India, Singapore and China" loading="lazy" decoding="async" />
+
+        <button class="jm-pin" style="left:48.0%;top:21.1%" aria-label="France: Devoteam, BNP Paribas, Rexel">
+          <span class="jm-dot" aria-hidden="true"></span>
+          <span class="jm-card"><strong>France · Paris</strong><span>Devoteam · BNP Paribas · Rexel</span></span>
+        </button>
+        <button class="jm-pin" style="left:69.6%;top:36.5%" aria-label="India: Vellore Institute of Technology">
+          <span class="jm-dot" aria-hidden="true"></span>
+          <span class="jm-card"><strong>India · Vellore</strong><span>Vellore Institute of Technology</span></span>
+        </button>
+        <button class="jm-pin" style="left:76.0%;top:49.1%" aria-label="Singapore: TotalEnergies">
+          <span class="jm-dot" aria-hidden="true"></span>
+          <span class="jm-card jm-card--up"><strong>Singapore</strong><span>TotalEnergies</span></span>
+        </button>
+        <button class="jm-pin" style="left:73.5%;top:27.3%" aria-label="China: Trip.com">
+          <span class="jm-dot" aria-hidden="true"></span>
+          <span class="jm-card"><strong>China · Shanghai</strong><span>Trip.com</span></span>
+        </button>
       </div>
 
       <ul class="journey-legend">
         <li>
           <span class="jl-dot" aria-hidden="true"></span>
-          <div><strong>France · Paris</strong><span>BNP Paribas · Rexel · Devoteam</span></div>
+          <div><strong>France · Paris</strong><span>Devoteam · BNP Paribas · Rexel</span></div>
         </li>
         <li>
           <span class="jl-dot" aria-hidden="true"></span>
@@ -488,15 +505,43 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
     font-family: var(--font-light); font-weight: 500;
     font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: -0.01em; margin-top: 10px;
   }
-  .journey-map {
-    max-width: 920px; margin: 0 auto;
+  .journey-map { position: relative; max-width: 920px; margin: 0 auto; }
+  .journey-map img {
+    display: block; width: 100%; height: auto;
     -webkit-mask-image: radial-gradient(130% 120% at 50% 45%, #000 60%, transparent 100%);
     mask-image: radial-gradient(130% 120% at 50% 45%, #000 60%, transparent 100%);
   }
-  .journey-map img { display: block; width: 100%; height: auto; }
+  /* interactive country markers (desktop) */
+  .jm-pin {
+    position: absolute; transform: translate(-50%, -50%);
+    width: 18px; height: 18px; padding: 0; border: 0; background: none; cursor: pointer;
+  }
+  .jm-dot {
+    display: block; width: 12px; height: 12px; border-radius: 50%; background: #fff;
+    box-shadow: 0 0 0 5px rgba(152, 0, 235, 0.28), 0 0 12px rgba(152, 0, 235, 0.55);
+    transition: box-shadow 0.3s ease;
+  }
+  .jm-pin:hover .jm-dot, .jm-pin:focus-visible .jm-dot {
+    box-shadow: 0 0 0 7px rgba(152, 0, 235, 0.42), 0 0 20px rgba(152, 0, 235, 0.85);
+  }
+  .jm-card {
+    position: absolute; bottom: 160%; left: 50%; transform: translate(-50%, 6px);
+    width: max-content; max-width: 230px; text-align: left;
+    background: var(--surface-2); border: 1px solid var(--line-strong); border-radius: 12px;
+    padding: 10px 14px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    opacity: 0; pointer-events: none; transition: opacity 0.25s ease, transform 0.25s ease;
+    z-index: 5;
+  }
+  .jm-card--up { bottom: auto; top: 160%; transform: translate(-50%, -6px); }
+  .jm-card strong { display: block; color: var(--text); font-weight: 500; font-size: 0.92rem; }
+  .jm-card span { color: var(--text-muted); font-size: 0.82rem; }
+  .jm-pin:hover .jm-card, .jm-pin:focus-within .jm-card {
+    opacity: 1; transform: translate(-50%, 0);
+  }
   .journey-legend {
+    display: none;
     list-style: none; max-width: 760px; margin: var(--s-5) auto 0;
-    display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s-3) var(--s-4);
+    grid-template-columns: repeat(2, 1fr); gap: var(--s-3) var(--s-4);
   }
   .journey-legend li { display: flex; align-items: flex-start; gap: 14px; }
   .jl-dot {
@@ -536,7 +581,9 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
     .work-head { padding-bottom: var(--s-3); }
     .work-head h2 { font-size: clamp(1.9rem, 9vw, 2.6rem); overflow-wrap: break-word; }
     .section-about { padding-block: clamp(48px, 10vw, 80px); }
-    .journey-legend { grid-template-columns: 1fr; max-width: 340px; }
+    .journey-legend { display: grid; grid-template-columns: 1fr; max-width: 340px; }
+    .jm-pin { pointer-events: none; }
+    .jm-card { display: none; }
     .exp-item { grid-template-columns: 1fr; }
     .exp-meta {
       grid-column: 1; grid-row: 3; align-items: flex-start; text-align: left;

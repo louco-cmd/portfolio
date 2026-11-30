@@ -3277,17 +3277,5 @@
 -->
 
 <g id="journey-pins">
-<circle cx="1302" cy="288" r="22" fill="#9800eb" opacity="0.22"/>
-<circle cx="1302" cy="288" r="11" fill="#9800eb" opacity="0.5"/>
-<circle cx="1302" cy="288" r="6.5" fill="#ffffff" stroke="#9800eb" stroke-width="2"/>
-<circle cx="1904" cy="596" r="22" fill="#9800eb" opacity="0.22"/>
-<circle cx="1904" cy="596" r="11" fill="#9800eb" opacity="0.5"/>
-<circle cx="1904" cy="596" r="6.5" fill="#ffffff" stroke="#9800eb" stroke-width="2"/>
-<circle cx="2093" cy="686" r="22" fill="#9800eb" opacity="0.22"/>
-<circle cx="2093" cy="686" r="11" fill="#9800eb" opacity="0.5"/>
-<circle cx="2093" cy="686" r="6.5" fill="#ffffff" stroke="#9800eb" stroke-width="2"/>
-<circle cx="2228" cy="454" r="22" fill="#9800eb" opacity="0.22"/>
-<circle cx="2228" cy="454" r="11" fill="#9800eb" opacity="0.5"/>
-<circle cx="2228" cy="454" r="6.5" fill="#ffffff" stroke="#9800eb" stroke-width="2"/>
 </g>
 </svg>
