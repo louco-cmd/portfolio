@@ -34,8 +34,9 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
           </div>
 
           <p class="hero-lead" data-reveal>
-            I craft calm, user-focused digital experiences, blending research,
-            strategy and craft to turn fuzzy problems into products that feel obvious.
+            <strong class="hero-lead-strong">From design to code.</strong>
+            UX designer and founder. My projects aren't just Figma files, they're
+            real products I research, design and build end to end.
           </p>
         </div>
       </div>
@@ -46,6 +47,18 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
           <path d="M7 1v18m0 0l-5-5m5 5l5-5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </a>
+    </div>
+  </section>
+
+  <!-- ================= CLIENTS ================= -->
+  <section class="section-clients" aria-label="Clients I have worked with">
+    <div class="container clients-inner" data-reveal>
+      <p class="clients-label">Worked with</p>
+      <ul class="clients-row">
+        <li><img src="/protofile/trip-logo.svg" alt="Trip.com" loading="lazy" /></li>
+        <li><img src="/image/BNP logos.png" alt="BNP Paribas" loading="lazy" /></li>
+        <li><img src="/image/Total logo.png" alt="TotalEnergies" loading="lazy" /></li>
+      </ul>
     </div>
   </section>
 
@@ -199,6 +212,14 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
     font-weight: 300;
     line-height: 1.6;
   }
+  .hero-lead-strong {
+    display: block;
+    color: var(--text);
+    font-weight: 500;
+    font-size: 1.1em;
+    letter-spacing: -0.01em;
+    margin-bottom: 6px;
+  }
   .hero-cta { display: flex; gap: var(--s-2); margin-top: var(--s-5); flex-wrap: wrap; }
   .btn--ghost { border-color: var(--line); color: var(--text-muted); }
   .btn--ghost:hover { color: var(--bg); }
@@ -214,6 +235,25 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   @keyframes bob { 0%,100%{ transform: translateY(0);} 50%{ transform: translateY(5px);} }
 
   /* ============ WORK ============ */
+  /* ===== clients strip ===== */
+  .section-clients { padding-block: var(--s-4); border-top: 1px solid var(--line); }
+  .clients-inner { display: flex; flex-direction: column; align-items: center; gap: var(--s-3); }
+  .clients-label {
+    font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--text-dim);
+  }
+  .clients-row {
+    list-style: none; display: flex; flex-wrap: wrap; align-items: center;
+    justify-content: center; gap: clamp(28px, 6vw, 72px);
+  }
+  .clients-row img {
+    height: clamp(20px, 3vw, 28px); width: auto;
+    filter: brightness(0) invert(1);
+    opacity: 0.6;
+    transition: opacity 0.4s ease;
+  }
+  .clients-row li:hover img { opacity: 1; }
+
   .section-work { padding-block: clamp(80px, 12vw, 160px); }
   .work-head {
     display: flex; justify-content: space-between; align-items: flex-end; gap: var(--s-3);
@@ -400,7 +440,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   // Rotating role word
   const rotator = document.getElementById('rotator');
   if (rotator && !reduce) {
-    const words = ['UX Designer', 'UX Researcher', 'Product Manager'];
+    const words = ['UX Designer', 'Developer', 'Founder', 'UX Researcher', 'Product Manager'];
     let i = 0;
     setInterval(() => {
       i = (i + 1) % words.length;
