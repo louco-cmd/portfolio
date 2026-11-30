@@ -358,18 +358,21 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   }
 
   @media (max-width: 760px) {
-    .work-grid { grid-template-columns: 1fr; }
-    .pcard--wide { grid-column: span 1; }
+    .work-grid { grid-template-columns: 1fr; gap: var(--s-2); }
+    .pcard { min-height: 180px; padding: var(--s-3); }
+    .pcard--wide { grid-column: span 1; min-height: 220px; }
     .hero-role { gap: 8px; }
     .hero { min-height: auto; }
     .hero-inner {
       flex-direction: column; align-items: flex-start;
       justify-content: flex-start;
-      padding-block: clamp(88px, 20vw, 120px) clamp(56px, 16vw, 88px);
+      padding-block: clamp(64px, 13vw, 88px) clamp(36px, 9vw, 56px);
     }
-    .scroll-hint { align-self: center; margin-top: var(--s-5); }
-    .section-work { padding-block: clamp(40px, 10vw, 64px) clamp(56px, 14vw, 96px); }
+    .scroll-hint { align-self: center; margin-top: var(--s-4); }
+    .section-work { padding-block: clamp(28px, 7vw, 44px) clamp(40px, 10vw, 64px); }
+    .work-head { padding-bottom: var(--s-3); }
     .work-head h2 { font-size: clamp(1.9rem, 9vw, 2.6rem); overflow-wrap: break-word; }
+    .section-about { padding-block: clamp(48px, 10vw, 80px); }
   }
 </style>
 

@@ -8,9 +8,9 @@ order: 9
 
 title: Human Task Manager
 subtitle: >
-  A task dispenser for bank counselors — the right task, to the right person, at the right time.
+  A task dispenser for bank counselors: the right task, to the right person, at the right time.
 client: BNP Paribas
-role: "UX Lead — user research, design & usability testing"
+role: "UX Designer, in a duo with a UX agency"
 year: "2023"
 scope: New tool creation
 tools:
@@ -24,11 +24,11 @@ context: >
   business impact. HTM was initiated to address this by developing a tool to
   streamline task management.
 demand: >
-  As the UX lead on the project, I was tasked with designing a new tool from scratch
-  that centralizes all advisor tasks and improves the experience — helping to
-  prioritize work and enhance collaboration across branches. I ran the user research
-  (interviews and field observations), designed the wireframes and prototypes, and
-  led the usability testing.
+  Working in a duo with a UX agency, I helped design a new tool from scratch to
+  centralize all advisor tasks and improve the experience, so counselors could
+  prioritize their work and collaborate better across branches. I ran the user
+  research (interviews and field observations), designed the wireframes and
+  prototypes, and ran the usability testing.
 objectives:
   - Cover 80% of the collective requirements across the 7 involved entities.
   - Avoid relying on statistical displays.
@@ -42,13 +42,13 @@ sections:
       experience and meet counselors' needs effectively.
     image: "/French tax project img/Processing-pana.svg"
     steps:
-      - label: Research — workshops
+      - label: "Research: workshops"
         text: >
           Ran workshops with counselors to understand their daily challenges and
           task-management needs.
       - label: Features prioritization
         text: >
-          Prioritized features from user feedback — automation, task tracking and an
+          Prioritized features from user feedback: automation, task tracking and an
           intuitive interface.
       - label: Sketching
         text: >
@@ -64,7 +64,7 @@ sections:
           their task management.
 
   - type: postits
-    title: Research — focus group & prioritization
+    title: "Research: focus group & prioritization"
     intro: >
       I gathered insights from counselors through interviews, field observations and
       focus groups to understand their main pain points, then designed the solution
@@ -79,7 +79,7 @@ sections:
   - type: gallery
     title: Concept map
     intro: >
-      The concept map lays out the tool's architecture — how tasks are assigned to
+      The concept map lays out the tool's architecture: how tasks are assigned to
       counselors and tracked in real time, and the roles and workflows in the system.
     items:
       - image: "/HTM images/Schéma conceptuel.png"
@@ -111,14 +111,15 @@ sections:
     body: >
       The concept was validated through usability testing with counselors and shared
       with the seven business entities as a common reference for task management. Like
-      many internal-tooling initiatives, it wasn't industrialized — priorities shifted
+      many internal-tooling initiatives, it wasn't industrialized: priorities shifted
       before a build was scheduled, so there are no production metrics to report.
 
 
       What I take from it: designing a single tool meant to serve seven entities with
       conflicting task-management habits taught me to arbitrate between stakeholder
-      groups rather than average them — focusing on the ~80% of needs they genuinely
-      share, and making the trade-offs explicit so the team could decide with eyes
-      open. It's also why I now push every concept toward a testable prototype early:
-      it's the fastest way to turn a political debate into a user-evidence one.
+      groups rather than average them, focusing on the roughly 80% of needs they
+      genuinely share and making the trade-offs explicit so the team could decide with
+      eyes open. It's also why I now push every concept toward a testable prototype
+      early: it's the fastest way to turn a political debate into one about user
+      evidence.
 ---
