@@ -3,7 +3,8 @@ cardKicker: Personal project
 cardTitle: REVAMP
 cardSubtitle: Impot.gouv
 layout: small
-vignette: "/image/finance-w.png"
+vignette: "/image/finance-c.png"
+cardLogoCenter: true
 order: 3
 
 title: Taxes Declaration
