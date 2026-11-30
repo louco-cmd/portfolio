@@ -273,6 +273,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   .work-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    grid-auto-flow: dense; /* backfill the empty cell a wide card leaves */
     gap: var(--s-3);
   }
   .pcard--wide { grid-column: span 2; }
