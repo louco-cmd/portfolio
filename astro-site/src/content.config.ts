@@ -34,7 +34,7 @@ const section = z.discriminatedUnion('type', [
     title: z.string().optional(),
     intro: z.string().optional(),
     tone: z.enum(['light', 'dark']).default('light'),
-    variant: z.enum(['grid', 'carousel']).default('grid'),
+    variant: z.enum(['grid', 'carousel', 'devices']).default('grid'),
     items: z.array(z.object({ caption: z.string().optional(), image: z.string() })),
   }),
   // Plain text block

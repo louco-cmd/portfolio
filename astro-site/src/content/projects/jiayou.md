@@ -86,6 +86,18 @@ sections:
           everyday expressions, shared through the JiaStore marketplace.
 
   - type: gallery
+    title: Inside the app
+    variant: devices
+    intro: >
+      A calm, game-like interface, flashcards, quizzes and duels in your pocket.
+    items:
+      - image: "/jiayou/app-1.webp"
+      - image: "/jiayou/app-2.webp"
+      - image: "/jiayou/app-3.webp"
+      - image: "/jiayou/app-4.webp"
+      - image: "/jiayou/app-5.webp"
+
+  - type: gallery
     title: Capture every word
     intro: >
       "Capture every word you learn, in English or Chinese." Break down the

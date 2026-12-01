@@ -181,7 +181,16 @@ const stepTarget = (i: number, j: number, href?: string) => {
                 </div>
               </header>
             )}
-            {s.variant === 'carousel' ? (
+            {s.variant === 'devices' ? (
+              <div class="devices">
+                {s.items.map((it) => (
+                  <figure class="device-item">
+                    <img src={it.image} alt={it.caption ?? ''} loading="lazy" data-lb />
+                    {it.caption && <figcaption class="eyebrow">{it.caption}</figcaption>}
+                  </figure>
+                ))}
+              </div>
+            ) : s.variant === 'carousel' ? (
               <div class:list={['carousel', s.tone === 'light' && 'is-light']} data-carousel>
                 <button class="carousel-btn carousel-prev" data-carousel-prev aria-label="Previous">‹</button>
                 <div class="carousel-track" data-carousel-track>
@@ -461,6 +470,20 @@ const stepTarget = (i: number, j: number, href?: string) => {
   .store-tile img { width: 100%; height: auto; border-radius: 10px; display: block; }
   .store-label { color: var(--ink); font-family: var(--font-medium); font-weight: 600; font-size: 1.05rem; letter-spacing: -0.01em; }
   .store-sub { color: var(--muted); font-size: 0.82rem; margin-top: -8px; }
+
+  /* ============ DEVICES — framed mockups floating on the dark bg ============ */
+  .devices {
+    display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end;
+    gap: clamp(10px, 2.4vw, 30px); margin-top: var(--s-5);
+  }
+  .device-item { display: flex; flex-direction: column; align-items: center; gap: 14px; margin: 0; }
+  .device-item img {
+    width: clamp(132px, 17vw, 196px); height: auto; display: block;
+    filter: drop-shadow(0 26px 44px rgba(0, 0, 0, 0.55));
+    transition: transform 0.35s ease;
+  }
+  .device-item:hover img { transform: translateY(-8px); }
+  .device-item figcaption { color: var(--text-dim); text-align: center; max-width: 20ch; }
   .gallery-item figcaption { color: var(--text-dim); }
 
   /* ---- Carousel (horizontal scroll + swipe buttons) ---- */
