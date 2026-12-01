@@ -2,8 +2,9 @@
 cardKicker: Mission
 cardTitle: WEBSITE REVAMP
 cardSubtitle: Fencing club
-layout: large
-cover: "/image/escrime tuile.jpg"
+layout: secondary
+vignette: "/image/escrime-logo.png"
+cardLogoPlate: true
 order: 4
 
 title: Paris Fencing Club
