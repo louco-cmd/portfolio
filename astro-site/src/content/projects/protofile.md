@@ -165,10 +165,17 @@ sections:
         text: A questionnaire summary and XLS export, opened from a side drawer.
 
   - type: gallery
+    variant: frame
     title: Reading the results
+    intro: Per-tester sessions with voice notes, AI summaries and the questions they answered.
     items:
-      - image: "/protofile/analytics.webp"
-        caption: Heat and scroll maps, per-tester voice notes, AI summaries and session KPIs.
+      - image: "/protofile/analytics-1.webp"
+
+  - type: gallery
+    variant: frame
+    items:
+      - image: "/protofile/analytics-2.webp"
+      - image: "/protofile/analytics-3.webp"
 
   - type: steps
     title: Craft & engineering
