@@ -62,20 +62,12 @@ sections:
       turns a design reference into a real, testable prototype through an AI agent.
       The skill moves out of the person and into the workflow.
 
-  - type: postits
-    title: The problem
-    intro: Three walls slowed every design-to-decision cycle.
-    postits:
-      - title: Slow to vary
-        text: Figma prototypes are tedious to branch, iterating means rebuilding frames by hand.
-      - title: Hard to test
-        text: Static mockups have no real data, no real responsiveness, no reliable way to watch a user.
-      - title: Recopied components
-        text: Components are duplicated on every screen, so library and screens drift apart.
-
   - type: steps
-    title: "The loop: design to user proof"
-    intro: One tool, from a design reference all the way to analyzed tests, then back around.
+    title: "The problem, and the loop that solves it"
+    intro: >
+      Figma prototypes are slow to vary, hard to test, and their components get
+      recopied on every screen. ProtoFile closes the loop, one tool from a design
+      reference all the way to analyzed tests, then back around.
     steps:
       - label: Design reference
         text: Start from a Figma or Pencil reference, surfaced through MCP.
@@ -168,28 +160,17 @@ sections:
         text: A questionnaire summary and XLS export, opened from a side drawer.
 
   - type: gallery
-    variant: frame
+    variant: devices
+    wide: true
     title: Reading the results
-    intro: Per-tester sessions with voice notes, AI summaries and the questions they answered.
+    intro: Heat and scroll maps, per-tester voice notes and AI summaries, and the Sankey path of clicks.
     items:
       - image: "/protofile/analytics-1.webp"
-
-  - type: gallery
-    variant: frame
-    items:
+        caption: Prototype analytics
       - image: "/protofile/analytics-2.webp"
+        caption: Flow analytics
       - image: "/protofile/analytics-3.webp"
-
-  - type: steps
-    title: Craft & engineering
-    intro: A POC, but held to a product bar.
-    steps:
-      - label: UI craft
-        text: Brand violet #9800eb, squircles, mobile-first, with careful transitions.
-      - label: Engineering
-        text: An npm-workspaces monorepo (React 19 / Vite 7 + Express 5) with a local API and tested session logic.
-      - label: PWA & deploy
-        text: Installable PWA; GitLab CI builds and Pages serves a static demo, the server runs locally.
+        caption: Per-tester sessions
 
   - type: postits
     title: Key numbers (as of Nov 2026)
