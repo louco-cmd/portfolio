@@ -282,6 +282,12 @@ const stepTarget = (i: number, j: number, href?: string) => {
 
   <div class="container mdx-body"><Content /></div>
 
+  {d.endMascot && (
+    <div class="end-mascot" aria-hidden="true">
+      <img src={d.endMascot} alt="" loading="lazy" />
+    </div>
+  )}
+
   <Lightbox />
   <BackToTop />
   <Footer />
@@ -495,6 +501,17 @@ const stepTarget = (i: number, j: number, href?: string) => {
   }
   .device-item:hover img { transform: translateY(-8px); }
   .device-item figcaption { color: var(--text-dim); text-align: center; max-width: 22ch; }
+
+  /* ============ END MASCOT — resting on the page's edge ============ */
+  .end-mascot {
+    display: flex; justify-content: center; align-items: flex-end;
+    margin-top: clamp(40px, 8vw, 96px);
+    border-bottom: 1px solid var(--line);
+  }
+  .end-mascot img {
+    width: clamp(220px, 32vw, 360px); height: auto; display: block;
+    margin-bottom: -4px; pointer-events: none; user-select: none;
+  }
   .gallery-item figcaption { color: var(--text-dim); }
 
   /* ---- Carousel (horizontal scroll + swipe buttons) ---- */

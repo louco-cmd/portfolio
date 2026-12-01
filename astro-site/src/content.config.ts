@@ -92,6 +92,7 @@ const projects = defineCollection({
     demand: z.string().optional(),
     heroImage: z.string().optional(),
     heroPerched: z.boolean().default(false), // hero image perched on the meta divider instead of a full figure
+    endMascot: z.string().optional(), // decorative mascot resting on the footer edge at the end of the page
 
     // --- Meta block (editorial header) ---
     client: z.string().optional(),

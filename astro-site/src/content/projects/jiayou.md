@@ -8,6 +8,7 @@ cardMascot: true
 order: 0
 
 title: Jiayou
+endMascot: "/jiayou/cat.webp"
 subtitle: >
   A pocket-sized app to build Chinese vocabulary, master HSK levels, and
   practice Mandarin through flashcards, quizzes and duels, now a company and
@@ -118,6 +119,20 @@ sections:
         caption: Statistics dashboard and quiz settings, HSK levels, difficulty, word count
 
   - type: gallery
+    variant: devices
+    title: Language-blind
+    intro: >
+      One word, any language. Jiayou ships with French, English and Chinese, and
+      you can add new languages infinitely, learn from whichever one you think in.
+    items:
+      - image: "/jiayou/lang-1.webp"
+        caption: Français
+      - image: "/jiayou/lang-2.webp"
+        caption: 中文
+      - image: "/jiayou/lang-3.webp"
+        caption: English
+
+  - type: gallery
     title: Duels
     intro: >
       "Compete with your friends and climb the ranks." Bet your Jiacoins on the
@@ -138,22 +153,21 @@ sections:
         caption: JiaStore, community-made Chinese vocabulary word packs
 
   - type: gallery
-    variant: carousel
+    variant: devices
     title: The Jiayou Time Machine
     intro: >
-      A signature feature. Travel through the history of a character: drag the
-      timeline and watch 水 (shuǐ, "water") morph through its ancient forms,
-      with etymology and composition at every stage. Over 7,000 characters have
-      their own time machine.
+      A signature feature. Drag the timeline and watch 水 (shuǐ, "water") morph
+      through its ancient forms, with etymology at every stage. Over 7,000
+      characters have their own time machine.
     items:
-      - image: "/jiayou/timemachine-1.jpg"
-        caption: 金文 · Bronze, one of the earliest forms
-      - image: "/jiayou/timemachine-2.jpg"
-        caption: 春秋 · Spring & Autumn period
-      - image: "/jiayou/timemachine-4.jpg"
+      - image: "/jiayou/tm-1.webp"
+        caption: 金文 · Bronze
+      - image: "/jiayou/tm-2.webp"
+        caption: 春秋 · Spring & Autumn
+      - image: "/jiayou/tm-3.webp"
         caption: 篆书 · Seal script
-      - image: "/jiayou/timemachine-3.jpg"
-        caption: 隶书 · Clerical, approaching the modern character
+      - image: "/jiayou/tm-4.webp"
+        caption: 隶书 · Clerical
 
   - type: postits
     title: "Jiayou Mentor: the teacher side"
