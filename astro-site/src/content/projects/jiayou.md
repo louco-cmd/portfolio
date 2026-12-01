@@ -120,6 +120,7 @@ sections:
 
   - type: gallery
     variant: devices
+    align: center
     title: Language-blind
     intro: >
       One word, any language. Jiayou ships with French, English and Chinese, and

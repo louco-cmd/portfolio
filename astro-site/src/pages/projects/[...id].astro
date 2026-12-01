@@ -182,7 +182,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
               </header>
             )}
             {s.variant === 'devices' ? (
-              <div class="devices">
+              <div class:list={['devices', s.align === 'center' && 'is-centered']}>
                 {s.items.map((it) => (
                   <figure class="device-item">
                     <img src={it.image} alt={it.caption ?? ''} loading="lazy" data-lb />
@@ -490,6 +490,8 @@ const stepTarget = (i: number, j: number, href?: string) => {
     scrollbar-width: none;
   }
   .devices::-webkit-scrollbar { display: none; }
+  /* center the row when it fits, stay scrollable (safe) when it doesn't */
+  .devices.is-centered { justify-content: safe center; }
   .device-item {
     flex: 0 0 auto; scroll-snap-align: center;
     display: flex; flex-direction: column; align-items: center; gap: 16px; margin: 0;
