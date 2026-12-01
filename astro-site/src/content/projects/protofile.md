@@ -126,10 +126,20 @@ sections:
         text: Desktop records screen and mic in-browser and attaches the file; phone uses the system recorder.
 
   - type: gallery
+    variant: devices
     title: The standalone test
+    intro: The /test link a remote tester opens, no ProtoFile chrome, start to finish.
     items:
-      - image: "/protofile/unmoderated-test.webp"
-        caption: Briefing, recording, the exit gate, questionnaire and attached screen recording.
+      - image: "/protofile/test-1.webp"
+        caption: Briefing
+      - image: "/protofile/test-2.webp"
+        caption: Screen & voice recording
+      - image: "/protofile/test-3.webp"
+        caption: Exit gate
+      - image: "/protofile/test-4.webp"
+        caption: Questionnaire
+      - image: "/protofile/test-5.webp"
+        caption: Recording attached
 
   - type: steps
     title: Analytics
