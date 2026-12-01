@@ -98,17 +98,6 @@ sections:
     items:
       - image: "/protofile/component-gallery.webp"
 
-  - type: steps
-    title: Prototypes, flows & questionnaires
-    intro: Real code, assembled into testable journeys.
-    steps:
-      - label: Code prototypes
-        text: An auto-discovered registry, a 393×852 phone or desktop player, a build report, versions on their own branch.
-      - label: Flows
-        text: Pages, overlays and exits stitched into mobile or desktop journeys, with carried data and sharing.
-      - label: End-of-flow questionnaire
-        text: Five question types, a full-screen run, a thank-you page and XLS export.
-
   - type: gallery
     variant: devices
     title: A standalone, unmoderated testing tool

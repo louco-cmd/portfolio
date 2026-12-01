@@ -122,7 +122,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
             </header>
             <ol class="process">
               {s.steps.map((st, j) => {
-                const target = stepTarget(i, j, st.href);
+                const target = st.href;
                 const Tag = target ? 'a' : 'div';
                 return (
                   <li class="process-step">
