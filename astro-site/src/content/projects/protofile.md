@@ -92,7 +92,8 @@ sections:
         text: Every new prototype, page or component asks for a design link and a prompt, then produces a ready-to-run AI brief.
 
   - type: gallery
-    variant: carousel
+    variant: devices
+    wide: true
     title: The component gallery
     intro: Atoms, cells and organisms, filtered by brand, platform and page of use.
     items:
