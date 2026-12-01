@@ -82,17 +82,6 @@ sections:
       - label: Analytics
         text: Read hit/scroll maps, KPIs and per-tester reports, then iterate.
 
-  - type: steps
-    title: One living library, two brands
-    intro: Switch Trip / Ctrip in the header; each brand keeps its own tokens, components and pages, fully isolated.
-    steps:
-      - label: Component gallery
-        text: Atoms, cells and organisms, filtered by platform and page, with variants and live previews.
-      - label: Immutable default pages
-        text: Frozen, versioned production templates, editable metadata written back to the repo.
-      - label: Design → code pipeline
-        text: Every new prototype, page or component asks for a design link and a prompt, then produces a ready-to-run AI brief.
-
   - type: gallery
     variant: devices
     wide: true
