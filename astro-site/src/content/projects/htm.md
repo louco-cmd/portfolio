@@ -17,7 +17,7 @@ scope: New tool creation
 tools:
   - Figma
   - Workshops
-heroImage: "/HTM images/HTM hero image.png"
+heroImage: "/HTM images/HTM hero image.webp"
 context: >
   Within BNP Paribas' complex organization, retail bank advisors manage a variety
   of tasks across legal, business and personal-development areas. A key challenge was
@@ -88,7 +88,7 @@ sections:
   - type: gallery
     title: Sketching
     items:
-      - image: "/HTM images/Image HTM desktop.svg"
+      - image: "/HTM images/Image HTM desktop.webp"
 
   - type: gallery
     title: Prototyping
@@ -97,7 +97,7 @@ sections:
       experience of assigning tasks, checking progress and updating statuses in real
       time.
     items:
-      - image: "/HTM images/prototype HTM.png"
+      - image: "/HTM images/prototype HTM.webp"
 
   - type: gallery
     title: User testing
@@ -105,7 +105,7 @@ sections:
       The prototype went through user testing to confirm it was user-friendly and met
       counselors' needs; feedback helped finalize the features.
     items:
-      - image: "/HTM images/HTM test utilisateurs desketop.svg"
+      - image: "/HTM images/HTM test utilisateurs desketop.webp"
 
   - type: text
     title: Outcome & learnings

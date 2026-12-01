@@ -17,7 +17,7 @@ scope: Digital process design
 tools:
   - Figma
   - User research
-heroImage: "/Coffres images/Hero image coffres.svg"
+heroImage: "/Coffres images/Hero image coffres.webp"
 context: >
   In some cases, banks must forcibly open closed safes within their branches. The
   procedure is complex and risky due to various legal obligations, and BNP Paribas
@@ -70,12 +70,12 @@ sections:
       complex workflows, ensuring visual clarity so users can follow each step, and
       embedding the necessary security measures within the design.
     items:
-      - image: "/Coffres images/ideation coffres.svg"
+      - image: "/Coffres images/ideation coffres.webp"
 
   - type: gallery
     title: Sketching
     items:
-      - image: "/Coffres images/Images coffres.svg"
+      - image: "/Coffres images/Images coffres.webp"
 
   - type: gallery
     title: Prototyping

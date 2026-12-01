@@ -17,7 +17,7 @@ scope: Public service revamp
 tools:
   - Figma
   - Design system
-heroImage: "/French tax project img/French tax hero.svg"
+heroImage: "/French tax project img/French tax hero.webp"
 context: >
   France is known for its complex tax system, but does any country truly approach
   tax declaration with a UX perspective? This project stems from a simple question:
@@ -69,9 +69,9 @@ sections:
     title: Sketching
     items:
       - caption: UI kit
-        image: "/French tax project img/UI kit conception.svg"
+        image: "/French tax project img/UI kit conception.webp"
       - caption: Pages
-        image: "/French tax project img/Page Conception.svg"
+        image: "/French tax project img/Page Conception.webp"
 
   - type: embed
     title: The prototype

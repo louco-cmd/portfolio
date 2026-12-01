@@ -17,7 +17,7 @@ scope: AI assistant interface
 tools:
   - Figma
   - LLM / NLP
-heroImage: "/GARI images/GARI hero image.svg"
+heroImage: "/GARI images/GARI hero image.webp"
 context: >
   GARI is an AI-powered assistant designed to help bank advisors manage their daily
   tasks more effectively. Using advanced AI and natural-language processing, GARI
@@ -82,7 +82,7 @@ sections:
   - type: gallery
     title: Sketching
     items:
-      - image: "/GARI images/GARI image desktop.svg"
+      - image: "/GARI images/GARI image desktop.webp"
 
   - type: gallery
     title: "User testing: user diary"
@@ -91,7 +91,7 @@ sections:
       feedback. This hands-on input helped refine the system to be effective and easy
       to use in a fast-paced environment.
     items:
-      - image: "/GARI images/Journal de bord desktop.svg"
+      - image: "/GARI images/Journal de bord desktop.webp"
 
   - type: text
     title: Outcome & learnings

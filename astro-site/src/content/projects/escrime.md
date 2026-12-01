@@ -8,7 +8,7 @@ order: 4
 
 title: Paris Fencing Club
 subtitle: Rethinking the institutional website of a fast-growing Parisian fencing club, clearer information, calmer interface, fewer support requests.
-heroImage: "/escrime images/Fencing hero image.png"
+heroImage: "/escrime images/Fencing hero image.webp"
 client: Paris Escrime Sporting Club
 role: UX / UI · Product Design
 year: "2024"
@@ -63,9 +63,9 @@ sections:
     title: Sketching
     items:
       - caption: UI kit
-        image: "/escrime images/Elements fencing.svg"
+        image: "/escrime images/Elements fencing.webp"
       - caption: Pages
-        image: "/escrime images/Fencing images.svg"
+        image: "/escrime images/Fencing images.webp"
 
   - type: embed
     title: The prototype

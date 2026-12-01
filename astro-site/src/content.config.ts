@@ -44,6 +44,20 @@ const section = z.discriminatedUnion('type', [
     body: z.string(),
     tone: z.enum(['light', 'dark']).default('light'),
   }),
+  // App-store / download row: QR tiles with platform labels
+  z.object({
+    type: z.literal('stores'),
+    title: z.string().optional(),
+    intro: z.string().optional(),
+    items: z.array(
+      z.object({
+        image: z.string(),
+        label: z.string(),
+        sub: z.string().optional(),
+        href: z.string().optional(),
+      })
+    ),
+  }),
   // Figma / iframe embed
   z.object({
     type: z.literal('embed'),

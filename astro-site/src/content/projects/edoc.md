@@ -17,7 +17,7 @@ scope: Internal tool redesign
 tools:
   - Figma
   - User research
-heroImage: "/edoc images/Hero image edoc.svg"
+heroImage: "/edoc images/Hero image edoc.webp"
 context: >
   In client, bank contractual processes, banking advisors handle a large set of
   documents and supporting evidence. The existing tools for document
@@ -64,7 +64,7 @@ sections:
       the team prioritize development with the MoSCoW method, so the most impactful
       features, batch imports and AI-assisted verification, came first.
     items:
-      - image: "/edoc images/Collab journey map.svg"
+      - image: "/edoc images/Collab journey map.webp"
 
   - type: gallery
     title: Prioritization
@@ -79,12 +79,12 @@ sections:
   - type: gallery
     title: Sketching
     items:
-      - image: "/edoc images/Image edoc.svg"
+      - image: "/edoc images/Image edoc.webp"
 
   - type: gallery
     title: Prototyping
     items:
-      - image: "/edoc images/Prototype edoc.svg"
+      - image: "/edoc images/Prototype edoc.webp"
 
   - type: gallery
     title: User testing
@@ -94,7 +94,7 @@ sections:
       particularly around navigation and document-verification workflows, which we
       iterated on to align the final solution with users' needs.
     items:
-      - image: "/edoc images/user test edoc.svg"
+      - image: "/edoc images/user test edoc.webp"
 
   - type: text
     title: Outcome & learnings

@@ -176,4 +176,19 @@ sections:
         text: A collaborative database of 35,000+ words across 3 languages.
       - title: Public Prize winner
         text: Won the Public Prize at the CCI France Chine Challenge Entrepreneur.
+
+  - type: stores
+    title: Try Jiayou
+    intro: >
+      Scan a code to start learning Chinese, on iPhone, Android, or the web.
+    items:
+      - image: "/jiayou/qr-ios.webp"
+        label: iOS
+        sub: App Store
+      - image: "/jiayou/qr-android.webp"
+        label: Android
+        sub: Google Play
+      - image: "/jiayou/qr-web.webp"
+        label: Web
+        sub: Open in browser
 ---

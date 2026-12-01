@@ -17,7 +17,7 @@ scope: Dashboard conception
 tools:
   - Figma
   - User research
-heroImage: "/Pilotage manager images/Hero image pilotage manager.svg"
+heroImage: "/Pilotage manager images/Hero image pilotage manager.webp"
 context: >
   Within BNP Paribas' corporate business division, the management team needed a
   better way to oversee their teams and understand workload distribution. They used
@@ -59,7 +59,7 @@ sections:
       reporting tools. We focused on presenting data more clearly and removing pain
       points like navigating outdated reports.
     items:
-      - image: "/Pilotage manager images/research pilotage.png"
+      - image: "/Pilotage manager images/research pilotage.webp"
 
   - type: gallery
     title: Prioritization
@@ -68,12 +68,12 @@ sections:
       identify must-haves, should-haves, could-haves and won't-haves, balancing
       product strategy with user needs for an impactful, user-centric dashboard.
     items:
-      - image: "/Pilotage manager images/priorization.png"
+      - image: "/Pilotage manager images/priorization.webp"
 
   - type: gallery
     title: Sketching
     items:
-      - image: "/Pilotage manager images/pilotage manager image desktop.svg"
+      - image: "/Pilotage manager images/pilotage manager image desktop.webp"
 
   - type: text
     title: Outcome & learnings

@@ -17,7 +17,7 @@ scope: Website revamp
 tools:
   - Drupal
   - Design system
-heroImage: "/Image Total/TotalEnergies Hero image.png"
+heroImage: "/Image Total/TotalEnergies Hero image.webp"
 context: >
   TotalEnergies Singapore is the hub for Asia Pacific and the Middle East (APME),
   representing all of the company's activities in the region. Historically,
@@ -73,12 +73,12 @@ sections:
       website to the new identity, then helping regional teams transition their
       digital assets while keeping global consistency.
     items:
-      - image: "/Image Total/Total Rebranding.png"
+      - image: "/Image Total/Total Rebranding.webp"
 
   - type: gallery
     title: Sketching
     items:
-      - image: "/Image Total/Totalenergies images.png"
+      - image: "/Image Total/Totalenergies images.webp"
 
   - type: postits
     title: Deployment & results

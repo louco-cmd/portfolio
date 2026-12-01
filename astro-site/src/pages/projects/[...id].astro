@@ -182,7 +182,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
               </header>
             )}
             {s.variant === 'carousel' ? (
-              <div class="carousel" data-carousel>
+              <div class:list={['carousel', s.tone === 'light' && 'is-light']} data-carousel>
                 <button class="carousel-btn carousel-prev" data-carousel-prev aria-label="Previous">‹</button>
                 <div class="carousel-track" data-carousel-track>
                   {s.items.map((it) => (
@@ -195,7 +195,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
                 <button class="carousel-btn carousel-next" data-carousel-next aria-label="Next">›</button>
               </div>
             ) : (
-              <div class="gallery">
+              <div class:list={['gallery', s.tone === 'light' && 'is-light']}>
                 {s.items.map((it) => (
                   <figure class="gallery-item">
                     <img src={it.image} alt={it.caption ?? ''} loading="lazy" data-lb />
@@ -236,6 +236,33 @@ const stepTarget = (i: number, j: number, href?: string) => {
             </header>
             <div class="embed-frame">
               <iframe src={s.src} height={s.height} loading="lazy" allowfullscreen></iframe>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    if (s.type === 'stores') {
+      return (
+        <section class="band band--surface" id={sectionId(i)}>
+          <div class="container stores-wrap">
+            {(s.title || s.intro) && (
+              <header class="sec-head sec-head--center">
+                {s.title && <h2>{s.title}</h2>}
+                {s.intro && <p class="sec-intro">{s.intro}</p>}
+              </header>
+            )}
+            <div class="stores">
+              {s.items.map((it) => {
+                const Tag = it.href ? 'a' : 'div';
+                return (
+                  <Tag class="store-tile" {...(it.href ? { href: it.href, target: '_blank', rel: 'noopener' } : {})}>
+                    <img src={it.image} alt={`${it.label} QR code`} loading="lazy" />
+                    <span class="store-label">{it.label}</span>
+                    {it.sub && <span class="store-sub">{it.sub}</span>}
+                  </Tag>
+                );
+              })}
             </div>
           </div>
         </section>
@@ -410,6 +437,30 @@ const stepTarget = (i: number, j: number, href?: string) => {
   .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--s-5); }
   .gallery-item { display: flex; flex-direction: column; gap: var(--s-3); }
   .gallery-item img { width: 100%; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); }
+  /* tone: light — sketches / UI-kits on transparent bg read on a light plate */
+  .gallery.is-light .gallery-item img,
+  .carousel.is-light .carousel-item img {
+    background: #f4f5f7; border-color: rgba(0, 0, 0, 0.10); padding: clamp(12px, 2.5vw, 28px);
+  }
+
+  /* ============ STORES / QR DOWNLOAD ============ */
+  .sec-head--center { text-align: center; display: block; margin-inline: auto; max-width: 52ch; }
+  .sec-head--center .sec-intro { margin-inline: auto; }
+  .stores {
+    display: flex; flex-wrap: wrap; justify-content: center;
+    gap: clamp(16px, 3vw, 32px); margin-top: var(--s-5);
+  }
+  .store-tile {
+    display: flex; flex-direction: column; align-items: center; gap: 14px;
+    width: clamp(200px, 26vw, 250px); padding: 20px 20px 22px;
+    background: #fff; border-radius: 20px; border: 1px solid var(--line);
+    text-decoration: none; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  a.store-tile:hover { transform: translateY(-6px); box-shadow: 0 26px 54px rgba(0, 0, 0, 0.45); }
+  .store-tile img { width: 100%; height: auto; border-radius: 10px; display: block; }
+  .store-label { color: var(--ink); font-family: var(--font-medium); font-weight: 600; font-size: 1.05rem; letter-spacing: -0.01em; }
+  .store-sub { color: var(--muted); font-size: 0.82rem; margin-top: -8px; }
   .gallery-item figcaption { color: var(--text-dim); }
 
   /* ---- Carousel (horizontal scroll + swipe buttons) ---- */

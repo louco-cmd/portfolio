@@ -15,7 +15,7 @@ year: "2024"
 scope: Mobile app revamp
 tools:
   - Figma
-heroImage: "/La post image/la poste hero image.svg"
+heroImage: "/La post image/la poste hero image.webp"
 context: >
   As a client of La Banque Postale, I often found the app's experience frustrating.
   To challenge myself, I rethought the app from the perspective of an internal
