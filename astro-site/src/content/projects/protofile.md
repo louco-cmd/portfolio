@@ -92,22 +92,20 @@ sections:
         text: Every new prototype, page or component asks for a design link and a prompt, then produces a ready-to-run AI brief.
 
   - type: gallery
-    variant: frame
+    variant: carousel
     title: The component gallery
     intro: Atoms, cells and organisms, filtered by brand, platform and page of use.
-    items:
-      - image: "/protofile/component-gallery.webp"
-
-  - type: gallery
-    variant: frame
-    title: Components, up close
-    intro: Every component carries its own spec, states and variants.
     items:
       - image: "/protofile/comp-1.webp"
       - image: "/protofile/comp-2.webp"
       - image: "/protofile/comp-3.webp"
       - image: "/protofile/comp-4.webp"
       - image: "/protofile/comp-5.webp"
+
+  - type: gallery
+    variant: frame
+    items:
+      - image: "/protofile/component-gallery.webp"
 
   - type: steps
     title: Prototypes, flows & questionnaires
@@ -119,12 +117,6 @@ sections:
         text: Pages, overlays and exits stitched into mobile or desktop journeys, with carried data and sharing.
       - label: End-of-flow questionnaire
         text: Five question types, a full-screen run, a thank-you page and XLS export.
-
-  - type: gallery
-    title: Player & flows
-    items:
-      - image: "/protofile/player-flows.webp"
-        caption: Code prototypes play in a 393×852 phone frame and assemble into testable, shareable flows.
 
   - type: steps
     title: Unmoderated testing
