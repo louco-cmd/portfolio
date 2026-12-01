@@ -65,11 +65,17 @@ const stepTarget = (i: number, j: number, href?: string) => {
       )}
     </div>
 
-    {d.heroImage && !d.heroPerched && (
+    {d.heroImage && !d.heroPerched && !d.heroScroll && (
       <div class="container">
         <figure class="hero-figure">
           <img src={d.heroImage} alt={d.title} loading="eager" data-lb />
         </figure>
+      </div>
+    )}
+
+    {d.heroScroll && d.heroScroll.length > 0 && (
+      <div class="hero-scroll">
+        {d.heroScroll.map((src) => <img src={src} alt="" loading="eager" data-lb />)}
       </div>
     )}
   </header>
@@ -364,6 +370,22 @@ const stepTarget = (i: number, j: number, href?: string) => {
     background: var(--surface);
   }
   .hero-figure img { width: 100%; height: auto; }
+
+  /* Hero scroll — laptop first, then all prototypes, height-aligned on a baseline */
+  .hero { overflow-x: clip; }
+  .hero-scroll {
+    display: flex; flex-wrap: nowrap; align-items: flex-end;
+    gap: clamp(16px, 2.4vw, 36px); margin-top: clamp(28px, 5vw, 64px);
+    padding-inline: var(--gutter); padding-top: 6px; padding-bottom: 16px;
+    overflow-x: auto; overflow-y: hidden;
+    scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  }
+  .hero-scroll::-webkit-scrollbar { display: none; }
+  .hero-scroll img {
+    height: clamp(320px, 52vh, 540px); width: auto; display: block;
+    flex: 0 0 auto; scroll-snap-align: start; border-radius: 10px;
+    filter: drop-shadow(0 30px 50px rgba(0, 0, 0, 0.55));
+  }
 
   /* ============ BANDS ============ */
   .band { padding-block: clamp(80px, 12vw, 160px); }
