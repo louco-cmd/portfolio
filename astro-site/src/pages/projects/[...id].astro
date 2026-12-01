@@ -382,7 +382,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
   }
   .hero-scroll::-webkit-scrollbar { display: none; }
   .hero-scroll img {
-    height: clamp(320px, 52vh, 540px); width: auto; display: block;
+    height: clamp(300px, 46vh, 520px); width: auto; max-width: none; display: block;
     flex: 0 0 auto; scroll-snap-align: start; border-radius: 10px;
     filter: drop-shadow(0 30px 50px rgba(0, 0, 0, 0.55));
   }
@@ -529,7 +529,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
     display: flex; flex-direction: column; align-items: center; gap: 16px; margin: 0;
   }
   .device-item img {
-    width: clamp(240px, 58vw, 360px); height: auto; display: block;
+    width: clamp(240px, 58vw, 360px); max-width: none; height: auto; display: block;
     filter: drop-shadow(0 30px 50px rgba(0, 0, 0, 0.6));
     transition: transform 0.35s ease;
   }
@@ -605,6 +605,8 @@ const stepTarget = (i: number, j: number, href?: string) => {
     .meta--perched { margin-top: clamp(56px, 13vw, 96px); }
     .hero-figure { margin-top: var(--s-4); }
     .hero-sub { margin-top: var(--s-3); }
+    .hero { padding-bottom: var(--s-3); }
+    .hero-scroll { margin-top: var(--s-3); padding-bottom: 8px; }
   }
 </style>
 
