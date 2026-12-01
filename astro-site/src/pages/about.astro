@@ -130,7 +130,7 @@ const journey = [
       </header>
 
       <div class="journey-map">
-        <div class="journey-scale">
+        <div class="journey-clip"><div class="journey-scale">
         <img class="jm-base" src="/image/world-journey.svg" alt="World map highlighting France, India, Singapore and China" loading="lazy" decoding="async" />
 
         <!-- Real country outlines (same viewBox as the backdrop → perfectly registered, no offset). -->
@@ -149,8 +149,10 @@ const journey = [
             </g>
           ))}
         </svg>
+        </div></div>
 
-        <!-- Beacons + popup cards, anchored to each country's real centroid. -->
+        <!-- Popup cards in a layer that is NOT clipped, so they can overflow the map frame. -->
+        <div class="journey-points"><div class="journey-scale">
         {journey.map((j) => (
           <span class="jm-point" data-c={j.c} style={j.pos}>
             <span class:list={['jm-card', j.up && 'jm-card--up']}>
@@ -171,7 +173,7 @@ const journey = [
             </span>
           </span>
         ))}
-        </div>
+        </div></div>
       </div>
 
       <ul class="journey-legend">
@@ -267,10 +269,16 @@ const journey = [
      clickable overlay perfectly registered. */
   .journey-map {
     position: relative; max-width: 760px; margin: 0 auto;
-    aspect-ratio: 1240 / 740; overflow: hidden;
+    aspect-ratio: 1240 / 740;
+  }
+  /* The map backdrop + clickable zones are clipped to the zoomed frame... */
+  .journey-clip {
+    position: absolute; inset: 0; overflow: hidden;
     -webkit-mask-image: radial-gradient(125% 135% at 50% 48%, #000 70%, transparent 100%);
     mask-image: radial-gradient(125% 135% at 50% 48%, #000 70%, transparent 100%);
   }
+  /* ...while the popup cards live in an unclipped layer so they can overflow it. */
+  .journey-points { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
   .journey-scale {
     position: absolute; top: 0; left: 0;
     width: 222.1%; aspect-ratio: 2754 / 1398;
