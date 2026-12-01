@@ -13,7 +13,6 @@ heroScroll:
   - "/protofile/proto-4.webp"
   - "/protofile/proto-5.webp"
   - "/protofile/proto-6.webp"
-  - "/protofile/proto-7.webp"
   - "/protofile/proto-8.webp"
   - "/protofile/proto-9.webp"
 order: -1
