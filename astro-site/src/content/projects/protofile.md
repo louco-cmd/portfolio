@@ -43,6 +43,23 @@ objectives:
   - Keep design, prototype, journey, test and analytics in a single workspace.
 
 sections:
+  - type: text
+    title: Where it started
+    body: >
+      My manager wanted the team to level up at prototyping. I was the one who
+      had pushed furthest into high-fidelity, interactive Figma work, so the
+      obvious answer was to put me in front of a room and train everyone. She
+      asked for the opposite: don't train them, just find a quick solution.
+
+
+      That constraint reframed the whole problem. Teaching a team to prototype
+      well takes months, and the skill walks out the door the day someone
+      leaves. So instead of raising everyone's Figma level, I built something
+      that makes it beside the point: ProtoFile turns a design reference into a
+      real, testable prototype through an AI agent, so a designer ships a
+      playable, user-tested result without mastering the craft behind it. The
+      skill moves out of the person and into the workflow.
+
   - type: postits
     title: The problem
     intro: >
