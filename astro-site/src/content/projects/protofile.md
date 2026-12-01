@@ -5,6 +5,7 @@ cardSubtitle: ProtoFile, Trip.com internal tool
 layout: large
 vignette: "/protofile/logo-icon.svg"
 cardLogoCenter: true
+heroImage: "/protofile/hero.webp"
 order: -1
 
 title: ProtoFile
@@ -139,8 +140,8 @@ sections:
       Atoms, cells and organisms per brand, filtered by platform and page of
       use, with showcases, variants and prototype-born forks.
     items:
-      - image: "/protofile/components.svg"
-        caption: Placeholder, component gallery (to be replaced)
+      - image: "/protofile/component-gallery.webp"
+        caption: The component gallery — atoms, cells and organisms, filtered by brand, platform and page of use.
 
   - type: steps
     title: Prototypes, flows & questionnaires
@@ -169,10 +170,8 @@ sections:
       A code prototype playing in the 393×852 phone frame, and the flow builder
       stitching pages, overlays and exits into a journey.
     items:
-      - image: "/protofile/prototype-player.svg"
-        caption: Placeholder, prototype player (to be replaced)
-      - image: "/protofile/flows.svg"
-        caption: Placeholder, flow builder (to be replaced)
+      - image: "/protofile/player-flows.webp"
+        caption: Code prototypes play in a 393×852 phone frame and assemble into testable, shareable multi-page flows.
 
   - type: steps
     title: Unmoderated testing
@@ -202,8 +201,8 @@ sections:
       The /test link a remote tester opens, no ProtoFile chrome, a guided
       briefing, and the exit gate that only appears once everything's been tried.
     items:
-      - image: "/protofile/unmoderated-test.svg"
-        caption: Placeholder, unmoderated test (to be replaced)
+      - image: "/protofile/unmoderated-test.webp"
+        caption: The standalone /test a remote tester opens — guided briefing, recording, the exit gate, questionnaire and attached screen recording.
 
   - type: steps
     title: Analytics
@@ -232,10 +231,8 @@ sections:
       Prototype heat/scroll maps, and flow analytics with KPIs and a
       Google-Analytics-style Sankey path of clicks.
     items:
-      - image: "/protofile/analytics-prototype.svg"
-        caption: Placeholder, prototype analytics (to be replaced)
-      - image: "/protofile/analytics-flow.svg"
-        caption: Placeholder, flow analytics (to be replaced)
+      - image: "/protofile/analytics.webp"
+        caption: Flow analytics in the same tool — heat and scroll maps on the screen, per-tester voice notes, AI summaries and session KPIs.
 
   - type: steps
     title: Craft & engineering
