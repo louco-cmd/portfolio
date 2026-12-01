@@ -33,8 +33,8 @@ const section = z.discriminatedUnion('type', [
     type: z.literal('gallery'),
     title: z.string().optional(),
     intro: z.string().optional(),
-    tone: z.enum(['light', 'dark']).default('light'),
-    variant: z.enum(['grid', 'carousel', 'devices']).default('grid'),
+    tone: z.enum(['light', 'dark']).default('dark'),
+    variant: z.enum(['grid', 'carousel', 'devices', 'frame']).default('grid'),
     align: z.enum(['start', 'center']).default('start'), // devices: center when the row fits
 
     items: z.array(z.object({ caption: z.string().optional(), image: z.string() })),

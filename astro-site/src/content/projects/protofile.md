@@ -92,10 +92,22 @@ sections:
         text: Every new prototype, page or component asks for a design link and a prompt, then produces a ready-to-run AI brief.
 
   - type: gallery
+    variant: frame
     title: The component gallery
+    intro: Atoms, cells and organisms, filtered by brand, platform and page of use.
     items:
       - image: "/protofile/component-gallery.webp"
-        caption: Atoms, cells and organisms, filtered by brand, platform and page of use.
+
+  - type: gallery
+    variant: frame
+    title: Components, up close
+    intro: Every component carries its own spec, states and variants.
+    items:
+      - image: "/protofile/comp-1.webp"
+      - image: "/protofile/comp-2.webp"
+      - image: "/protofile/comp-3.webp"
+      - image: "/protofile/comp-4.webp"
+      - image: "/protofile/comp-5.webp"
 
   - type: steps
     title: Prototypes, flows & questionnaires
