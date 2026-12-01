@@ -130,22 +130,14 @@ sections:
       - image: "/protofile/test-5.webp"
         caption: Recording attached
 
-  - type: steps
-    title: Analytics
-    intro: Results read in the same tool, for one prototype or a whole flow.
-    steps:
-      - label: Prototype analytics
-        text: Heat and scroll maps painted on the screen, on a neomorphic rail.
-      - label: Flow analytics
-        text: KPIs, a Sankey path of clicks, and an aggregated or per-tester view with voice note and AI summary.
-      - label: Reports & export
-        text: A questionnaire summary and XLS export, opened from a side drawer.
-
   - type: gallery
     variant: devices
     wide: true
-    title: Reading the results
-    intro: Heat and scroll maps, per-tester voice notes and AI summaries, and the Sankey path of clicks.
+    title: Analytics
+    intro: >
+      Results read in the same tool, for one prototype or a whole flow: heat and
+      scroll maps, KPIs and a Sankey path of clicks, per-tester voice notes and AI
+      summaries, plus a questionnaire summary and XLS export.
     items:
       - image: "/protofile/analytics-1.webp"
         caption: Prototype analytics
