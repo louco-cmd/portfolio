@@ -110,21 +110,14 @@ sections:
       - label: End-of-flow questionnaire
         text: Five question types, a full-screen run, a thank-you page and XLS export.
 
-  - type: steps
-    title: Unmoderated testing
-    intro: A standalone test link with no ProtoFile chrome, built so a remote tester can run it alone.
-    steps:
-      - label: Guided briefing
-        text: A researcher message plus recording instructions, locked until recording is on.
-      - label: Smart exit gate
-        text: The way out appears only once every page is seen and every key interaction tried.
-      - label: Browser capture
-        text: Desktop records screen and mic in-browser and attaches the file; phone uses the system recorder.
-
   - type: gallery
     variant: devices
-    title: The standalone test
-    intro: The /test link a remote tester opens, no ProtoFile chrome, start to finish.
+    title: A standalone, unmoderated testing tool
+    intro: >
+      An installable PWA a remote tester opens on its own /test link, no ProtoFile
+      chrome: a guided briefing locked until recording is on, in-browser screen and
+      voice capture, a smart exit gate that appears only once everything has been
+      tried, and a closing questionnaire.
     items:
       - image: "/protofile/test-1.webp"
         caption: Briefing
