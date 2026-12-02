@@ -18,15 +18,16 @@ tools:
   - Figma
   - Design system
 context: >
-  Paris Escrime Sporting Club is one of the many fencing clubs in France's capital
-  and perhaps one of the youngest. Over the past five years, it has grown
-  significantly thanks to effective event planning and the increased visibility of
-  fencing due to the Olympic Games. However, the club's current website is failing
-  to meet its purpose, creating extra work and frustration for the owner due to:
+  Founded in 2021, Paris Escrime Sporting Club is one of the capital's youngest
+  fencing clubs, and one of its fastest growing, carried by a busy events calendar
+  and the spotlight the Olympic Games put back on the sport. The website never
+  caught up: information was scattered, so every unanswered question landed back in
+  the owner's inbox, and a confusing sign-up flow lost people on the way in. A site
+  meant to lighten the club's load was quietly adding to it.
 objectives:
-  - A high volume of unnecessary inquiries caused by unclear information.
-  - A confusing class booking system.
-  - A weak online communication strategy, leading to missed opportunities.
+  - Clearer information that answers the common questions before they're asked.
+  - A sign-up path that is simple to follow and hard to abandon.
+  - Stronger communication and SEO, so a growing club actually gets found.
 demand: >
   The club's owner reached out to me to redesign the website with the following
   priorities:<ul class="objectiveList"><li>Improving communication and enhancing
@@ -35,7 +36,6 @@ demand: >
 
 sections:
   - type: steps
-    tone: light
     title: Design steps
     intro: The design process for revamping the website involved several key stages to ensure both functionality and aesthetic appeal.
     image: "/French tax project img/Processing-pana.svg"
@@ -60,13 +60,18 @@ sections:
         text: Bring more visual elements to guide navigation and help information seeking.
 
   - type: gallery
-    tone: light
-    title: Sketching
+    variant: frame
+    title: A calmer design language
+    intro: A navy-and-white system drawn from the club's identity, the building blocks behind the redesign.
     items:
-      - caption: UI kit
-        image: "/escrime images/Elements fencing.webp"
-      - caption: Pages
-        image: "/escrime images/Fencing images.webp"
+      - image: "/escrime images/Elements fencing.webp"
+
+  - type: gallery
+    variant: frame
+    title: The redesigned site
+    intro: Clear entry points, information grouped where people actually look for it, and a sign-up path that stays out of the way.
+    items:
+      - image: "/escrime images/Fencing images.webp"
 
   - type: embed
     title: The prototype
