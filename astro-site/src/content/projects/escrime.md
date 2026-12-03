@@ -5,7 +5,7 @@ cardSubtitle: Fencing club
 layout: secondary
 vignette: "/image/escrime-logo.png"
 cardLogoPlate: true
-order: 4
+order: 1
 
 title: Paris Fencing Club
 subtitle: Rethinking the institutional website of a fast-growing Parisian fencing club, clearer information, calmer interface, fewer support requests.

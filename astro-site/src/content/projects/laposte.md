@@ -4,7 +4,7 @@ cardTitle: APP REVAMP
 cardSubtitle: La banque Postale
 vignette: "/image/laposte-p.png"
 cardLogoPlate: true
-order: 3
+order: 4
 
 title: La Banque Postale
 subtitle: >
