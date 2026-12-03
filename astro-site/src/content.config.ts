@@ -71,6 +71,16 @@ const section = z.discriminatedUnion('type', [
     src: z.string(),
     height: z.number().default(700),
   }),
+  // Before / after image comparison slider (drag the handle to reveal)
+  z.object({
+    type: z.literal('compare'),
+    title: z.string().optional(),
+    intro: z.string().optional(),
+    before: z.string(),
+    after: z.string(),
+    beforeLabel: z.string().default('Before'),
+    afterLabel: z.string().default('After'),
+  }),
 ]);
 
 const projects = defineCollection({

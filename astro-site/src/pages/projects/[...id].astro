@@ -304,6 +304,35 @@ const stepTarget = (i: number, j: number, href?: string) => {
         </section>
       );
     }
+
+    if (s.type === 'compare') {
+      return (
+        <section class="band" id={sectionId(i)}>
+          <div class="container">
+            {(s.title || s.intro) && (
+              <header class="sec-head">
+                <span class="sec-index">{pad(i)}</span>
+                <div>
+                  {s.title && <h2>{s.title}</h2>}
+                  {s.intro && <p class="sec-intro">{s.intro}</p>}
+                </div>
+              </header>
+            )}
+            <div class="compare" data-compare tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Reveal the redesign">
+              <img class="compare-img compare-img--before" src={s.before} alt={s.beforeLabel} draggable="false" loading="lazy" />
+              <img class="compare-img compare-img--after" src={s.after} alt={s.afterLabel} draggable="false" loading="lazy" />
+              <span class="compare-tag compare-tag--before">{s.beforeLabel}</span>
+              <span class="compare-tag compare-tag--after">{s.afterLabel}</span>
+              <div class="compare-handle" data-compare-handle>
+                <span class="compare-grip" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/><polyline points="9 18 3 12 9 6" transform="translate(12 0)"/></svg>
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+      );
+    }
     return null;
   })}
 
@@ -491,6 +520,41 @@ const stepTarget = (i: number, j: number, href?: string) => {
   .insight:hover { border-color: var(--line-strong); transform: translateY(-2px); }
   .insight h3 { font-size: 1.1rem; font-weight: 400; font-family: var(--font-medium); margin-bottom: 6px; }
   .insight p { color: var(--text-muted); font-weight: 300; }
+
+  /* ---- Before / after compare slider ---- */
+  .compare {
+    --pos: 50%;
+    position: relative; width: 100%; aspect-ratio: 1400 / 900;
+    border-radius: var(--radius); overflow: hidden; isolation: isolate;
+    cursor: ew-resize; user-select: none; touch-action: none;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+  }
+  .compare:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+  .compare-img {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; display: block; -webkit-user-drag: none;
+  }
+  .compare-img--after { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+  .compare-tag {
+    position: absolute; top: 14px; z-index: 3;
+    padding: 4px 11px; border-radius: 999px;
+    font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase;
+    background: rgba(10, 10, 12, 0.6); color: #fff; backdrop-filter: blur(5px);
+    pointer-events: none;
+  }
+  .compare-tag--after { left: 14px; }
+  .compare-tag--before { right: 14px; }
+  .compare-handle {
+    position: absolute; top: 0; bottom: 0; left: var(--pos);
+    width: 2px; background: rgba(255, 255, 255, 0.9); z-index: 2;
+    transform: translateX(-1px); pointer-events: none;
+  }
+  .compare-grip {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    width: 44px; height: 44px; border-radius: 50%;
+    background: #fff; color: #14151a; display: grid; place-items: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  }
 
   /* ---- Gallery ---- */
   .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--s-5); }
@@ -682,5 +746,32 @@ const stepTarget = (i: number, j: number, href?: string) => {
     track.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
     update();
+  });
+
+  // Before / after compare slider
+  document.querySelectorAll('[data-compare]').forEach((el) => {
+    const cmp = el as HTMLElement;
+    let dragging = false;
+    const setPos = (clientX: number) => {
+      const r = cmp.getBoundingClientRect();
+      let p = ((clientX - r.left) / r.width) * 100;
+      p = Math.max(0, Math.min(100, p));
+      cmp.style.setProperty('--pos', p + '%');
+      cmp.setAttribute('aria-valuenow', String(Math.round(p)));
+    };
+    const down = (e: PointerEvent) => {
+      dragging = true; cmp.setPointerCapture(e.pointerId); setPos(e.clientX);
+    };
+    const move = (e: PointerEvent) => { if (dragging) setPos(e.clientX); };
+    const up = () => { dragging = false; };
+    cmp.addEventListener('pointerdown', down);
+    cmp.addEventListener('pointermove', move);
+    cmp.addEventListener('pointerup', up);
+    cmp.addEventListener('pointercancel', up);
+    cmp.addEventListener('keydown', (e: KeyboardEvent) => {
+      const cur = parseFloat(getComputedStyle(cmp).getPropertyValue('--pos')) || 50;
+      if (e.key === 'ArrowLeft') { cmp.style.setProperty('--pos', Math.max(0, cur - 4) + '%'); e.preventDefault(); }
+      if (e.key === 'ArrowRight') { cmp.style.setProperty('--pos', Math.min(100, cur + 4) + '%'); e.preventDefault(); }
+    });
   });
 </script>

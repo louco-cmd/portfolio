@@ -97,6 +97,14 @@ sections:
       - image: "/escrime images/comp/5.webp"
       - image: "/escrime images/comp/6.webp"
 
+  - type: compare
+    title: Before / after
+    intro: The same home page, old and new. Drag the handle to reveal the redesign.
+    before: "/escrime images/home-before.webp"
+    after: "/escrime images/home-after.webp"
+    beforeLabel: Old site
+    afterLabel: Redesign
+
   - type: embed
     title: The prototype
     intro: The final prototype integrates all the design refinements, presenting an interactive model of the website. It allows users to explore the key features and provides a closer look at how the website will function.
