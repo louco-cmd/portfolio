@@ -328,7 +328,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
                 </div>
               </header>
             )}
-            <div class="compare" data-compare tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Reveal the redesign">
+            <div class:list={['compare', s.tall && 'compare--tall']} data-compare style={`--car: ${s.ratio};`} tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Reveal the redesign">
               <img class="compare-img compare-img--before" src={s.before} alt={s.beforeLabel} draggable="false" loading="lazy" />
               <img class="compare-img compare-img--after" src={s.after} alt={s.afterLabel} draggable="false" loading="lazy" />
               <span class="compare-tag compare-tag--before">{s.beforeLabel}</span>
@@ -547,10 +547,16 @@ const stepTarget = (i: number, j: number, href?: string) => {
   /* ---- Before / after compare slider ---- */
   .compare {
     --pos: 50%;
-    position: relative; width: 100%; aspect-ratio: 1400 / 900;
+    position: relative; width: 100%; aspect-ratio: var(--car, 1400 / 900);
     border-radius: var(--radius); overflow: hidden; isolation: isolate;
     cursor: ew-resize; user-select: none; touch-action: none;
     box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+  }
+  /* tall / full-page: let the page scroll through it, drag only via the grip */
+  .compare--tall { touch-action: pan-y; cursor: default; }
+  .compare--tall .compare-grip {
+    position: sticky; top: calc(50dvh - 22px); left: 50%;
+    transform: translateX(-50%); cursor: ew-resize; touch-action: none;
   }
   .compare:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
   .compare-img {
@@ -774,6 +780,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
   // Before / after compare slider
   document.querySelectorAll('[data-compare]').forEach((el) => {
     const cmp = el as HTMLElement;
+    const tall = cmp.classList.contains('compare--tall');
     let dragging = false;
     const setPos = (clientX: number) => {
       const r = cmp.getBoundingClientRect();
@@ -783,6 +790,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
       cmp.setAttribute('aria-valuenow', String(Math.round(p)));
     };
     const down = (e: PointerEvent) => {
+      if (tall && !(e.target as HTMLElement).closest('.compare-grip')) return;
       dragging = true; cmp.setPointerCapture(e.pointerId); setPos(e.clientX);
     };
     const move = (e: PointerEvent) => { if (dragging) setPos(e.clientX); };

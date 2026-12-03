@@ -94,12 +94,22 @@ sections:
       - image: "/escrime images/comp/6.webp"
 
   - type: compare
-    title: Before / after
+    title: The home page, before & after
     intro: The same home page, old and new. Drag the handle to reveal the redesign.
     before: "/escrime images/home-before.webp"
     after: "/escrime images/home-after.webp"
     beforeLabel: Old site
     afterLabel: Redesign
+
+  - type: compare
+    title: The sign-up page, in full
+    intro: This time the whole page, top to bottom. Grab the handle and drag as you scroll.
+    before: "/escrime images/inscription-before.webp"
+    after: "/escrime images/inscription-after.webp"
+    beforeLabel: Old site
+    afterLabel: Redesign
+    ratio: "1100 / 2713"
+    tall: true
 
   - type: embed
     title: The prototype
