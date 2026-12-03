@@ -72,6 +72,26 @@ sections:
 
   - type: gallery
     variant: frame
+    title: Logo & print
+    intro: One mark that holds up small in the nav and large on a poster, carried through to the club's event communication.
+    items:
+      - image: "/escrime images/logo-mark.webp"
+      - image: "/escrime images/poster-cours.webp"
+
+  - type: gallery
+    variant: marquee
+    title: One component library
+    intro: Cards, price tags, buttons, language toggles and reassurance blocks, one consistent kit the whole site is built from.
+    items:
+      - image: "/escrime images/comp/1.webp"
+      - image: "/escrime images/comp/2.webp"
+      - image: "/escrime images/comp/3.webp"
+      - image: "/escrime images/comp/4.webp"
+      - image: "/escrime images/comp/5.webp"
+      - image: "/escrime images/comp/6.webp"
+
+  - type: gallery
+    variant: frame
     title: The redesigned site
     intro: Clear entry points, information grouped where people actually look for it, and a sign-up path that stays out of the way.
     items:

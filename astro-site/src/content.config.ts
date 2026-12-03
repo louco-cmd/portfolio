@@ -34,7 +34,7 @@ const section = z.discriminatedUnion('type', [
     title: z.string().optional(),
     intro: z.string().optional(),
     tone: z.enum(['light', 'dark']).default('dark'),
-    variant: z.enum(['grid', 'carousel', 'devices', 'frame']).default('grid'),
+    variant: z.enum(['grid', 'carousel', 'devices', 'frame', 'marquee']).default('grid'),
     align: z.enum(['start', 'center']).default('start'), // devices: center when the row fits
     wide: z.boolean().default(false), // devices: larger items (for landscape cards/laptops)
 
