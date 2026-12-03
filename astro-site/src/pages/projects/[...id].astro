@@ -552,11 +552,10 @@ const stepTarget = (i: number, j: number, href?: string) => {
     cursor: ew-resize; user-select: none; touch-action: none;
     box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
   }
-  /* tall / full-page: let the page scroll through it, drag only via the grip */
-  .compare--tall { touch-action: pan-y; cursor: default; }
-  .compare--tall .compare-grip {
-    position: sticky; top: calc(50dvh - 22px); left: 50%;
-    transform: translateX(-50%); cursor: ew-resize; touch-action: none;
+  /* tall / full-page: the page scrolls through it; JS keeps the grip at viewport centre */
+  .compare--tall {
+    overflow: visible; border-radius: 0;
+    touch-action: pan-y; cursor: ew-resize;
   }
   .compare:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
   .compare-img {
@@ -781,7 +780,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
   document.querySelectorAll('[data-compare]').forEach((el) => {
     const cmp = el as HTMLElement;
     const tall = cmp.classList.contains('compare--tall');
-    let dragging = false;
+    const grip = cmp.querySelector('.compare-grip') as HTMLElement | null;
     const setPos = (clientX: number) => {
       const r = cmp.getBoundingClientRect();
       let p = ((clientX - r.left) / r.width) * 100;
@@ -789,20 +788,39 @@ const stepTarget = (i: number, j: number, href?: string) => {
       cmp.style.setProperty('--pos', p + '%');
       cmp.setAttribute('aria-valuenow', String(Math.round(p)));
     };
-    const down = (e: PointerEvent) => {
-      if (tall && !(e.target as HTMLElement).closest('.compare-grip')) return;
-      dragging = true; cmp.setPointerCapture(e.pointerId); setPos(e.clientX);
-    };
-    const move = (e: PointerEvent) => { if (dragging) setPos(e.clientX); };
-    const up = () => { dragging = false; };
-    cmp.addEventListener('pointerdown', down);
-    cmp.addEventListener('pointermove', move);
-    cmp.addEventListener('pointerup', up);
-    cmp.addEventListener('pointercancel', up);
+    let dragging = false, decided = false, sx = 0, sy = 0;
+    cmp.addEventListener('pointerdown', (e: PointerEvent) => {
+      if (!tall) { dragging = true; cmp.setPointerCapture(e.pointerId); setPos(e.clientX); return; }
+      // tall: wait to tell a horizontal wipe from a vertical scroll
+      sx = e.clientX; sy = e.clientY; decided = false; dragging = false;
+    });
+    cmp.addEventListener('pointermove', (e: PointerEvent) => {
+      if (dragging) { setPos(e.clientX); return; }
+      if (!tall || decided) return;
+      const dx = e.clientX - sx, dy = e.clientY - sy;
+      if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+      decided = true;
+      if (Math.abs(dx) > Math.abs(dy)) { dragging = true; cmp.setPointerCapture(e.pointerId); setPos(e.clientX); }
+    });
+    const end = () => { dragging = false; decided = false; };
+    cmp.addEventListener('pointerup', end);
+    cmp.addEventListener('pointercancel', end);
     cmp.addEventListener('keydown', (e: KeyboardEvent) => {
       const cur = parseFloat(getComputedStyle(cmp).getPropertyValue('--pos')) || 50;
       if (e.key === 'ArrowLeft') { cmp.style.setProperty('--pos', Math.max(0, cur - 4) + '%'); e.preventDefault(); }
       if (e.key === 'ArrowRight') { cmp.style.setProperty('--pos', Math.min(100, cur + 4) + '%'); e.preventDefault(); }
     });
+    // tall: keep the grip pinned to the centre of the viewport as the page scrolls
+    if (tall && grip) {
+      const follow = () => {
+        const r = cmp.getBoundingClientRect();
+        let t = window.innerHeight / 2 - r.top;
+        t = Math.max(30, Math.min(r.height - 30, t));
+        grip.style.top = t + 'px';
+      };
+      window.addEventListener('scroll', follow, { passive: true });
+      window.addEventListener('resize', follow);
+      follow();
+    }
   });
 </script>
