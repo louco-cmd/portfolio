@@ -65,7 +65,7 @@ sections:
         href: "#section-03"
       - label: Prototyping
         text: Built a clickable prototype of the key flows and put it in front of real users, before a line of code.
-        href: "#section-05"
+        href: "#section-04"
 
   - type: postits
     title: What the research surfaced
