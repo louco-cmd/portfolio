@@ -13,6 +13,7 @@ heroImage: "/escrime images/Fencing hero image.webp"
 heroScroll:
   - "/escrime images/hero-laptop.webp"
   - "/escrime images/hero-phone.webp"
+  - "/escrime images/poster-cours.webp"
 client: Paris Escrime Sporting Club
 role: UX / UI · Product Design
 year: "2024"
@@ -43,8 +44,8 @@ sections:
     intro: The design process for revamping the website involved several key stages to ensure both functionality and aesthetic appeal.
     image: "/French tax project img/Processing-pana.svg"
     steps:
-      - label: Branding review
-        text: Reviewed the current branding to align the new design with the club's identity while introducing fresh, modern design elements.
+      - label: Ergonomic review
+        text: Audited the current site's layout and flows to pin down why information was so hard to find, the basis for everything that followed.
       - label: Sketching
         text: Developed wireframes and layouts to establish the site's structure and ensure ease of use for all visitors.
       - label: Prototyping
@@ -69,20 +70,13 @@ sections:
     items:
       - image: "/escrime images/Elements fencing.webp"
     strip:
+      - image: "/escrime images/comp/logo.webp"
       - image: "/escrime images/comp/1.webp"
       - image: "/escrime images/comp/2.webp"
       - image: "/escrime images/comp/3.webp"
       - image: "/escrime images/comp/4.webp"
       - image: "/escrime images/comp/5.webp"
       - image: "/escrime images/comp/6.webp"
-
-  - type: gallery
-    variant: frame
-    title: Logo & print
-    intro: One mark that holds up small in the nav and large on a poster, carried through to the club's event communication.
-    items:
-      - image: "/escrime images/logo-mark.webp"
-      - image: "/escrime images/poster-cours.webp"
 
   - type: gallery
     variant: frame
