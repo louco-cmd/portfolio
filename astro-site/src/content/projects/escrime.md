@@ -44,10 +44,36 @@ demand: >
   cohesive user experience.</li></ul>
 
 sections:
+  - type: postits
+    title: The club in numbers
+    intro: Young, and growing fast, exactly what the old site struggled to keep up with.
+    postits:
+      - title: "2021"
+        text: Founded, one of the capital's youngest clubs.
+      - title: "8"
+        text: Maîtres d'armes, all state-certified.
+      - title: "230"
+        text: Fencers, every age and level.
+      - title: "23"
+        text: Sessions a week, across three salles.
+
+  - type: postits
+    title: What the research surfaced
+    intro: I read the club's support inbox and real user messages, then audited every page of the existing site. Two problems came back again and again.
+    image: "/escrime images/escrime etude ergo.png"
+    postits:
+      - title: A maze to navigate
+        text: Heavy, image-stuffed pages buried the basics, so people wrote in asking what the site should already have answered. The problem the redesign set out to fix.
+      - title: Sign-up got lost
+        text: Membership and class booking lived in TeamUp, a separate external tool, and users kept getting stranded between it and the site, the part I couldn't change at the time.
+      - title: Too much visual noise
+        text: Images took the space information needed, with little hierarchy to guide the eye.
+      - title: No clear path
+        text: Nothing steered a visitor from landing to the one thing they came to do.
+
   - type: steps
     title: Design steps
-    intro: The design process for revamping the website involved several key stages to ensure both functionality and aesthetic appeal.
-    image: "/French tax project img/Processing-pana.svg"
+    intro: From the audit to a tested prototype, each stage fed the next.
     steps:
       - label: Ergonomic review
         text: Audited the current site's layout and flows to pin down why information was so hard to find, the basis for everything that followed.
@@ -55,18 +81,6 @@ sections:
         text: Developed wireframes and layouts to establish the site's structure and ensure ease of use for all visitors.
       - label: Prototyping
         text: Created an interactive prototype to visualize the final design and test its functionality with real users.
-
-  - type: postits
-    title: Ergonomic review
-    intro: Performed a thorough ergonomic review of the website's layout to identify usability issues. Focused on simplifying navigation and ensuring that information was easy to find and interact with.
-    image: "/escrime images/escrime etude ergo.png"
-    postits:
-      - title: Reduce visual noise
-        text: Many images taking space and distracting the user from the information.
-      - title: Clear the structure
-        text: Heavy pages; information can be reorganized in clearer sections.
-      - title: Guidance
-        text: Bring more visual elements to guide navigation and help information seeking.
 
   - type: gallery
     variant: frame
@@ -82,13 +96,6 @@ sections:
       - image: "/escrime images/comp/4.webp"
       - image: "/escrime images/comp/5.webp"
       - image: "/escrime images/comp/6.webp"
-
-  - type: gallery
-    variant: frame
-    title: The redesigned site
-    intro: Clear entry points, information grouped where people actually look for it, and a sign-up path that stays out of the way.
-    items:
-      - image: "/escrime images/Fencing images.webp"
 
   - type: embed
     title: The prototype
