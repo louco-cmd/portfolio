@@ -95,4 +95,24 @@ sections:
     intro: The final prototype integrates all the design refinements, presenting an interactive model of the website. It allows users to explore the key features and provides a closer look at how the website will function.
     src: "https://embed.figma.com/proto/ZFIxzeko7ny9htimxLkDnD/Escrime-sporting-club?node-id=25-1194&p=f&scaling=scale-down&content-scaling=fixed&page-id=1%3A3&starting-point-node-id=25%3A1194&embed-host=share"
     height: 700
+
+  - type: text
+    title: Where it landed
+    body: >
+      The redesign never shipped. The club's owner re-prioritised and the
+      project was shelved before launch, not over the design, but for reasons
+      outside it.
+
+
+      What the work did settle is what actually needed fixing. Reading through
+      real user messages and the club's support inbox pointed to two problems.
+      The first was a confusing navigation, exactly what the new design set out
+      to solve. The second ran deeper: sign-up and class management lived in an
+      external tool, TeamUp, and people kept getting lost between the site and
+      it, a part I didn't have control over at the time.
+
+
+      The takeaway I'd carry forward: a subscription flow built into the site
+      itself, rather than handed off to a separate tool, would have removed that
+      confusion at its root.
 ---
