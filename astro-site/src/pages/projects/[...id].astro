@@ -271,7 +271,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
 
     if (s.type === 'embed') {
       return (
-        <section class="band band--surface" id={sectionId(i)}>
+        <section class="band band--surface band--embed" id={sectionId(i)}>
           <div class="container">
             <header class="sec-head">
               <span class="sec-index">{pad(i)}</span>
@@ -758,6 +758,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
 
   /* ---- Embed ---- */
   .embed-frame { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--bg); }
+  @media (max-width: 760px) { .band--embed { display: none; } }
   .embed-frame iframe { width: 100%; border: 0; display: block; }
 
   .mdx-body:empty { display: none; }
