@@ -44,6 +44,17 @@ demand: >
   cohesive user experience.</li></ul>
 
 sections:
+  - type: steps
+    title: Design steps
+    intro: From the audit to a tested prototype, each stage fed the next.
+    steps:
+      - label: Ergonomic review
+        text: Audited the current site's layout and flows to pin down why information was so hard to find, the basis for everything that followed.
+      - label: Sketching
+        text: Developed wireframes and layouts to establish the site's structure and ensure ease of use for all visitors.
+      - label: Prototyping
+        text: Created an interactive prototype to visualize the final design and test its functionality with real users.
+
   - type: postits
     title: The club in numbers
     intro: Young, and growing fast, exactly what the old site struggled to keep up with.
@@ -70,17 +81,6 @@ sections:
         text: Images took the space information needed, with little hierarchy to guide the eye.
       - title: No clear path
         text: Nothing steered a visitor from landing to the one thing they came to do.
-
-  - type: steps
-    title: Design steps
-    intro: From the audit to a tested prototype, each stage fed the next.
-    steps:
-      - label: Ergonomic review
-        text: Audited the current site's layout and flows to pin down why information was so hard to find, the basis for everything that followed.
-      - label: Sketching
-        text: Developed wireframes and layouts to establish the site's structure and ensure ease of use for all visitors.
-      - label: Prototyping
-        text: Created an interactive prototype to visualize the final design and test its functionality with real users.
 
   - type: gallery
     variant: frame
