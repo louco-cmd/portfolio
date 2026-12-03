@@ -37,6 +37,15 @@ objectives:
   - Clearer information that answers the common questions before they're asked.
   - A sign-up path that is simple to follow and hard to abandon.
   - Stronger communication and SEO, so a growing club actually gets found.
+stats:
+  - value: "2021"
+    label: Founded, one of Paris's youngest clubs
+  - value: "8"
+    label: State-certified maîtres d'armes
+  - value: "230"
+    label: Fencers, every age and level
+  - value: "23"
+    label: Sessions a week, across three salles
 demand: >
   The club's owner reached out to me to redesign the website with the following
   priorities:<ul class="objectiveList"><li>Improving communication and enhancing
@@ -54,19 +63,6 @@ sections:
         text: Developed wireframes and layouts to establish the site's structure and ensure ease of use for all visitors.
       - label: Prototyping
         text: Created an interactive prototype to visualize the final design and test its functionality with real users.
-
-  - type: postits
-    title: The club in numbers
-    intro: Young, and growing fast, exactly what the old site struggled to keep up with.
-    postits:
-      - title: "2021"
-        text: Founded, one of the capital's youngest clubs.
-      - title: "8"
-        text: Maîtres d'armes, all state-certified.
-      - title: "230"
-        text: Fencers, every age and level.
-      - title: "23"
-        text: Sessions a week, across three salles.
 
   - type: postits
     title: What the research surfaced

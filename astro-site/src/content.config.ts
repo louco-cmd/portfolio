@@ -105,6 +105,7 @@ const projects = defineCollection({
     context: z.string().optional(),
     objectives: z.array(z.string()).default([]),
     demand: z.string().optional(),
+    stats: z.array(z.object({ value: z.string(), label: z.string() })).default([]), // key figures shown in the overview context
     heroImage: z.string().optional(),
     heroPerched: z.boolean().default(false), // hero image perched on the meta divider instead of a full figure
     heroScroll: z.array(z.string()).optional(), // hero: a full-bleed horizontal scroll of framed mockups (laptop + phones)

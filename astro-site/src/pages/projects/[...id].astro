@@ -94,6 +94,16 @@ const stepTarget = (i: number, j: number, href?: string) => {
                   {d.objectives.map((o) => <li>{o}</li>)}
                 </ul>
               )}
+              {d.stats.length > 0 && (
+                <ul class="ov-stats">
+                  {d.stats.map((st) => (
+                    <li>
+                      <span class="ov-stat-v">{st.value}</span>
+                      <span class="ov-stat-l">{st.label}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
           </div>
         )}
@@ -479,6 +489,19 @@ const stepTarget = (i: number, j: number, href?: string) => {
   .checklist li::before {
     content: ''; position: absolute; left: 0; top: 11px;
     width: 10px; height: 1px; background: var(--text-dim);
+  }
+  .ov-stats {
+    list-style: none; display: flex; flex-wrap: wrap;
+    gap: clamp(22px, 4vw, 52px); margin-top: var(--s-5);
+    padding-top: var(--s-4); border-top: 1px solid var(--line);
+  }
+  .ov-stat-v {
+    display: block; font-family: var(--font-medium); font-weight: 400;
+    font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1; letter-spacing: -0.01em;
+  }
+  .ov-stat-l {
+    display: block; margin-top: 8px; max-width: 18ch;
+    color: var(--text-muted); font-size: 0.85rem; line-height: 1.35;
   }
 
   /* ---- Process ---- */
