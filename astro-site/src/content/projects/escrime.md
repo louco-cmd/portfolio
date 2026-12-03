@@ -11,9 +11,8 @@ title: Paris Fencing Club
 subtitle: Rethinking the institutional website of a fast-growing Parisian fencing club, clearer information, calmer interface, fewer support requests.
 heroImage: "/escrime images/Fencing hero image.webp"
 heroScroll:
-  - "/escrime images/hero-1.webp"
-  - "/escrime images/hero-2.webp"
-  - "/escrime images/hero-3.webp"
+  - "/escrime images/hero-laptop.webp"
+  - "/escrime images/hero-phone.webp"
 client: Paris Escrime Sporting Club
 role: UX / UI · Product Design
 year: "2024"
