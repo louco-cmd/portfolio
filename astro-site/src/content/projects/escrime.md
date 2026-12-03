@@ -15,6 +15,9 @@ heroScroll:
   - "/escrime images/hero-phone.webp"
   - "/escrime images/hero-boutique-laptop.webp"
   - "/escrime images/hero-boutique-phone.webp"
+  - "/escrime images/hero-inscription-laptop.webp"
+  - "/escrime images/hero-inscription-phone.webp"
+  - "/escrime images/hero-maitre-laptop.webp"
   - "/escrime images/poster-cours.webp"
 client: Paris Escrime Sporting Club
 role: UX / UI · Product Design
