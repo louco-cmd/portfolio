@@ -71,17 +71,24 @@ const section = z.discriminatedUnion('type', [
     src: z.string(),
     height: z.number().default(700),
   }),
-  // Before / after image comparison slider (drag the handle to reveal)
+  // Before / after image comparison slider — one or more pages, arrows/swipe to switch
   z.object({
     type: z.literal('compare'),
     title: z.string().optional(),
     intro: z.string().optional(),
-    before: z.string(),
-    after: z.string(),
     beforeLabel: z.string().default('Before'),
     afterLabel: z.string().default('After'),
-    ratio: z.string().default('1400 / 900'), // CSS aspect-ratio of the frame
-    tall: z.boolean().default(false), // full-page compare: sticky grip, page scrolls through it
+    tall: z.boolean().default(false), // full-page compare: grip follows the viewport, page scrolls through
+    pages: z
+      .array(
+        z.object({
+          label: z.string(),
+          before: z.string(),
+          after: z.string(),
+          ratio: z.string().default('1400 / 900'), // CSS aspect-ratio of this page's frame
+        })
+      )
+      .min(1),
   }),
 ]);
 

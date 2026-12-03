@@ -58,11 +58,14 @@ sections:
     intro: From the audit to a tested prototype, each stage fed the next.
     steps:
       - label: Ergonomic review
-        text: Audited the current site's layout and flows to pin down why information was so hard to find, the basis for everything that followed.
+        text: Read the club's support inbox and walked every page of the live site to see exactly where visitors got stuck.
+        href: "#section-02"
       - label: Sketching
-        text: Developed wireframes and layouts to establish the site's structure and ensure ease of use for all visitors.
+        text: Reworked the information architecture and wireframed a calmer layout that groups things where people look for them.
+        href: "#section-03"
       - label: Prototyping
-        text: Created an interactive prototype to visualize the final design and test its functionality with real users.
+        text: Built a clickable prototype of the key flows and put it in front of real users, before a line of code.
+        href: "#section-05"
 
   - type: postits
     title: What the research surfaced
@@ -94,22 +97,20 @@ sections:
       - image: "/escrime images/comp/6.webp"
 
   - type: compare
-    title: The home page, before & after
-    intro: The same home page, old and new. Drag the handle to reveal the redesign.
-    before: "/escrime images/home-before.webp"
-    after: "/escrime images/home-after.webp"
+    title: Before & after
+    intro: The old site against the redesign, full pages, top to bottom. Drag the handle to reveal; swipe or use the arrows to switch page.
     beforeLabel: Old site
     afterLabel: Redesign
-
-  - type: compare
-    title: The sign-up page, in full
-    intro: This time the whole page, top to bottom. Grab the handle and drag as you scroll.
-    before: "/escrime images/inscription-before.webp"
-    after: "/escrime images/inscription-after.webp"
-    beforeLabel: Old site
-    afterLabel: Redesign
-    ratio: "1100 / 2713"
     tall: true
+    pages:
+      - label: Home
+        before: "/escrime images/home-before-full.webp"
+        after: "/escrime images/home-after-full.webp"
+        ratio: "1100 / 2747"
+      - label: Sign-up
+        before: "/escrime images/inscription-before.webp"
+        after: "/escrime images/inscription-after.webp"
+        ratio: "1100 / 2713"
 
   - type: embed
     title: The prototype
