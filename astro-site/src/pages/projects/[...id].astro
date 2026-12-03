@@ -176,7 +176,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
 
     if (s.type === 'gallery') {
       return (
-        <section class:list={['band', (s.variant === 'devices' || s.variant === 'marquee') && 'band--bleed']} id={sectionId(i)}>
+        <section class:list={['band', (s.variant === 'devices' || s.variant === 'marquee' || (s.strip && s.strip.length > 0)) && 'band--bleed']} id={sectionId(i)}>
           <div class="container">
             {(s.title || s.intro) && (
               <header class="sec-head">
@@ -227,6 +227,17 @@ const stepTarget = (i: number, j: number, href?: string) => {
                     {it.caption && <figcaption class="eyebrow">{it.caption}</figcaption>}
                   </figure>
                 ))}
+              </div>
+            )}
+            {s.strip && s.strip.length > 0 && (
+              <div class="marquee marquee--strip">
+                <div class="marquee-track">
+                  {[...s.strip, ...s.strip].map((it) => (
+                    <div class="marquee-item">
+                      <img src={it.image} alt="" loading="lazy" />
+                    </div>
+                  ))}
+                </div>
               </div>
             )}
           </div>
@@ -501,6 +512,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
     display: flex; width: max-content;
     animation: marquee-scroll 44s linear infinite;
   }
+  .marquee--strip { margin-top: clamp(26px, 4vw, 56px); }
   .marquee:hover .marquee-track { animation-play-state: paused; }
   .marquee-item { flex: 0 0 auto; margin-right: clamp(16px, 2vw, 32px); }
   .marquee-item img {

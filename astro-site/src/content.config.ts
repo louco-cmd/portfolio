@@ -39,6 +39,8 @@ const section = z.discriminatedUnion('type', [
     wide: z.boolean().default(false), // devices: larger items (for landscape cards/laptops)
 
     items: z.array(z.object({ caption: z.string().optional(), image: z.string() })),
+    // optional auto-scrolling marquee strip rendered under the gallery (e.g. a component library)
+    strip: z.array(z.object({ image: z.string() })).optional(),
   }),
   // Plain text block
   z.object({

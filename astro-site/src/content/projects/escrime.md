@@ -65,9 +65,16 @@ sections:
   - type: gallery
     variant: frame
     title: A calmer design language
-    intro: A navy-and-white system drawn from the club's identity, the building blocks behind the redesign.
+    intro: A navy-and-white system drawn from the club's identity, the building blocks behind the redesign, one consistent kit the whole site runs on.
     items:
       - image: "/escrime images/Elements fencing.webp"
+    strip:
+      - image: "/escrime images/comp/1.webp"
+      - image: "/escrime images/comp/2.webp"
+      - image: "/escrime images/comp/3.webp"
+      - image: "/escrime images/comp/4.webp"
+      - image: "/escrime images/comp/5.webp"
+      - image: "/escrime images/comp/6.webp"
 
   - type: gallery
     variant: frame
@@ -76,18 +83,6 @@ sections:
     items:
       - image: "/escrime images/logo-mark.webp"
       - image: "/escrime images/poster-cours.webp"
-
-  - type: gallery
-    variant: marquee
-    title: One component library
-    intro: Cards, price tags, buttons, language toggles and reassurance blocks, one consistent kit the whole site is built from.
-    items:
-      - image: "/escrime images/comp/1.webp"
-      - image: "/escrime images/comp/2.webp"
-      - image: "/escrime images/comp/3.webp"
-      - image: "/escrime images/comp/4.webp"
-      - image: "/escrime images/comp/5.webp"
-      - image: "/escrime images/comp/6.webp"
 
   - type: gallery
     variant: frame
