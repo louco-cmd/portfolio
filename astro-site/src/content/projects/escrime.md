@@ -13,6 +13,8 @@ heroImage: "/escrime images/Fencing hero image.webp"
 heroScroll:
   - "/escrime images/hero-laptop.webp"
   - "/escrime images/hero-phone.webp"
+  - "/escrime images/hero-boutique-laptop.webp"
+  - "/escrime images/hero-boutique-phone.webp"
   - "/escrime images/poster-cours.webp"
 client: Paris Escrime Sporting Club
 role: UX / UI · Product Design

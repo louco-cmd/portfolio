@@ -75,7 +75,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
 
     {d.heroScroll && d.heroScroll.length > 0 && (
       <div class="hero-scroll">
-        {d.heroScroll.map((src) => <img src={src} alt="" loading="eager" data-lb />)}
+        {d.heroScroll.map((src, i) => <img src={src} alt="" loading={i === 0 ? 'eager' : 'lazy'} data-lb />)}
       </div>
     )}
   </header>
