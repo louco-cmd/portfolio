@@ -350,7 +350,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
                   </span>
                 </div>
               </div>
-              {multi && <p class="compare-hint">Hover or drag to reveal · arrows or swipe to change page</p>}
+              {multi && <p class="compare-hint">Hover or drag to reveal · use the arrows to change page</p>}
             </div>
           </div>
         </section>
@@ -836,38 +836,30 @@ const stepTarget = (i: number, j: number, href?: string) => {
       cmp.style.setProperty('--pos', '50%');
     };
 
-    // wipe: drag the grip in tall mode, drag anywhere otherwise
-    let dragging = false;
-    const startWipe = (e: PointerEvent) => { dragging = true; cmp.setPointerCapture(e.pointerId); setPos(e.clientX); };
-    if (tall) {
-      grip?.addEventListener('pointerdown', (e: PointerEvent) => { e.stopPropagation(); startWipe(e); });
-    } else {
-      cmp.addEventListener('pointerdown', startWipe);
-    }
+    // reveal: hover on mouse; horizontal drag on touch (vertical stays free for scrolling)
+    let dragging = false, decided = false, sx = 0, sy = 0;
+    cmp.addEventListener('pointerdown', (e: PointerEvent) => {
+      if (e.pointerType === 'mouse') return; // mouse reveals on hover
+      sx = e.clientX; sy = e.clientY; decided = false; dragging = false;
+    });
     cmp.addEventListener('pointermove', (e: PointerEvent) => {
       if (e.pointerType === 'mouse') { setPos(e.clientX); return; } // hover to reveal
-      if (dragging) setPos(e.clientX); // touch: drag to reveal
+      if (dragging) { setPos(e.clientX); return; }
+      if (decided) return;
+      const dx = e.clientX - sx, dy = e.clientY - sy;
+      if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+      decided = true;
+      // horizontal intent → reveal; vertical intent → let the page scroll
+      if (Math.abs(dx) > Math.abs(dy)) { dragging = true; cmp.setPointerCapture(e.pointerId); setPos(e.clientX); }
     });
-    cmp.addEventListener('pointerup', () => { dragging = false; });
-    cmp.addEventListener('pointercancel', () => { dragging = false; });
+    const endDrag = () => { dragging = false; decided = false; };
+    cmp.addEventListener('pointerup', endDrag);
+    cmp.addEventListener('pointercancel', endDrag);
 
-    // page switching: arrows + horizontal swipe on the image (not the grip)
+    // page switching via the arrows (keeps the touch drag free for revealing)
     if (pages.length > 1) {
       w.querySelector('[data-compare-prev]')?.addEventListener('click', () => showPage(idx - 1));
       w.querySelector('[data-compare-next]')?.addEventListener('click', () => showPage(idx + 1));
-      let swiping = false, sx = 0, sy = 0;
-      cmp.addEventListener('pointerdown', (e: PointerEvent) => {
-        if (e.pointerType === 'mouse') return; // desktop switches page with the arrows
-        if ((e.target as HTMLElement).closest('.compare-grip')) return;
-        sx = e.clientX; sy = e.clientY; swiping = true;
-      });
-      const endSwipe = (e: PointerEvent) => {
-        if (!swiping) return; swiping = false;
-        const dx = e.clientX - sx, dy = e.clientY - sy;
-        if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.3) showPage(idx + (dx < 0 ? 1 : -1));
-      };
-      cmp.addEventListener('pointerup', endSwipe);
-      cmp.addEventListener('pointercancel', () => { swiping = false; });
     }
 
     cmp.addEventListener('keydown', (e: KeyboardEvent) => {
