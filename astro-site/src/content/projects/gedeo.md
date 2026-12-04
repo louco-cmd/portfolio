@@ -38,21 +38,43 @@ sections:
       A lead-UX engagement, from manager interviews to a designed dashboard, each
       stage feeding the next.
     steps:
+      - label: Ergonomic audit
+        text: >
+          Audited the existing GEDEO screens against the classic ergonomic criteria
+          to pin down where the tool slowed managers down.
+        href: "#section-02"
       - label: Manager interviews
         text: >
           Ran one-on-one interviews with team leads, then mapped every pain point to
           the need behind it on an affinity board.
-        href: "#section-02"
+        href: "#section-03"
       - label: Prioritisation
         text: >
           Turned those needs into user stories and sorted them on a MoSCoW matrix,
           weighing impact against build cost with the product owner.
-        href: "#section-03"
+        href: "#section-04"
       - label: Dashboard design
         text: >
           Designed the manager view around what a team lead actually acts on,
           workload balance and fair task assignment.
-        href: "#section-04"
+        href: "#section-05"
+
+  - type: postits
+    title: Ergonomic audit
+    intro: >
+      Before redesigning, I audited the existing GEDEO screens against the classic
+      ergonomic criteria. A dense, control-heavy interface kept tripping managers on
+      the same few fundamentals.
+    image: "/Pilotage manager images/audit ergo pilotage.webp"
+    postits:
+      - title: Lack of guidance
+        text: On a packed screen, nothing steers the user to the next action, the task that matters competes with dozens of secondary controls.
+      - title: Inconsistency
+        text: The same kind of action takes different shapes across the screen, outline, filled, icon-only, so patterns never become habits.
+      - title: Weak prompting
+        text: Fields and controls rarely signal what's expected or what state they're in, so users are left guessing.
+      - title: Information overload
+        text: Everything is shown at once, with little hierarchy to separate what a manager acts on from the rest.
 
   - type: gallery
     title: What the interviews surfaced
