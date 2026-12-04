@@ -116,16 +116,25 @@ sections:
       - image: "/bnp/research/story-map.webp"
         caption: Story map — advisor & BNP stories across the visio journey, grouped into MVP 1–3
 
-  # ---------- 3 · BEFORE / AFTER (screens coming) ----------
-  # TODO: enable once the redesign screens land
-  # - type: compare
-  #   title: Before / after
-  #   beforeLabel: Original agenda
-  #   afterLabel: Redesign
-  #   pages:
-  #     - label: Scheduling
-  #       before: "/bnp/compare/schedule-before.webp"
-  #       after: "/bnp/compare/schedule-after.webp"
+  # ---------- 3 · BEFORE / AFTER ----------
+  - type: compare
+    title: Before / after
+    intro: Drag to reveal the redesign — a denser legacy agenda rebuilt into a calmer, clearer one.
+    beforeLabel: Legacy agenda
+    afterLabel: Redesign
+    pages:
+      - label: Agency agenda
+        before: "/bnp/compare/global-before.webp"
+        after: "/bnp/compare/global-after.webp"
+        ratio: "1600 / 2211"
+      - label: Booking a visio
+        before: "/bnp/compare/creation-before.webp"
+        after: "/bnp/compare/creation-after.webp"
+        ratio: "1600 / 1292"
+      - label: Multi-advisor view
+        before: "/bnp/compare/multi-before.webp"
+        after: "/bnp/compare/multi-after.webp"
+        ratio: "1600 / 1850"
 
   # ---------- 4 · CONCLUSION ----------
   - type: text
