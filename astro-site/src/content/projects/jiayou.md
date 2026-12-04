@@ -23,6 +23,12 @@ tools:
   - Node.js
 heroImage: "/jiayou/Chat.svg"
 heroPerched: true
+heroScroll:
+  - "/jiayou/app-1.webp"
+  - "/jiayou/app-3.webp"
+  - "/jiayou/lang-1.webp"
+  - "/jiayou/tm-1.webp"
+  - "/jiayou/app-5.webp"
 context: >
   While living in China, I needed to learn Chinese and keep track of my own
   progress, but no existing tool really fit the way I wanted to learn. So I
