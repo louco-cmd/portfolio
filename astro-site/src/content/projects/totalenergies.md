@@ -12,7 +12,7 @@ subtitle: >
   Institutional website revamp, the hub for Asia Pacific and the Middle East.
 client: TotalEnergies
 role: Project lead · Design
-year: "2023"
+year: "2021"
 scope: Website revamp
 tools:
   - Drupal
