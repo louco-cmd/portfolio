@@ -75,7 +75,23 @@ const stepTarget = (i: number, j: number, href?: string) => {
 
     {d.heroScroll && d.heroScroll.length > 0 && (
       <div class="hero-scroll">
-        {d.heroScroll.map((src, i) => <img src={src} alt="" loading={i === 0 ? 'eager' : 'lazy'} data-lb />)}
+        {(() => {
+          // Group consecutive frames into runs; a glued frame joins the previous
+          // run so the group shares one drop-shadow and the artwork spans seamlessly.
+          const groups: { src: string }[][] = [];
+          d.heroScroll.forEach((it) => {
+            const src = typeof it === 'string' ? it : it.src;
+            const glue = typeof it === 'string' ? false : it.glue;
+            if (glue && groups.length) groups[groups.length - 1].push({ src });
+            else groups.push([{ src }]);
+          });
+          let idx = -1;
+          return groups.map((grp) => (
+            <div class:list={['hero-group', grp.length > 1 && 'is-paired']}>
+              {grp.map((f) => { idx++; return <img src={f.src} alt="" loading={idx === 0 ? 'eager' : 'lazy'} data-lb />; })}
+            </div>
+          ));
+        })()}
       </div>
     )}
   </header>
@@ -485,11 +501,19 @@ const stepTarget = (i: number, j: number, href?: string) => {
     -webkit-overflow-scrolling: touch; scrollbar-width: none;
   }
   .hero-scroll::-webkit-scrollbar { display: none; }
-  .hero-scroll img {
-    height: clamp(300px, 46vh, 520px); width: auto; max-width: none; display: block;
-    flex: 0 0 auto; border-radius: 10px;
+  .hero-group {
+    flex: 0 0 auto; display: flex; align-items: flex-end;
     filter: drop-shadow(0 30px 50px rgba(0, 0, 0, 0.55));
   }
+  .hero-scroll img {
+    height: clamp(300px, 46vh, 520px); width: auto; max-width: none; display: block;
+    border-radius: 10px;
+  }
+  /* App Store cross-image unity: paired frames butt together, inner corners
+     squared so the artwork spans both seamlessly under one shadow. */
+  .hero-group.is-paired img { border-radius: 0; }
+  .hero-group.is-paired img:first-child { border-top-left-radius: 10px; border-bottom-left-radius: 10px; }
+  .hero-group.is-paired img:last-child { border-top-right-radius: 10px; border-bottom-right-radius: 10px; }
 
   /* ============ BANDS ============ */
   .band { padding-block: clamp(80px, 12vw, 160px); scroll-margin-top: clamp(80px, 11vh, 104px); }

@@ -123,7 +123,10 @@ const projects = defineCollection({
     stats: z.array(z.object({ value: z.string(), label: z.string() })).default([]), // key figures shown in the overview context
     heroImage: z.string().optional(),
     heroPerched: z.boolean().default(false), // hero image perched on the meta divider instead of a full figure
-    heroScroll: z.array(z.string()).optional(), // hero: a full-bleed horizontal scroll of framed mockups (laptop + phones)
+    heroScroll: z.array(z.union([
+      z.string(),
+      z.object({ src: z.string(), glue: z.boolean().default(false) }), // glue: butt against the previous frame, squared adjoining corners (App Store cross-image unity)
+    ])).optional(), // hero: a full-bleed horizontal scroll of framed mockups (laptop + phones)
     endMascot: z.string().optional(), // decorative mascot resting on the footer edge at the end of the page
 
     // --- Meta block (editorial header) ---
