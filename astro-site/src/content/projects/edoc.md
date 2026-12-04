@@ -6,6 +6,7 @@ layout: small
 vignette: "/image/bnp-p.png"
 cardLogoPlate: true
 order: 5
+draft: true
 
 title: Document Management
 subtitle: >

@@ -3,7 +3,7 @@ cardKicker: Product
 cardTitle: DESIGN → CODE → TEST
 cardSubtitle: ProtoFile, Trip.com internal tool
 layout: large
-vignette: "/protofile/logo-icon.svg"
+vignette: "/protofile/logo-icon.webp"
 cardLogoCenter: true
 heroScroll:
   - "/protofile/component-gallery.webp"

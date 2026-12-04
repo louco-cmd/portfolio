@@ -6,6 +6,7 @@ layout: secondary
 vignette: "/image/bnp-p.png"
 cardLogoPlate: true
 order: 7
+draft: true
 
 title: GARI, AI Assistant
 subtitle: >

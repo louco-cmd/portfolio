@@ -6,6 +6,7 @@ layout: secondary
 vignette: "/image/bnp-p.png"
 cardLogoPlate: true
 order: 9
+draft: true
 
 title: Safe Break-in Process
 subtitle: >
