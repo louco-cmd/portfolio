@@ -302,7 +302,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
                     </div>
                   )}
                   {b.kind === 'cards' ? (
-                    <ul class="insight-list">
+                    <ul class="insight-list is-tiles">
                       {b.items.map((it) => (
                         <li class="insight"><h3>{it.title}</h3><p>{it.text}</p></li>
                       ))}
@@ -659,6 +659,10 @@ const stepTarget = (i: number, j: number, href?: string) => {
   .insights--row .insight-list { flex-direction: row; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--s-4); }
   .insights-media { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--bg); }
   .insight-list { list-style: none; display: flex; flex-direction: column; gap: var(--s-2); }
+  /* tiles on 3 columns (pain points, UX audit) */
+  .insight-list.is-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-4); align-items: start; }
+  @media (max-width: 860px) { .insight-list.is-tiles { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .insight-list.is-tiles { grid-template-columns: 1fr; } }
   .insight {
     border: 1px solid var(--line); border-radius: 12px;
     padding: var(--s-3) var(--s-4); background: var(--bg);
