@@ -22,7 +22,7 @@ tools:
   - Node.js
 heroScroll:
   - "/jiayou/hero/hero-01.webp"
-  - { src: "/jiayou/hero/hero-05.webp", glue: true }
+  - "/jiayou/hero/hero-05.webp"
   - "/jiayou/hero/hero-02.webp"
   - "/jiayou/hero/hero-03.webp"
   - "/jiayou/hero/hero-04.webp"
