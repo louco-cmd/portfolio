@@ -17,13 +17,20 @@ scope: Website revamp
 tools:
   - Drupal
   - Design system
-heroImage: "/Image Total/TotalEnergies Hero image.webp"
+heroScroll:
+  - "/Image Total/hero/hero-01.webp"
+  - "/Image Total/hero/hero-02.webp"
+  - "/Image Total/hero/hero-03.webp"
+  - "/Image Total/hero/hero-04.webp"
 context: >
   TotalEnergies Singapore is the hub for Asia Pacific and the Middle East (APME),
   representing all of the company's activities in the region. Historically,
   TotalEnergies.sg was created to showcase lubricant products but had not been
   maintained since. A technical migration to Drupal reignited interest in the asset,
-  leading to the decision to revamp the website.
+  leading to the decision to revamp the website. The mission then extended to
+  supporting APAC teams in carrying the same rebranding across their own sites:
+  during my time there, five countries moved to the new identity, Australia,
+  Cambodia, Japan, Malaysia and Vietnam.
 demand: >
   As part of the communication team, my mission was to lead the project and propose
   a new version of TotalEnergies.sg, with three primary objectives.
