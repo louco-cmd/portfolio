@@ -3,8 +3,9 @@ cardKicker: Mission
 cardTitle: AGENDA REVAMP
 cardSubtitle: BNP Paribas · Banker advisor
 layout: secondary
+vignette: "/image/bnp-p.png"
+cardLogoPlate: true
 order: 2.5
-draft: true
 
 title: Banker Advisor — Agenda revamp
 subtitle: >
