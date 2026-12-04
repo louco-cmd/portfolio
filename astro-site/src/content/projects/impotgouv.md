@@ -80,15 +80,35 @@ sections:
     items:
       - image: "/French tax project img/UI kit conception.webp"
 
-  - type: gallery
-    variant: frame
-    title: The redesign, end to end
+  - type: compare
+    title: Before & after
     intro: >
-      The declaration reframed as a guided path: a dashboard that answers the common
-      questions up front, then a four-step flow that carries you from your situation
-      to a signed declaration, one clear decision at a time.
-    items:
-      - image: "/French tax project img/Page Conception.webp"
+      The live impots.gouv.fr against the redesign, five key pages, top to bottom.
+      Drag the handle to reveal; use the arrows to switch page.
+    beforeLabel: Live site
+    afterLabel: Redesign
+    tall: true
+    pages:
+      - label: Dashboard
+        before: "/French tax project img/compare/home-before.webp"
+        after: "/French tax project img/compare/home-after.webp"
+        ratio: "1200 / 1885"
+      - label: Declaration
+        before: "/French tax project img/compare/declaration-before.webp"
+        after: "/French tax project img/compare/declaration-after.webp"
+        ratio: "1200 / 1710"
+      - label: Real estate
+        before: "/French tax project img/compare/biens-before.webp"
+        after: "/French tax project img/compare/biens-after.webp"
+        ratio: "1200 / 1421"
+      - label: Contact & docs
+        before: "/French tax project img/compare/contact-before.webp"
+        after: "/French tax project img/compare/contact-after.webp"
+        ratio: "1200 / 1073"
+      - label: Appointments
+        before: "/French tax project img/compare/rdv-before.webp"
+        after: "/French tax project img/compare/rdv-after.webp"
+        ratio: "1200 / 1228"
 
   - type: text
     title: An assistant built into the flow
