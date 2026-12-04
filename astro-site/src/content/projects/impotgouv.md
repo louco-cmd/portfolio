@@ -112,6 +112,8 @@ sections:
 
   - type: text
     title: An assistant built into the flow
+    image: "/French tax project img/ai-assistant.webp"
+    imageCaption: "The in-flow assistant answering a real tax question, mid-declaration."
     body: >
       The deepest problem with tax declaration isn't visual, it's that people hit a
       question the interface can't answer, and give up or pay someone who can. So

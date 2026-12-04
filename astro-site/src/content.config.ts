@@ -47,6 +47,8 @@ const section = z.discriminatedUnion('type', [
     type: z.literal('text'),
     title: z.string().optional(),
     body: z.string(),
+    image: z.string().optional(),
+    imageCaption: z.string().optional(),
     tone: z.enum(['light', 'dark']).default('light'),
   }),
   // App-store / download row: QR tiles with platform labels
