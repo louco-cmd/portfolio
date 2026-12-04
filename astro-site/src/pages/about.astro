@@ -257,7 +257,9 @@ const journey = [
   }
 
   /* ============ INTERNATIONAL JOURNEY ============ */
-  .section-journey { padding-block: clamp(64px, 10vw, 130px); border-top: 1px solid var(--line); }
+  /* overflow-x: clip contains the 222%-wide points layer (popups still escape
+     upward) so the oversized map frame can't push a horizontal page scroll. */
+  .section-journey { padding-block: clamp(64px, 10vw, 130px); border-top: 1px solid var(--line); overflow-x: clip; }
   .journey-head { text-align: center; margin-bottom: var(--s-5); }
   .journey-head h2 {
     font-family: var(--font-light); font-weight: 500;
@@ -375,6 +377,9 @@ const journey = [
     .intro-photo { order: -1; max-width: 220px; }
     .journey-legend { display: grid; grid-template-columns: 1fr; max-width: 340px; }
     .jm-card { display: none; }
+    /* popups (hence the oversized points layer) are hidden on mobile; drop the
+       whole layer so its 222%-wide frame can't cause a horizontal scroll. */
+    .journey-points { display: none; }
     .exp-item { grid-template-columns: 1fr; }
     .exp-meta {
       grid-column: 1; grid-row: 3; align-items: flex-start; text-align: left;
