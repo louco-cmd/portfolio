@@ -40,6 +40,33 @@ sections:
     intro: Six advisors interviewed across segments, their journey mapped and the tool audited — then turned into a prioritized backlog.
     blocks:
       - kind: gallery
+        variant: grid
+        heading: From the field
+        intro: Who we spoke to, what already worked, the Grande Fortune outlier — and the pain points it surfaced.
+        items:
+          - image: "/bnp/research/participants.webp"
+            caption: Six advisors across Grande Fortune, E-private, E-affinité and E-proximité
+          - image: "/bnp/research/positives.webp"
+            caption: What already worked — screen sharing, a warmer relationship, time saved
+          - image: "/bnp/research/gf-case.webp"
+            caption: Grande Fortune, an outlier — a different IT stack meant far fewer pain points
+
+      - kind: cards
+        items:
+          - title: Call not recorded
+            text: A visio call leaves no trace — a compliance and legal risk. (Priority)
+          - title: No in-call authentication
+            text: Nothing re-authenticates the client mid-call — an opening for fraud. (Priority)
+          - title: Agenda Spirit isn't built for visio
+            text: Indispensable every day, yet never optimized for video. (Priority)
+          - title: Scattered scheduling tools
+            text: Booking a visio means juggling several tools — pure lost time. (Priority)
+          - title: No reminders
+            text: No reminder reaches the client or the advisor before the call.
+          - title: Thin onboarding
+            text: Little support for advisors, or clients, to get comfortable on video.
+
+      - kind: gallery
         variant: frame
         heading: Experience map
         intro: The visio journey end to end — actions, emotion and pain points across seven stages, from deciding on a call to closing it out.
@@ -54,35 +81,6 @@ sections:
         items:
           - image: "/bnp/research/story-map.webp"
             caption: Story map — advisor & BNP stories across the visio journey, grouped into MVP 1–3
-
-      - kind: gallery
-        variant: grid
-        heading: From the field
-        intro: Who we spoke to, what already worked, and the Grande Fortune outlier.
-        items:
-          - image: "/bnp/research/participants.webp"
-            caption: Six advisors across Grande Fortune, E-private, E-affinité and E-proximité
-          - image: "/bnp/research/positives.webp"
-            caption: What already worked — screen sharing, a warmer relationship, time saved
-          - image: "/bnp/research/gf-case.webp"
-            caption: Grande Fortune, an outlier — a different IT stack meant far fewer pain points
-
-      - kind: cards
-        heading: Pain points
-        intro: Ten surfaced across the journey; four flagged as priorities.
-        items:
-          - title: Call not recorded
-            text: A visio call leaves no trace — a compliance and legal risk. (Priority)
-          - title: No in-call authentication
-            text: Nothing re-authenticates the client mid-call — an opening for fraud. (Priority)
-          - title: Agenda Spirit isn't built for visio
-            text: Indispensable every day, yet never optimized for video. (Priority)
-          - title: Scattered scheduling tools
-            text: Booking a visio means juggling several tools — pure lost time. (Priority)
-          - title: No reminders
-            text: No reminder reaches the client or the advisor before the call.
-          - title: Thin onboarding
-            text: Little support for advisors, or clients, to get comfortable on video.
 
       - kind: cards
         heading: UX audit — Bastien & Scapin

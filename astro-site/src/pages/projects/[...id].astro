@@ -294,7 +294,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
             </header>
             <div class="research">
               {s.blocks.map((b) => (
-                <div class="research-block">
+                <div class:list={['research-block', !b.heading && !b.intro && 'is-cont']}>
                   {(b.heading || b.intro) && (
                     <div class="research-head">
                       {b.heading && <h3 class="research-h">{b.heading}</h3>}
@@ -768,6 +768,8 @@ const stepTarget = (i: number, j: number, href?: string) => {
   /* Composite research band: sub-blocks stacked under one section */
   .research { display: flex; flex-direction: column; gap: clamp(48px, 7vw, 96px); }
   .research-block { display: flex; flex-direction: column; gap: var(--s-4); }
+  /* a block with no heading continues the one above it — pull it closer */
+  .research-block.is-cont { margin-top: calc(var(--s-5) - clamp(48px, 7vw, 96px)); }
   .research-head { max-width: var(--measure); }
   .research-h { font-size: clamp(1.2rem, 2.4vw, 1.7rem); font-weight: 400; font-family: var(--font-medium); letter-spacing: -0.01em; }
   .research-intro { margin-top: 8px; color: var(--text-muted); font-weight: 300; font-size: 0.95rem; line-height: 1.55; }
