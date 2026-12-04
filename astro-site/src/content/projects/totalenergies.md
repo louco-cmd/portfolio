@@ -38,7 +38,6 @@ sections:
     intro: >
       The process to revamp TotalEnergies.sg ran through several stages, each aimed
       at refining the experience and ensuring accessibility for everyone.
-    image: "/French tax project img/Processing-pana.svg"
     steps:
       - label: "Structure: card sorting"
         text: >
@@ -76,9 +75,22 @@ sections:
       - image: "/Image Total/Total Rebranding.webp"
 
   - type: gallery
-    title: Sketching
+    variant: carousel
+    title: The site we shipped
+    intro: >
+      A few of the revamped pages, live on TotalEnergies.sg. Scroll through, and
+      click any page to open it full-length.
     items:
-      - image: "/Image Total/Totalenergies images.webp"
+      - image: "/Image Total/showcase/home.webp"
+        caption: Homepage — the regional hub, front and centre
+      - image: "/Image Total/showcase/about.webp"
+        caption: About — Strategic Hub & Singapore footprint
+      - image: "/Image Total/showcase/special-fluids.webp"
+        caption: Special Fluids — products and key figures
+      - image: "/Image Total/showcase/textile.webp"
+        caption: Textile — one of the industry solution pages
+      - image: "/Image Total/showcase/industry.webp"
+        caption: Industry Solutions — one entry per sector
 
   - type: postits
     title: Deployment & results
