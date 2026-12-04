@@ -70,7 +70,7 @@ sections:
   - type: postits
     title: What the research surfaced
     intro: I read the club's support inbox and real user messages, then audited every page of the existing site. Two problems came back again and again.
-    image: "/escrime images/escrime etude ergo.png"
+    image: "/escrime images/escrime etude ergo.webp"
     postits:
       - title: A maze to navigate
         text: Heavy, image-stuffed pages buried the basics, so people wrote in asking what the site should already have answered. The problem the redesign set out to fix.

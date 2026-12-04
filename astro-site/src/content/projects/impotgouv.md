@@ -69,7 +69,7 @@ sections:
       I ran an ergonomic audit of the live impots.gouv.fr, annotating the
       declaration flow screen by screen. The same handful of problems came back on
       almost every page.
-    image: "/French tax project img/Etude ergonomique.png"
+    image: "/French tax project img/Etude ergonomique.webp"
     postits:
       - title: Nothing stayed consistent
         text: The menu disappeared between pages and buttons changed shape and colour for the same action, so people lost their bearings.

@@ -71,7 +71,7 @@ sections:
       I gathered insights from counselors through interviews, field observations and
       focus groups to understand their main pain points, then designed the solution
       to address them.
-    image: "/HTM images/HTM-research.png"
+    image: "/HTM images/HTM-research.webp"
     postits:
       - title: Understand issues
         text: Understand counselors' task-management issues before building anything.
@@ -84,7 +84,7 @@ sections:
       The concept map lays out the tool's architecture: how tasks are assigned to
       counselors and tracked in real time, and the roles and workflows in the system.
     items:
-      - image: "/HTM images/Schéma conceptuel.png"
+      - image: "/HTM images/Schéma conceptuel.webp"
 
   - type: gallery
     title: Sketching

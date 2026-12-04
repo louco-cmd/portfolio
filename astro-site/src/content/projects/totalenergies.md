@@ -70,7 +70,7 @@ sections:
       sessions with stakeholders and end-users, categorizing content logically for
       intuitive navigation across the site.
     items:
-      - image: "/Image Total/Totalenergies website structure.png"
+      - image: "/Image Total/Totalenergies website structure.webp"
 
   - type: gallery
     title: TotalEnergies rebranding

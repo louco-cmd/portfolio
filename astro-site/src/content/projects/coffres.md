@@ -55,7 +55,7 @@ sections:
     intro: >
       We mapped how users interact with the current system to spot inefficiencies and
       define the core requirements guiding the rest of the project.
-    image: "/Coffres images/schéma conceptuel coffre.png"
+    image: "/Coffres images/schéma conceptuel coffre.webp"
     postits:
       - title: Legal understanding
         text: Users struggled with the complexity of the process and needed a more intuitive flow.
@@ -85,7 +85,7 @@ sections:
       would work in practice, giving the team and stakeholders something to interact
       with and react to.
     items:
-      - image: "/Coffres images/prototype desktop.png"
+      - image: "/Coffres images/prototype desktop.webp"
 
   - type: text
     title: Outcome & learnings

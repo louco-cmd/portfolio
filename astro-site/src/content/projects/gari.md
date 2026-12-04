@@ -60,7 +60,7 @@ sections:
     intro: >
       The research mapped the advisors' day-to-day challenges and benchmarked leading
       AI platforms to understand which patterns to adopt.
-    image: "/GARI images/Benchmark.png"
+    image: "/GARI images/Benchmark.webp"
     postits:
       - title: Feature identification
         text: Analyze the key features of leading AI platforms like Gemini, ChatGPT and Claude.
@@ -78,7 +78,7 @@ sections:
       for internal queries, a task-automation engine for repetitive work and an
       intelligent alert system, all without overwhelming users with complexity.
     items:
-      - image: "/GARI images/Ideation & feature building.png"
+      - image: "/GARI images/Ideation & feature building.webp"
 
   - type: gallery
     title: Sketching
