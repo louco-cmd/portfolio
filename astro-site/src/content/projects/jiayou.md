@@ -10,9 +10,8 @@ order: 0
 title: Jiayou
 endMascot: "/jiayou/cat.webp"
 subtitle: >
-  A pocket-sized app to build Chinese vocabulary, master HSK levels, and
-  practice Mandarin through flashcards, quizzes and duels, now a company and
-  winner of the Public Prize at the CCI France Chine Challenge Entrepreneur.
+  Build Chinese vocabulary through flashcards, quizzes and duels. Now a company,
+  and Public Prize winner at the CCI France Chine Challenge Entrepreneur.
 client: Personal product → startup
 role: "Founder, solo product, design & development"
 year: "2026"
@@ -30,73 +29,43 @@ heroScroll:
   - "/jiayou/hero/hero-06.webp"
   - "/jiayou/hero/hero-07.webp"
 context: >
-  While living in China, I needed to learn Chinese and keep track of my own
-  progress, but no existing tool really fit the way I wanted to learn. So I
-  built my own. It grew into a social platform I play on with my friends, and
-  then into a company that went on to win the Public Prize at the CCI France Chine
-  Challenge Entrepreneur (the French-Chinese Chamber of Commerce). Jiayou is a free Chinese-learning
-  app for iOS, Android and the web: capture any word you meet, master it with
-  smart quizzes, challenge friends in duels, and learn together through a
-  growing community, all in one pocket-sized app.
-demand: >
-  Design and ship a complete, personal learning loop that fixes what existing
-  apps get wrong: a vocabulary experience that is personalized, genuinely fun to
-  open, and social, teaching "the Chinese people actually speak" rather than
-  textbook phrasings nobody uses.
+  Learning Chinese in China, no app fit how I wanted to learn — so I built my
+  own. It grew into a social platform, then a company that won the Public Prize
+  at the CCI France Chine Challenge Entrepreneur. A free app for iOS, Android and
+  web, built to break the three walls every other tool hit.
 objectives:
-  - Let learners capture every new word, in English or Chinese, in seconds.
-  - Turn passive vocabulary into mastery through personalized, HSK-aware quizzes.
-  - Make practice social and motivating with duels and a shared community.
+  - Capture any word, English or Chinese, in seconds.
+  - Turn vocabulary into mastery with personalized, HSK-aware quizzes.
+  - Make practice social with duels and a shared community.
 
 sections:
   - type: postits
-    title: "How it started: the problem"
-    intro: >
-      Learning Chinese in China, I kept hitting the same three walls with the
-      tools on the market. Jiayou was built to break all three.
+    title: The three walls
     postits:
       - title: Not personalized
-        text: >
-          Duolingo and others push you through a fixed path, the same words, in
-          the same order, for everyone.
+        text: A fixed path — same words, same order, for everyone.
       - title: Not appealing
-        text: >
-          Pleco is a powerful dictionary, but it feels like a reference tool,
-          not something you'd open for fun.
+        text: Powerful dictionaries that feel like reference tools, not something you open for fun.
       - title: Not social
-        text: >
-          Studying alone is hard to stick with, no one to practice against, no
-          one to keep you accountable.
+        text: Studying alone is hard to stick with — no one to practice against.
 
   - type: steps
     title: What Jiayou solves
-    intro: >
-      Jiayou brings the full learning loop into one app, from capturing a word
-      to drilling it, competing on it, and sharing it with others.
+    intro: The full learning loop in one app — capture, drill, compete, share.
     steps:
       - label: Capture
-        text: >
-          Build your own collection, no fixed curriculum, no forced order.
-          Capture any word in English or Chinese, break down each character, and
-          listen with built-in voice-over.
+        text: Any word, English or Chinese. Break down each character, listen with voice-over.
       - label: Practice
-        text: >
-          Multiple quiz types, pinyin, reading, writing, with a mastery score
-          that tells you what's sticking and what needs more work.
+        text: Pinyin, reading and writing quizzes, with a mastery score for each word.
       - label: Compete
-        text: >
-          Duels against friends and the world: bet your Jiacoins, climb
-          interactive leaderboards, and track your score history.
+        text: Duels against friends and the world — bet Jiacoins, climb the leaderboards.
       - label: Community
-        text: >
-          A collaborative dictionary built by learners, real-world slang and
-          everyday expressions, shared through the JiaStore marketplace.
+        text: A learner-built dictionary of real slang and everyday words, traded on the JiaStore.
 
   - type: gallery
     title: Inside the app
     variant: devices
-    intro: >
-      A calm, game-like interface, flashcards, quizzes and duels in your pocket.
+    intro: A calm, game-like interface — flashcards, quizzes and duels in your pocket.
     items:
       - image: "/jiayou/app-1.webp"
       - image: "/jiayou/app-2.webp"
@@ -106,20 +75,14 @@ sections:
 
   - type: gallery
     title: Capture every word
-    intro: >
-      "Capture every word you learn, in English or Chinese." Break down the
-      individual meaning of each character and listen to every word with
-      built-in voice-over.
+    intro: Break down each character, listen with voice-over — in English or Chinese.
     items:
       - image: "/jiayou/capture.webp"
         caption: Adding a word and reviewing it as a flashcard with pinyin and meaning
 
   - type: gallery
     title: Learn & quiz
-    intro: >
-      "Personalized quizzes that track your progress." Quiz your failed words to
-      turn weak spots into wins, quiz by level to follow your HSK program, or
-      quiz by word pack to drill a specific theme.
+    intro: Quiz your failed words, by HSK level, or by word pack. Personalized, progress-tracked.
     items:
       - image: "/jiayou/learn.webp"
         caption: Statistics dashboard and quiz settings, HSK levels, difficulty, word count
@@ -128,9 +91,7 @@ sections:
     variant: devices
     align: center
     title: Language-blind
-    intro: >
-      One word, any language. Jiayou ships with French, English and Chinese, and
-      you can add new languages infinitely, learn from whichever one you think in.
+    intro: One word, any language — French, English, Chinese, or any you add. Learn from the one you think in.
     items:
       - image: "/jiayou/lang-1.webp"
         caption: Français
@@ -141,20 +102,14 @@ sections:
 
   - type: gallery
     title: Duels
-    intro: >
-      "Compete with your friends and climb the ranks." Bet your Jiacoins on the
-      outcome, run fully customizable duels, and track your score history on
-      interactive worldwide leaderboards.
+    intro: Bet Jiacoins, challenge friends, climb worldwide leaderboards.
     items:
       - image: "/jiayou/duels.webp"
         caption: Vocabulary duels with friends and worldwide ranking
 
   - type: gallery
     title: "Community: the JiaStore"
-    intro: >
-      "Learn the Chinese people actually speak." A marketplace of word packs
-      shared by users, real-world vocabulary, slang and everyday expressions.
-      Create and share your own packs with the community.
+    intro: A marketplace of user-made word packs — real slang and everyday words. Learn the Chinese people actually speak.
     items:
       - image: "/jiayou/community.webp"
         caption: JiaStore, community-made Chinese vocabulary word packs
@@ -162,10 +117,7 @@ sections:
   - type: gallery
     variant: devices
     title: The Jiayou Time Machine
-    intro: >
-      A signature feature. Drag the timeline and watch 水 (shuǐ, "water") morph
-      through its ancient forms, with etymology at every stage. Over 7,000
-      characters have their own time machine.
+    intro: Drag the timeline and watch 水 morph through its ancient forms. 7,000+ characters, each with its own.
     items:
       - image: "/jiayou/tm-1.webp"
         caption: 金文 · Bronze
@@ -178,28 +130,18 @@ sections:
 
   - type: postits
     title: "Jiayou Mentor: the teacher side"
-    intro: >
-      The next step: one app that fits teachers too. Jiayou Mentor lets Chinese
-      teachers create virtual classrooms, assign tasks, follow students'
-      progress in real time, and get discovered by learners.
+    intro: The next step — one app that fits teachers too.
     postits:
       - title: Virtual classroom
-        text: >
-          Create a classroom and monitor vocabulary progress, quiz scores, HSK
-          levels and study streaks from a single teacher dashboard.
+        text: Monitor each student's words, quiz scores, HSK levels and streaks from one dashboard.
       - title: Assignments
-        text: >
-          Turn a lesson into a vocabulary list with AI, validate it, and assign
-          it, students practice it next round and you track progress live.
+        text: Turn a lesson into a word list with AI, assign it, track progress live.
       - title: New opportunities
-        text: >
-          Get visibility and get discovered by thousands of Jiayou learners
-          looking for a Chinese teacher.
+        text: Get discovered by thousands of learners looking for a Chinese teacher.
 
   - type: postits
     title: Traction
-    intro: >
-      A nascent startup, growing organically, and already recognized.
+    intro: A nascent startup, growing organically, already recognized.
     postits:
       - title: 400+ downloads
         text: Organic growth, no paid acquisition yet.
@@ -212,8 +154,7 @@ sections:
 
   - type: stores
     title: Try Jiayou
-    intro: >
-      Scan a code to start learning Chinese, on iPhone, Android, or the web.
+    intro: Scan to start — iPhone, Android or web.
     items:
       - image: "/jiayou/qr-ios.webp"
         label: iOS
