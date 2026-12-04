@@ -131,13 +131,21 @@ sections:
 
   - type: gallery
     title: The manager dashboard
+    wide: true
     intro: >
       The second deliverable, and the brief's original ask: the big-picture view.
       Built on top of the redesigned executive workspace, it reads workload across
-      the team at a glance, now resting on ground-level status handlers can actually
-      keep current.
+      the team at a glance, then lets a lead route work from the same place. Click
+      any screen to open it.
     items:
-      - image: "/Pilotage manager images/pilotage manager image desktop.webp"
+      - image: "/Pilotage manager images/mosaic/dashboard.webp"
+        caption: Dashboard — workload across the team at a glance
+      - image: "/Pilotage manager images/mosaic/affectation.webp"
+        caption: Assignment — unassigned requests ready to route
+      - image: "/Pilotage manager images/mosaic/affectation-multiple.webp"
+        caption: Bulk assignment — select several requests at once
+      - image: "/Pilotage manager images/mosaic/affectation-modal.webp"
+        caption: Route the whole selection to one handler
 
   - type: text
     title: Outcome & learnings

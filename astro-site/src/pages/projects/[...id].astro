@@ -230,7 +230,7 @@ const stepTarget = (i: number, j: number, href?: string) => {
                 <button class="carousel-btn carousel-next" data-carousel-next aria-label="Next">›</button>
               </div>
             ) : (
-              <div class:list={['gallery', s.tone === 'light' && s.variant !== 'frame' && 'is-light', s.variant === 'frame' && 'is-frame']}>
+              <div class:list={['gallery', s.tone === 'light' && s.variant !== 'frame' && 'is-light', s.variant === 'frame' && 'is-frame', s.wide && s.variant !== 'frame' && 'is-wide']}>
                 {s.items.map((it) => (
                   <figure class="gallery-item">
                     <img src={it.image} alt={it.caption ?? ''} loading="lazy" data-lb />
@@ -623,6 +623,8 @@ const stepTarget = (i: number, j: number, href?: string) => {
 
   /* ---- Gallery ---- */
   .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--s-5); }
+  .gallery.is-wide { grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); align-items: start; }
+  @media (max-width: 560px) { .gallery.is-wide { grid-template-columns: 1fr; } }
   .gallery-item { display: flex; flex-direction: column; gap: var(--s-3); }
   .gallery-item img { width: 100%; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); }
   /* tone: light — sketches / UI-kits on transparent bg read on a light plate */
