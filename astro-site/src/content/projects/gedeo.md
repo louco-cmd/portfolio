@@ -19,17 +19,23 @@ tools:
   - User research
 heroImage: "/Pilotage manager images/Hero image pilotage manager.webp"
 context: >
-  Within BNP Paribas' corporate business division, the management team needed a
-  better way to oversee their teams and understand workload distribution. They used
-  GEDEO, a tool that generates tickets to track processes within the bank. My task
-  was to design a manager view for the leadership team, integrated into the existing
-  tool.
+  Within BNP Paribas' corporate division, the management team asked for a manager
+  dashboard, a big-picture view to follow how work was progressing across their
+  teams. GEDEO, the tool that turns every client request into a trackable ticket,
+  already held the data; leadership just couldn't read it clearly. The interviews
+  reframed the problem: the blind spot started one level down. The people doing the
+  work had no clear read on their own workload or on what was left to do, so the
+  status rolling up to managers was unreliable in the first place. The engagement
+  split in two: redesign the executive workspace where the work actually happens,
+  then build the manager view on top of it.
 demand: >
-  As the UX lead, I ran the user interviews and designed the manager view, gathering
-  the needs that shaped its essential features, around two primary objectives.
+  As UX lead, I ran the manager interviews, audited the existing GEDEO screens, and
+  designed both the redesigned executive workspace and the manager view built on top
+  of it.
 objectives:
-  - Enable team leaders to manage their teams efficiently and distribute tasks evenly.
-  - Avoid relying on statistical displays.
+  - Give each handler a clear read on their own workload and what to act on next.
+  - Give managers a faithful big-picture view, built on reliable ground-level status.
+  - Surface progress through the interface itself, not through a wall of statistics.
 
 sections:
   - type: steps
@@ -40,8 +46,8 @@ sections:
     steps:
       - label: Ergonomic audit
         text: >
-          Audited the existing GEDEO screens against the classic ergonomic criteria
-          to pin down where the tool slowed managers down.
+          Audited the existing GEDEO executive screens against the classic ergonomic
+          criteria to pin down where the tool slowed handlers down.
         href: "#section-02"
       - label: Manager interviews
         text: >
@@ -55,16 +61,16 @@ sections:
         href: "#section-04"
       - label: Dashboard design
         text: >
-          Designed the manager view around what a team lead actually acts on,
-          workload balance and fair task assignment.
+          Redesigned the executive workspace handlers live in day to day, then built
+          the manager big-picture view on top of it.
         href: "#section-05"
 
   - type: postits
     title: Ergonomic audit
     intro: >
-      Before redesigning, I audited the existing GEDEO screens against the classic
-      ergonomic criteria. A dense, control-heavy interface kept tripping managers on
-      the same few fundamentals.
+      Before redesigning, I audited the executive screens handlers use all day
+      against the classic ergonomic criteria. A dense, control-heavy interface kept
+      tripping them on the same few fundamentals.
     image: "/Pilotage manager images/audit ergo pilotage.webp"
     postits:
       - title: Lack of guidance
@@ -94,11 +100,33 @@ sections:
     items:
       - image: "/Pilotage manager images/priorization.webp"
 
+  - type: compare
+    title: Redesigning the executive workspace
+    intro: >
+      The core of the project: the screens a handler lives in all day. The task list
+      and the request detail, before and after. The redesign cuts the noise, pulls
+      status to the surface, and makes each screen say what to do next. Drag the
+      handle to reveal; use the arrows to switch screen.
+    beforeLabel: Existing GEDEO
+    afterLabel: Redesign
+    tall: true
+    pages:
+      - label: Task list
+        before: "/Pilotage manager images/compare/list-before.webp"
+        after: "/Pilotage manager images/compare/list-after.webp"
+        ratio: "1400 / 1723"
+      - label: Request detail
+        before: "/Pilotage manager images/compare/detail-before.webp"
+        after: "/Pilotage manager images/compare/detail-after.webp"
+        ratio: "1400 / 1489"
+
   - type: gallery
     title: The manager dashboard
     intro: >
-      The designed manager view: key figures up top, a sortable team table, and an
-      assignment flow that lets a lead balance the workload in a few clicks.
+      The second deliverable, and the brief's original ask: the big-picture view.
+      Built on top of the redesigned executive workspace, it reads workload across
+      the team at a glance, now resting on ground-level status handlers can actually
+      keep current.
     items:
       - image: "/Pilotage manager images/pilotage manager image desktop.webp"
 
@@ -106,12 +134,13 @@ sections:
     title: Outcome & learnings
     body: >
       The build was postponed and still hadn't started when I left the company, so
-      there are no production results to report. The brief itself was a design
-      challenge: one objective was explicitly to avoid a wall of statistics, so I
-      focused on surfacing what a team lead actually acts on, workload balance and
-      fair task distribution, rather than charts for their own sake.
+      there are no production results to report. The real lesson was upstream of the
+      pixels: the brief asked for a manager dashboard, but the interviews showed the
+      problem started a level down, with handlers who couldn't read their own
+      workload. Designing the executive workspace first, then the manager view on top
+      of it, treated the cause rather than the symptom.
 
 
-      The concept stands as a validated direction for whenever the tool is picked
+      Both concepts stand as a validated direction for whenever the tool is picked
       back up.
 ---
