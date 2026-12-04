@@ -128,6 +128,17 @@ sections:
         before: "/Pilotage manager images/compare/detail-before.webp"
         after: "/Pilotage manager images/compare/detail-after.webp"
         ratio: "1400 / 1489"
+    features:
+      - label: Smart notifications
+        text: Alerts surface the requests that need action, so nothing waits unseen.
+      - label: Auto-filtered priorities
+        text: Important, time-sensitive tasks float to the top of the list on their own.
+      - label: Back to top
+        text: A persistent control to jump back up long lists and detail pages.
+      - label: Reorganised content
+        text: The request page regrouped around what a handler actually reads and does.
+      - label: Live request tracking
+        text: Follow a request's progress in real time, from inside the tool.
 
   - type: gallery
     title: The manager dashboard
@@ -146,6 +157,15 @@ sections:
         caption: Bulk assignment — select several requests at once
       - image: "/Pilotage manager images/mosaic/affectation-modal.webp"
         caption: Route the whole selection to one handler
+    features:
+      - label: Task assignment
+        text: Route a request to the right handler in a click, straight from the list.
+      - label: Assignment baskets
+        text: Gather several requests into a basket and assign them in one go.
+      - label: Collaborator teams
+        text: Group collaborators into teams to route work to the right pool.
+      - label: Risk & overdue alerts
+        text: Notifications flag risks and anything left unfinished before it slips.
 
   - type: text
     title: Outcome & learnings

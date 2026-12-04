@@ -41,6 +41,8 @@ const section = z.discriminatedUnion('type', [
     items: z.array(z.object({ caption: z.string().optional(), image: z.string() })),
     // optional auto-scrolling marquee strip rendered under the gallery (e.g. a component library)
     strip: z.array(z.object({ image: z.string() })).optional(),
+    // optional "what we shipped" feature list rendered under the screens
+    features: z.array(z.object({ label: z.string(), text: z.string().optional() })).optional(),
   }),
   // Plain text block
   z.object({
@@ -91,6 +93,8 @@ const section = z.discriminatedUnion('type', [
         })
       )
       .min(1),
+    // optional "what we shipped" feature list rendered under the compare slider
+    features: z.array(z.object({ label: z.string(), text: z.string().optional() })).optional(),
   }),
 ]);
 

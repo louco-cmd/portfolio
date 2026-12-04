@@ -250,6 +250,16 @@ const stepTarget = (i: number, j: number, href?: string) => {
                 </div>
               </div>
             )}
+            {s.features && s.features.length > 0 && (
+              <ul class="feature-grid">
+                {s.features.map((f) => (
+                  <li class="feature">
+                    <h3>{f.label}</h3>
+                    {f.text && <p>{f.text}</p>}
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
         </section>
       );
@@ -362,6 +372,16 @@ const stepTarget = (i: number, j: number, href?: string) => {
               </div>
               {multi && <p class="compare-hint">Hover or drag to reveal · use the arrows to change page</p>}
             </div>
+            {s.features && s.features.length > 0 && (
+              <ul class="feature-grid">
+                {s.features.map((f) => (
+                  <li class="feature">
+                    <h3>{f.label}</h3>
+                    {f.text && <p>{f.text}</p>}
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
         </section>
       );
@@ -625,6 +645,11 @@ const stepTarget = (i: number, j: number, href?: string) => {
   .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--s-5); }
   .gallery.is-wide { grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); align-items: start; }
   @media (max-width: 560px) { .gallery.is-wide { grid-template-columns: 1fr; } }
+  /* "what we shipped" feature list under a screens section */
+  .feature-grid { list-style: none; margin: clamp(28px, 4vw, 48px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: var(--s-4); }
+  .feature { padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+  .feature h3 { font-size: 1rem; margin: 0 0 6px; }
+  .feature p { margin: 0; color: var(--text-dim); font-size: .9rem; line-height: 1.5; }
   .gallery-item { display: flex; flex-direction: column; gap: var(--s-3); }
   .gallery-item img { width: 100%; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); }
   /* tone: light — sketches / UI-kits on transparent bg read on a light plate */
