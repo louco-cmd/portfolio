@@ -88,6 +88,17 @@ sections:
         text: Onboard advisors on both the tech and the posture of a video call.
 
   - type: gallery
+    variant: frame
+    title: A prioritized backlog
+    intro: >
+      User stories mapped onto the journey and split into MVPs — each scored by
+      business priority and technical effort, so the build team knows what ships
+      first.
+    items:
+      - image: "/bnp/research/story-map.webp"
+        caption: Story map — advisor & BNP stories across the visio journey, grouped into MVP 1–3
+
+  - type: gallery
     variant: carousel
     title: From the field
     intro: A few pages from the restitution — who we spoke to, what already worked, and the Grande Fortune outlier.
