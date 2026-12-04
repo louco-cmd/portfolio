@@ -19,6 +19,16 @@ tools:
   - Figma
   - Design system
 heroImage: "/French tax project img/French tax hero.webp"
+heroScroll:
+  - "/French tax project img/hero/hero-01.webp"
+  - "/French tax project img/hero/hero-02.webp"
+  - "/French tax project img/hero/hero-03.webp"
+  - "/French tax project img/hero/hero-04.webp"
+  - "/French tax project img/hero/hero-05.webp"
+  - "/French tax project img/hero/hero-06.webp"
+  - "/French tax project img/hero/hero-07.webp"
+  - "/French tax project img/hero/hero-08.webp"
+  - "/French tax project img/hero/hero-09.webp"
 context: >
   France is known for its complex tax system, but does any country truly approach
   tax declaration with a UX perspective? This project stems from a simple question:
