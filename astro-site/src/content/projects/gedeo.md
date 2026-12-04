@@ -35,34 +35,36 @@ sections:
   - type: steps
     title: Design steps
     intro: >
-      The process to revamp GEDEO ran through several stages, each aimed at refining
-      the experience and ensuring accessibility for everyone.
-    image: "/French tax project img/Processing-pana.svg"
+      A lead-UX engagement, from manager interviews to a designed dashboard, each
+      stage feeding the next.
     steps:
-      - label: Research & ideation
+      - label: Manager interviews
         text: >
-          Understood user needs and explored ideas to improve the dashboard's
-          functionality and experience.
-      - label: Features prioritization
+          Ran one-on-one interviews with team leads, then mapped every pain point to
+          the need behind it on an affinity board.
+        href: "#section-02"
+      - label: Prioritisation
         text: >
-          Identified and prioritized the key features so the most impactful elements
-          were built first.
-      - label: Sketching
+          Turned those needs into user stories and sorted them on a MoSCoW matrix,
+          weighing impact against build cost with the product owner.
+        href: "#section-03"
+      - label: Dashboard design
         text: >
-          Created wireframes and prototypes to refine the flow and ensure an
-          intuitive interface.
+          Designed the manager view around what a team lead actually acts on,
+          workload balance and fair task assignment.
+        href: "#section-04"
 
   - type: gallery
-    title: Research
+    title: What the interviews surfaced
     intro: >
-      Research revealed that managers struggled with fragmented data and slow
-      reporting tools. We focused on presenting data more clearly and removing pain
-      points like navigating outdated reports.
+      Each manager's pain point mapped to the need behind it: leads were stuck with
+      fragmented data and slow, outdated reports, and wanted a clear read on
+      workload rather than another wall of statistics.
     items:
       - image: "/Pilotage manager images/research pilotage.webp"
 
   - type: gallery
-    title: Prioritization
+    title: From needs to a backlog
     intro: >
       Guided by the Product Owner's strategic vision, we used the MoSCoW matrix to
       identify must-haves, should-haves, could-haves and won't-haves, balancing
@@ -71,7 +73,10 @@ sections:
       - image: "/Pilotage manager images/priorization.webp"
 
   - type: gallery
-    title: Sketching
+    title: The manager dashboard
+    intro: >
+      The designed manager view: key figures up top, a sortable team table, and an
+      assignment flow that lets a lead balance the workload in a few clicks.
     items:
       - image: "/Pilotage manager images/pilotage manager image desktop.webp"
 
