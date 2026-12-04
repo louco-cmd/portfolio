@@ -5,7 +5,7 @@ cardSubtitle: For bank task management
 layout: secondary
 vignette: "/image/bnp-p.png"
 cardLogoPlate: true
-order: 8
+order: 4
 
 title: GEDEO, Manager Dashboard
 subtitle: >
