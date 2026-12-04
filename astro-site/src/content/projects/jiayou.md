@@ -21,14 +21,14 @@ tools:
   - Figma
   - React Native
   - Node.js
-heroImage: "/jiayou/Chat.svg"
-heroPerched: true
 heroScroll:
-  - "/jiayou/app-1.webp"
-  - "/jiayou/app-3.webp"
-  - "/jiayou/lang-1.webp"
-  - "/jiayou/tm-1.webp"
-  - "/jiayou/app-5.webp"
+  - "/jiayou/hero/hero-01.webp"
+  - "/jiayou/hero/hero-02.webp"
+  - "/jiayou/hero/hero-03.webp"
+  - "/jiayou/hero/hero-04.webp"
+  - "/jiayou/hero/hero-05.webp"
+  - "/jiayou/hero/hero-06.webp"
+  - "/jiayou/hero/hero-07.webp"
 context: >
   While living in China, I needed to learn Chinese and keep track of my own
   progress, but no existing tool really fit the way I wanted to learn. So I
