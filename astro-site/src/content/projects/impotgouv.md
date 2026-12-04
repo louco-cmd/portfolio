@@ -9,7 +9,8 @@ order: 3
 
 title: Taxes Declaration
 subtitle: >
-  Revamping the French tax declaration website, Impôt.gouv.
+  Revamping the French tax declaration website, Impôt.gouv, so filing your
+  taxes no longer needs a consultant.
 client: Personal project
 role: UX / UI Design
 year: "2024"
@@ -26,58 +27,103 @@ context: >
   painful experience? The aim is to make the tax system more user-friendly, perhaps
   even enjoyable, and maybe cure the widespread "administrative phobia".
 objectives:
-  - Leverage UX best practices (e.g. progressive disclosure) for a smoother, more intuitive experience.
-  - Integrate cutting-edge technology such as AI-powered LLMs specialized in tax queries.
-  - Adopt the latest French government design system for consistency and accessibility.
+  - Lean on UX best practices, progressive disclosure first, for a smoother, more intuitive declaration.
+  - Put a specialised AI assistant where people get stuck, so a question gets answered on the spot.
+  - Build on the French State's visual codes while modernising its dated interface patterns.
 
 sections:
   - type: steps
     title: Design steps
     intro: >
-      The process to revamp Impôt.gouv involved several stages, each aimed at
-      refining the experience and ensuring accessibility for everyone.
-    image: "/French tax project img/Processing-pana.svg"
+      From an audit of the live site to a tested prototype, each stage fed the next.
     steps:
-      - label: Research
+      - label: Ergonomic audit
         text: >
-          Analyzed the existing user experience by conducting an ergonomic review.
-      - label: Sketching
+          Walked the live impots.gouv.fr declaration flow page by page to pin down
+          exactly where, and why, it loses people.
+        href: "#section-02"
+      - label: Sketching & system
         text: >
-          Sketched ideas from the research findings to build wireframes and map the
-          new site layout.
+          Reworked the information architecture and built a clean, consistent UI
+          kit, applying progressive disclosure so each screen shows only what matters.
+        href: "#section-03"
       - label: Prototyping
         text: >
-          Built prototypes to test the new concepts and gather feedback.
+          Designed the full flow, from dashboard to signed declaration, as an
+          interactive model to test the new patterns end to end.
+        href: "#section-04"
 
   - type: postits
-    title: "Research: ergonomic review"
+    title: What the audit revealed
     intro: >
-      The ergonomic review focused on where the website could be more user-friendly:
-      layout, ease of navigation and accessibility.
+      I ran an ergonomic audit of the live impots.gouv.fr, annotating the
+      declaration flow screen by screen. The same handful of problems came back on
+      almost every page.
     image: "/French tax project img/Etude ergonomique.png"
     postits:
-      - title: Unity
-        text: Harmonize style and actions, the same look and feel should imply the same effect.
-      - title: Distinction
-        text: Be clearer in the information hierarchy.
-      - title: Guidance
-        text: Use clearer wording and bring clear guidance on actions.
-      - title: Progressive disclosure
-        text: Reduce information noise and show meaningful information at the right time.
+      - title: Nothing stayed consistent
+        text: The menu disappeared between pages and buttons changed shape and colour for the same action, so people lost their bearings.
+      - title: No information hierarchy
+        text: Dense blocks of equal weight sat side by side, with nothing to separate the one thing that mattered from the rest.
+      - title: Speaking the admin's language
+        text: Codes, labels and wording assumed you already understood how the tax administration thinks.
+      - title: Everything shown at once
+        text: Every option appeared on screen together. The redesign reveals information step by step, only when it's actually needed.
 
   - type: gallery
-    title: Sketching
+    variant: frame
+    title: A consistent design system
+    intro: >
+      A single UI kit the whole site runs on, cards, buttons, states and document
+      tiles, drawn from the French State's visual identity but tightened into one
+      coherent, modern language.
     items:
-      - caption: UI kit
-        image: "/French tax project img/UI kit conception.webp"
-      - caption: Pages
-        image: "/French tax project img/Page Conception.webp"
+      - image: "/French tax project img/UI kit conception.webp"
+
+  - type: gallery
+    variant: frame
+    title: The redesign, end to end
+    intro: >
+      The declaration reframed as a guided path: a dashboard that answers the common
+      questions up front, then a four-step flow that carries you from your situation
+      to a signed declaration, one clear decision at a time.
+    items:
+      - image: "/French tax project img/Page Conception.webp"
+
+  - type: text
+    title: An assistant built into the flow
+    body: >
+      The deepest problem with tax declaration isn't visual, it's that people hit a
+      question the interface can't answer, and give up or pay someone who can. So
+      the redesign puts a specialised virtual assistant one tap away on every
+      screen, trained on tax rules rather than generic help.
+
+
+      The idea is simple: instead of sending people off to search a help centre or
+      book an appointment, answer the question exactly where it's asked. It's the
+      same logic as progressive disclosure, applied to support, surface the right
+      help at the right moment, and the need for a consultant quietly disappears.
 
   - type: embed
     title: The prototype
     intro: >
-      After gathering feedback from the initial design and research phases, I moved
-      to prototyping. This interactive prototype demonstrates the new interface.
+      The interactive prototype brings the research, the system and the flow
+      together, so you can walk the redesigned declaration the way a taxpayer would.
     src: "https://embed.figma.com/proto/aLcihNYWavtTlRnLGsazwU/impot.gouv?node-id=201-31666&p=f&scaling=scale-down&content-scaling=fixed&page-id=201%3A31664&starting-point-node-id=201%3A31666&embed-host=share"
     height: 700
+
+  - type: text
+    title: Where this could go
+    body: >
+      This is a personal project, built with complete creative freedom and no
+      obligation to ship, which is exactly what made it a good place to test an
+      idea: that the tools we dread most are the ones that benefit most from real
+      UX care.
+
+
+      The thesis I'd carry forward is that progressive disclosure and an
+      answer-on-the-spot assistant are what turn an administrative chore into
+      something people can finish on their own. Cure the "administrative phobia" at
+      its source, the moment of confusion, rather than papering over it with more
+      pages of help.
 ---
