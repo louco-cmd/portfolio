@@ -67,6 +67,30 @@ const section = z.discriminatedUnion('type', [
       })
     ),
   }),
+  // Composite "research" band: one numbered section holding several sub-blocks
+  // (artefact galleries + card lists), so a whole phase reads as a single section.
+  z.object({
+    type: z.literal('research'),
+    title: z.string(),
+    intro: z.string().optional(),
+    blocks: z.array(
+      z.discriminatedUnion('kind', [
+        z.object({
+          kind: z.literal('gallery'),
+          heading: z.string().optional(),
+          intro: z.string().optional(),
+          variant: z.enum(['grid', 'carousel', 'frame']).default('grid'),
+          items: z.array(z.object({ image: z.string(), caption: z.string().optional() })),
+        }),
+        z.object({
+          kind: z.literal('cards'),
+          heading: z.string().optional(),
+          intro: z.string().optional(),
+          items: z.array(z.object({ title: z.string(), text: z.string() })),
+        }),
+      ])
+    ),
+  }),
   // Figma / iframe embed
   z.object({
     type: z.literal('embed'),

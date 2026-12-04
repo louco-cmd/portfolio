@@ -281,6 +281,63 @@ const stepTarget = (i: number, j: number, href?: string) => {
       );
     }
 
+    if (s.type === 'research') {
+      return (
+        <section class="band" id={sectionId(i)}>
+          <div class="container">
+            <header class="sec-head">
+              <span class="sec-index">{pad(i)}</span>
+              <div>
+                <h2>{s.title}</h2>
+                {s.intro && <p class="sec-intro">{s.intro}</p>}
+              </div>
+            </header>
+            <div class="research">
+              {s.blocks.map((b) => (
+                <div class="research-block">
+                  {(b.heading || b.intro) && (
+                    <div class="research-head">
+                      {b.heading && <h3 class="research-h">{b.heading}</h3>}
+                      {b.intro && <p class="research-intro">{b.intro}</p>}
+                    </div>
+                  )}
+                  {b.kind === 'cards' ? (
+                    <ul class="insight-list">
+                      {b.items.map((it) => (
+                        <li class="insight"><h3>{it.title}</h3><p>{it.text}</p></li>
+                      ))}
+                    </ul>
+                  ) : b.variant === 'carousel' ? (
+                    <div class="carousel" data-carousel>
+                      <button class="carousel-btn carousel-prev" data-carousel-prev aria-label="Previous">‹</button>
+                      <div class="carousel-track" data-carousel-track>
+                        {b.items.map((it) => (
+                          <figure class="carousel-item">
+                            <img src={it.image} alt={it.caption ?? ''} loading="lazy" data-lb />
+                            {it.caption && <figcaption class="eyebrow">{it.caption}</figcaption>}
+                          </figure>
+                        ))}
+                      </div>
+                      <button class="carousel-btn carousel-next" data-carousel-next aria-label="Next">›</button>
+                    </div>
+                  ) : (
+                    <div class:list={['gallery', b.variant === 'frame' && 'is-frame']}>
+                      {b.items.map((it) => (
+                        <figure class="gallery-item">
+                          <img src={it.image} alt={it.caption ?? ''} loading="lazy" data-lb />
+                          {it.caption && <figcaption class="eyebrow">{it.caption}</figcaption>}
+                        </figure>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      );
+    }
+
     if (s.type === 'text') {
       return (
         <section class="band" id={sectionId(i)}>
@@ -708,6 +765,13 @@ const stepTarget = (i: number, j: number, href?: string) => {
   }
 
   /* variant: frame — framed mockups / cards float bare on the dark bg, no plate */
+  /* Composite research band: sub-blocks stacked under one section */
+  .research { display: flex; flex-direction: column; gap: clamp(48px, 7vw, 96px); }
+  .research-block { display: flex; flex-direction: column; gap: var(--s-4); }
+  .research-head { max-width: var(--measure); }
+  .research-h { font-size: clamp(1.2rem, 2.4vw, 1.7rem); font-weight: 400; font-family: var(--font-medium); letter-spacing: -0.01em; }
+  .research-intro { margin-top: 8px; color: var(--text-muted); font-weight: 300; font-size: 0.95rem; line-height: 1.55; }
+
   .gallery.is-frame { align-items: start; gap: clamp(20px, 3vw, 44px); }
   .gallery.is-frame .gallery-item img {
     background: none; border: none; border-radius: 16px;
