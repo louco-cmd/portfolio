@@ -18,6 +18,15 @@ tools:
   - Figma
   - User research
 heroImage: "/Pilotage manager images/Hero image pilotage manager.webp"
+heroScroll:
+  - "/Pilotage manager images/hero/hero-01.webp"
+  - "/Pilotage manager images/hero/hero-02.webp"
+  - "/Pilotage manager images/hero/hero-03.webp"
+  - "/Pilotage manager images/hero/hero-04.webp"
+  - "/Pilotage manager images/hero/hero-05.webp"
+  - "/Pilotage manager images/hero/hero-06.webp"
+  - "/Pilotage manager images/hero/hero-07.webp"
+  - "/Pilotage manager images/hero/hero-08.webp"
 context: >
   Within BNP Paribas' corporate division, the management team asked for a manager
   dashboard, a big-picture view to follow how work was progressing across their
