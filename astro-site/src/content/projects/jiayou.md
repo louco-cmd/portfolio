@@ -96,18 +96,22 @@ sections:
       - image: "/jiayou/app-5.webp"
 
   - type: gallery
+    variant: devices
+    align: center
     title: Capture every word
     intro: Look a word up, keep it, and find it again as a card with pinyin, meaning and audio.
     items:
       - image: "/jiayou/capture.webp"
-        caption: Adding a word and reviewing it as a flashcard with pinyin and meaning
+        caption: Search a word, then tap Capture to keep it
 
   - type: gallery
+    variant: devices
+    align: center
     title: Learn & quiz
     intro: Choose a mode, an HSK level and a number of words, or go straight to the ones you keep forgetting.
     items:
       - image: "/jiayou/learn.webp"
-        caption: Statistics dashboard and quiz settings, HSK levels, difficulty, word count
+        caption: Quiz settings — mode, HSK level and word count
 
   - type: gallery
     variant: devices
@@ -124,18 +128,22 @@ sections:
         caption: "隶书 · Clerical — Ancient forms: EVOBC dataset, CC BY-NC-SA"
 
   - type: gallery
+    variant: devices
+    align: center
     title: Duels
     intro: Challenge a friend, bet a few chicken feet, ask for a rematch, climb the leaderboard.
     items:
       - image: "/jiayou/duels.webp"
-        caption: Vocabulary duels with friends and leaderboard ranking
+        caption: A finished duel — win, then ask for a rematch
 
   - type: gallery
+    variant: devices
+    align: center
     title: "Community: the JiaStore"
     intro: "Packs of words made by learners: slang, restaurants, internships. The Chinese people actually speak."
     items:
       - image: "/jiayou/community.webp"
-        caption: JiaStore, community-made Chinese vocabulary word packs
+        caption: The JiaStore — word packs made by learners
 
   - type: gallery
     variant: devices
